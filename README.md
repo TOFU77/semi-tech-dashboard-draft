@@ -66,7 +66,7 @@ manual/              運用手順、データと設定の説明
 ## 必要なもの
 
 - Python 3.11 以上、`pip install -r pipeline/requirements.txt`（requests、playwright）
-- JavaScript で一覧を描くサイト（富士通・ソフトバンク・マイクロン・ルネサス・ローム）用に Playwright の Chromium
+- JavaScript で一覧を描くサイト（富士通・ソフトバンク・マイクロン・ローム）用に Playwright の Chromium
 
 ---
 

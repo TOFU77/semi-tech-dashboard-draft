@@ -138,7 +138,7 @@ exclude_title = ["人事", "役員", "決算", "配当", "株主", "業績", "�
 id = "ルネサス"
 list_urls = ["https://www.renesas.com/ja/about/newsroom/news-search?news_type=press_release"]
 page_url = "https://www.renesas.com/ja/about/newsroom/news-search?news_type=press_release&page={m}"
-render = "js"
+# 一覧は静的 HTML に入っている（1ページ約150件）。render = "js" は Cloudflare の確認用スクリプトの通信が終わらず、時間切れになる
 link_pattern = "/ja/about/newsroom/[a-z0-9-]+$"
 exclude_title = ["人事", "役員", "決算", "配当", "株主", "leadership", "訴訟", "counterclaim"]
 

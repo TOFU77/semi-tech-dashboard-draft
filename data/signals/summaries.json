@@ -8,7 +8,7 @@
  "overall": "AI演算の記事が最も多く、NVIDIA（SpaceXとの宇宙向けVera Rubin基盤、Cerebrasとのエージェント向け推論の協業）とAMD（MicrosoftのHelios検証、NPU対応の拡大）が計算基盤を広げる一方、STMicroはAlmaeのレーザー技術の取得とST Lumiereの発表、AWSへのレーザー供給の拡大で、AIデータセンターの光接続に踏み込んだ。メモリとストレージでは、マイクロンがニューヨーク州に250億ドルを投じて同社初の米国HBM先端パッケージ拠点を置くと発表し、キオクシアはGPU直結SSDやNVIDIAとのHBM容量拡張の実証に加え、AI市場の拡大を見据えたSSDの生産・供給体制の強化を打ち出した。後工程・材料では、レゾナックの先端パッケージ一体評価と感光性絶縁フィルム、DNPのTGVガラスコア基板の量産ラインと上福岡の新棟、富士フイルムの新竹工場の竣工と先端レジストへの投資が重なった。製造では、TSMCがテキサス州に先端工場を建設・運営する計画を発表し、imecはSamsung・ASMLとHigh NA EUVで18nmピッチの曲線配線を単一露光で示した。フィジカルAIでは富士通のKozuchi Physical OS、AMDのRobotec.ai買収、DNPとアトムのヒューマノイド開発の基本合意など、基盤から機体まで記事が出ている。",
  "themes": {
   "T11": {
-   "summary": "NVIDIAはSpaceXと宇宙向けVera Rubin NVL72基盤を発表し、Cerebrasとはエージェント向け推論の高速化で協業する。AMDは米国の科学研究とソブリンAIを支えるスーパーコンピュータLux、MicrosoftによるHeliosラックの検証、UnslothとのNPU対応の拡大を発表し、SpaceXは世界最大級をうたうスーパーコンピュータ拠点の建設と、立地する地域への貢献の考え方を示した。STMicroはAlmaeのレーザー技術を取得してST Lumiereを打ち出し、AWSのAIデータセンター向け光接続にレーザーを供給する。国内では富士通のKozuchi PHOTONによるLLMの10倍高速化、キオクシアのGPU直結SSD、PFNとMangoBoostの推論基盤の高速化が並ぶ。",
+   "summary": "NVIDIAはSpaceXと宇宙向けVera Rubin NVL72基盤を発表し、Cerebrasとはエージェント向け推論の高速化で協業する。AMDは米国の科学研究とソブリンAIを支えるスーパーコンピュータLuxと、MicrosoftによるHeliosラックの検証を発表し、STMicroはAlmaeのレーザー技術の取得とAWSへのレーザー供給でAIデータセンターの光接続に踏み込んだ。国内では富士通のKozuchi PHOTONによるLLMの10倍高速化、キオクシアのGPU直結SSD、PFNとMangoBoostの推論基盤の高速化が並ぶ。",
    "points": [
     {
      "text": "米国の科学研究とソブリンAI向けスーパーコンピュータ Lux（AMD）",
@@ -92,7 +92,7 @@
    ]
   },
   "T13": {
-   "summary": "キオクシアがAI向けのXL-FLASH第3世代、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証に加え、第8世代BiCS FLASHのQLCを使うクライアントSSDを発表し、AI市場の拡大を見据えてSSDの生産・供給体制も強化する。imecは3D NANDの周辺回路向けの高耐圧デバイスを示した。ストレージをAIのメモリ階層に組み込む動きが続いている。",
+   "summary": "キオクシアがAI向けのXL-FLASH第3世代、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証に加え、第8世代BiCS FLASHのQLCを使うクライアントSSDを発表し、AI市場の拡大を見据えてSSDの生産・供給体制も強化する。imecは3D NANDの周辺回路向けの高耐圧デバイスを示した。NIMSは磁性体を使う物理AI計算の高性能化を実証した。",
    "points": [
     {
      "text": "AI市場の拡大を見据えSSDの生産・供給体制を強化（キオクシア）",
@@ -378,12 +378,12 @@
    "summary": "TSMCがテキサス州に先端半導体工場を建設・運営する計画を発表した。IEDM 2026では、IDM（設計から製造までを自社で行う事業形態）の技術動向が講演題に挙がった。",
    "points": [
     {
-     "text": "IDM半導体事業の技術動向（IEDM 2026）",
-     "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#2823e3c53e"
-    },
-    {
      "text": "テキサス州に先端工場を建設・運営する計画（TSMC）",
      "url": "https://pr.tsmc.com/english/news/3364"
+    },
+    {
+     "text": "IDM半導体事業の技術動向（IEDM 2026）",
+     "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#2823e3c53e"
     }
    ]
   },
