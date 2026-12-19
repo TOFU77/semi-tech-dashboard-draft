@@ -3,13 +3,17 @@
   "from": "2026-11-18",
   "to": "2026-12-18"
  },
- "generated": "2026-12-18",
+ "generated": "2026-12-20",
  "by": "AI（見出しから作成）",
- "overall": "AI演算の記事が最も多く、NVIDIA（SpaceXとの宇宙向けVera Rubin基盤、Cerebrasとのエージェント向け推論の協業）とAMD（MicrosoftのHelios検証、NPU対応の拡大）が計算基盤を広げる一方、STMicroはAlmaeのレーザー技術の取得とST Lumiereの発表、AWSへのレーザー供給の拡大で、AIデータセンターの光接続に踏み込んだ。メモリとストレージでは、マイクロンがニューヨーク州に250億ドルを投じて同社初の米国HBM先端パッケージ拠点を置くと発表し、キオクシアはGPU直結SSDやNVIDIAとのHBM容量拡張の実証でストレージをAIのメモリ階層へ入れようとしている。後工程・材料では、レゾナックの先端パッケージ一体評価と感光性絶縁フィルム、DNPのTGVガラスコア基板の量産ラインと上福岡の新棟、富士フイルムの新竹工場の竣工と先端レジストへの投資が重なった。製造では、TSMCがテキサス州に先端工場を建設・運営する計画を発表し、imecはSamsung・ASMLとHigh NA EUVで18nmピッチの曲線配線を単一露光で示した。フィジカルAIでは富士通のKozuchi Physical OS、AMDのRobotec.ai買収、DNPとアトムのヒューマノイド開発の基本合意など、基盤から機体まで記事が出ている。",
+ "overall": "AI演算の記事が最も多く、NVIDIA（SpaceXとの宇宙向けVera Rubin基盤、Cerebrasとのエージェント向け推論の協業）とAMD（MicrosoftのHelios検証、NPU対応の拡大）が計算基盤を広げる一方、STMicroはAlmaeのレーザー技術の取得とST Lumiereの発表、AWSへのレーザー供給の拡大で、AIデータセンターの光接続に踏み込んだ。メモリとストレージでは、マイクロンがニューヨーク州に250億ドルを投じて同社初の米国HBM先端パッケージ拠点を置くと発表し、キオクシアはGPU直結SSDやNVIDIAとのHBM容量拡張の実証に加え、AI市場の拡大を見据えたSSDの生産・供給体制の強化を打ち出した。後工程・材料では、レゾナックの先端パッケージ一体評価と感光性絶縁フィルム、DNPのTGVガラスコア基板の量産ラインと上福岡の新棟、富士フイルムの新竹工場の竣工と先端レジストへの投資が重なった。製造では、TSMCがテキサス州に先端工場を建設・運営する計画を発表し、imecはSamsung・ASMLとHigh NA EUVで18nmピッチの曲線配線を単一露光で示した。フィジカルAIでは富士通のKozuchi Physical OS、AMDのRobotec.ai買収、DNPとアトムのヒューマノイド開発の基本合意など、基盤から機体まで記事が出ている。",
  "themes": {
   "T11": {
-   "summary": "NVIDIAはSpaceXと宇宙向けVera Rubin NVL72基盤を発表し、Cerebrasとはエージェント向け推論の高速化で協業する。AMDはMicrosoftによるHeliosラックの検証、UnslothとのNPU対応の拡大を発表した。STMicroはAlmaeのレーザー技術を取得してST Lumiereを打ち出し、AWSのAIデータセンター向け光接続にレーザーを供給する。国内では富士通のKozuchi PHOTONによるLLMの10倍高速化、キオクシアのGPU直結SSD、PFNとMangoBoostの推論基盤の高速化が並ぶ。",
+   "summary": "NVIDIAはSpaceXと宇宙向けVera Rubin NVL72基盤を発表し、Cerebrasとはエージェント向け推論の高速化で協業する。AMDは米国の科学研究とソブリンAIを支えるスーパーコンピュータLux、MicrosoftによるHeliosラックの検証、UnslothとのNPU対応の拡大を発表した。STMicroはAlmaeのレーザー技術を取得してST Lumiereを打ち出し、AWSのAIデータセンター向け光接続にレーザーを供給する。国内では富士通のKozuchi PHOTONによるLLMの10倍高速化、キオクシアのGPU直結SSD、PFNとMangoBoostの推論基盤の高速化が並ぶ。",
    "points": [
+    {
+     "text": "米国の科学研究とソブリンAI向けスーパーコンピュータ Lux（AMD）",
+     "url": "https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/"
+    },
     {
      "text": "Almaeのレーザー技術を取得し ST Lumiere を発表（STMicro）",
      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html"
@@ -84,8 +88,12 @@
    ]
   },
   "T13": {
-   "summary": "キオクシアがAI向けのXL-FLASH第3世代、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証に加え、第8世代BiCS FLASHのQLCを使うクライアントSSDを発表した。imecは3D NANDの周辺回路向けの高耐圧デバイスを示した。ストレージをAIのメモリ階層に組み込む動きが続いている。",
+   "summary": "キオクシアがAI向けのXL-FLASH第3世代、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証に加え、第8世代BiCS FLASHのQLCを使うクライアントSSDを発表し、AI市場の拡大を見据えてSSDの生産・供給体制も強化する。imecは3D NANDの周辺回路向けの高耐圧デバイスを示した。ストレージをAIのメモリ階層に組み込む動きが続いている。",
    "points": [
+    {
+     "text": "AI市場の拡大を見据えSSDの生産・供給体制を強化（キオクシア）",
+     "url": "https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html"
+    },
     {
      "text": "SSDを活用したHBMの実効容量拡張の実証（キオクシア・NVIDIA）",
      "url": "https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html"
@@ -110,8 +118,12 @@
    ]
   },
   "T17": {
-   "summary": "GaNの記事が重なった。imecがシリコン上のRF GaN HEMTで6G基盤向けの記録的な電力密度を示し、住友電気工業は窒素極性GaNを使う基地局向けGaN HEMTの実用化技術を、三菱電機はS帯・L/S帯のGaN増幅器のサンプル提供を発表した。ルネサスはGaNとパワーモジュール技術の知財でNavitasに反訴を提起した。",
+   "summary": "GaNの記事が重なった。imecがシリコン上のRF GaN HEMTで6G基盤向けの記録的な電力密度を示し、住友電気工業は窒素極性GaNを使う基地局向けGaN HEMTの実用化技術を、三菱電機はS帯・L/S帯のGaN増幅器のサンプル提供を発表した。知財の争いも続き、InfineonはGaN特許の有効性が確認されInnoscienceのGaN製品の販売を禁じる判決が引き続き有効だと発表し、ルネサスはGaNとパワーモジュール技術の知財でNavitasに反訴を提起した。",
    "points": [
+    {
+     "text": "GaN特許の有効性を確認、Innoscience製品の販売禁止判決は維持（Infineon）",
+     "url": "https://www.infineon.com/press-release/2026/infpr202612-044"
+    },
     {
      "text": "RF GaN-on-Si HEMTで記録的な電力密度（imec）",
      "url": "https://www.imec-int.com/en/press/imecs-rf-gan-silicon-hemts-demonstrate-record-power-density-6g-infrastructure-applications"

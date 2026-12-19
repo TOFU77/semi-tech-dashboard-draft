@@ -8,7 +8,7 @@
   2回目以降は前回取れた最新の日付に届いたところで打ち切る（機関ごとの状態は data/signals/collect_state.json）。
 """
 import argparse, csv, html as htmllib, json, os, re, sys, time, tomllib
-from datetime import date
+from datetime import date, datetime
 from html.parser import HTMLParser
 from urllib.parse import urljoin
 
@@ -199,6 +199,28 @@ def feed_items(text):
         yield d
 
 
+def json_date(text, fmt):
+    """date_format（例 "%m/%d/%Y"）の指定があるときだけ、先頭の日付をその形で読む（SpaceX の IR は 12/07/2026 09:15:00）。"""
+    if not fmt: return ""
+    try: return datetime.strptime(text.split(" ")[0], fmt).date().isoformat()
+    except ValueError: return ""
+
+
+def collect_sources(org, floor):
+    """読み方の違う経路が複数ある機関（SpaceX）。[[org.sources]] ごとに設定を上書きして順に読む。
+    1つの経路が読めなくても残りは読む。全部読めないときだけエラーにする。"""
+    rows, seen, reached, errors = [], set(), True, []
+    for src in org["sources"]:
+        one = {k: v for k, v in org.items() if k != "sources"} | src
+        try: got, ok = collect_org(one, floor)
+        except Exception as e:
+            errors.append(e); reached = False; print(f"  [error] {org['id']}: {src['list_urls'][0]} … {e}", file=sys.stderr); continue
+        new = [r for r in got if r["url"] not in seen]; seen |= {r["url"] for r in new}
+        print(f"  {org['id']}: {src['list_urls'][0].split('?')[0]} … {len(new)} 件"); rows += new; reached = reached and ok
+    if len(errors) == len(org["sources"]): raise errors[0]
+    return rows, reached
+
+
 def collect_json(org):
     """一覧が JSON で返る機関（Infineon・Broadcom・Arm・Microsoft）と RSS の機関（feed = true、Google）。
     json_fields = [見出し, URL, 日付] のキー名（WordPress の title.rendered のように . で入れ子を書ける）。
@@ -220,15 +242,17 @@ def collect_json(org):
         for it in items:
             t = it
             for k in kt.split("."): t = (t or {}).get(k)
-            url = urljoin(lu, it.get(ku) or ""); title = clean_title(re.sub(r"\s+", " ", htmllib.unescape(t or "")).strip(), strips)
+            url = org["url_format"].format(it.get(ku) or "") if org.get("url_format") else urljoin(lu, it.get(ku) or "")  # url_format：URL でなく記事の識別名だけが返る一覧（SpaceX の Updates）
+            title = clean_title(re.sub(r"\s+", " ", htmllib.unescape(t or "")).strip(), strips)
             if not pat.search(url) or any(s.search(url) for s in skips) or url in seen or len(title) < org.get("min_title_len", 8): continue
-            seen.add(url); rows.append({"org": org["id"], "date": find_date(it.get(kd) or "", url), "title": title[:300], "url": url})
+            seen.add(url); rows.append({"org": org["id"], "date": json_date(it.get(kd) or "", org.get("date_format")) or find_date(it.get(kd) or "", url), "title": title[:300], "url": url})
         time.sleep(1.5)
     return [r for r in rows if not r["date"] or r["date"] >= BACKFILL_SINCE], True
 
 
 def collect_org(org, floor):
     """一覧の先頭ページ → 続きのページ の順に読み、floor（この日付より古い記事）に届いたら打ち切る。"""
+    if org.get("sources"): return collect_sources(org, floor)
     if org.get("json_fields") or org.get("feed"): return collect_json(org)
     seen, rows = set(), []
     more = None

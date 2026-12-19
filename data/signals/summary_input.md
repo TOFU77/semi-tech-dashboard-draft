@@ -1,6 +1,6 @@
 # 段5 要約の入力（2026-11-18〜2026-12-18）
 
-採用 105 件・未分類 126 件（前の期間 2026-10-19〜：採用 101 件）
+採用 108 件・未分類 127 件（前の期間 2026-10-19〜：採用 102 件）
 
 ## 書いてほしいもの
 data/signals/summaries.json に次の形で。見出しから読み取れる範囲だけを書き、推測は「〜の可能性」と明記する。
@@ -26,12 +26,14 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 
 ## 大テーマごとの採用記事
 
-### T11 AI演算・アクセラレータ（17件、前の期間 28件）
+### T11 AI演算・アクセラレータ（19件、前の期間 29件）
+- 2026-12-18｜AMD｜Powered by AMD, the Lux Supercomputer Accelerates US Science and Sovereign AI｜https://newsroom.amd.com/news/powered-by-amd-the-lux-supercomputer-accelerates-us-science-and-sovereign-ai/
 - 2026-12-16｜STMicro｜STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers｜https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-further-expands-strategic-engagement-with-amazon-web-services-to-supply-lasers-at-scale-for-cloud-optical-interconnect-deployment-in-ai-data-centers-2026-c3431.html
 - 2026-12-16｜STMicro｜STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck｜https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html
 - 2026-12-15｜NTTドコモビジネス｜NTT版LLM「tsuzumi 2」を活用し、大阪府と審査請求事務支援におけるAI活用実証を開始｜https://www.ntt.com/about-us/press-releases/news/article/2026/1215.html
 - 2026-12-15｜AMD｜AMD Hyperloom Expands to Select Radeon GPUs and Ryzen AI Max｜https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/
 - 2026-12-12｜IEDM｜Addressing the AI Memory Bottleneck with PIM/PNM-Based Attention Disaggregation｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#121f07dc91
+- 2026-12-10｜SpaceX｜Building the World’s Largest Supercomputer Campuses and Delivering Long-Lasting Value for the Communities Where We Operate｜https://www.spacex.com/updates#supercomputer-principles
 - 2026-12-04｜富士通｜計算資源制約を打破するAIアーキテクチャ「Fujitsu Kozuchi PHOTON」とモデル変換技術でTransformerのLLMを10倍高速化｜https://global.fujitsu/ja-jp/pr/news/2026/12/04-02
 - 2026-12-02｜Microsoft｜From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026｜https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/
 - 2026-12-02｜Google｜How Google Cloud uses AI to diagnose and repair data center hardware faster｜https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/
@@ -100,6 +102,14 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-01｜NVIDIA｜NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research｜https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research
 - 2026-11-30｜三菱電機｜中性原子型量子コンピューター向けに低遅延な量子測定制御システムを開発｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1130_rd/
 
+### T17 パワー半導体（6件、前の期間 5件）
+- 2026-12-18｜Infineon｜Infineon GaN patent confirmed valid – Earlier judgement banning the sale of Innoscience GaN products due to patent infringement remains in force｜https://www.infineon.com/press-release/2026/infpr202612-044
+- 2026-12-15｜imec｜Imec's RF GaN-on-silicon HEMTs demonstrate record power density｜https://www.imec-int.com/en/press/imecs-rf-gan-silicon-hemts-demonstrate-record-power-density-6g-infrastructure-applications
+- 2026-12-11｜ルネサス｜ルネサス、GaNおよび先進的なパワーモジュール技術の基盤となるイノベーションを保護するため、Navitasに対して反訴を提起｜https://www.renesas.com/ja/about/newsroom/renesas-files-counterclaims-against-navitas-protect-foundational-innovations-gan-and-advanced-power
+- 2026-12-10｜住友電気工業｜新規結晶の窒素極性GaNを用いた次世代基地局向けGaN HEMTの実用化技術を開発 ―信頼性・量産性を向上し、通信の高速化・大容量化に貢献―｜https://sumitomoelectric.com/jp/press/2026/12/prs146
+- 2026-12-04｜三菱電機｜「S帯200W GaN増幅器」「L／S帯20W GaN増幅器」サンプル提供開始｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1204_sd/
+- 2026-11-24｜STMicro｜STMicroelectronics introduces VL53LB, its smallest Time-of-Flight ranging sensor that completes the FlightSense™ portfolio, bringing longer-range depth sensing to slimmer, lower-power devices｜https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-p4806.html
+
 ### T15 アナログ・ミックスドシグナル（6件、前の期間 0件）
 - 2026-12-15｜ローム｜ポータブルオーディオ向け小型32bit DACを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-12-15_news_dac&defaultGroupId=false
 - 2026-12-08｜ローム｜AIサーバー光通信向け超小型Si-Capを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-12-08_news_silicon-capacitor&defaultGroupId=false
@@ -122,13 +132,6 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-08｜Rapidus｜最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 ～Design Solution、IP、EDA、Cloud、Chiplet Solutionの5カテゴリー、参画企業は計37社に～｜https://www.rapidus.inc/news_topics/news-info/20261208-1/
 - 2026-12-07｜レゾナック｜高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました －高まるニーズに対応できる国内企業の競争力強化に貢献－｜https://www.resonac.com/jp/news/2026/12/07/4133.html
 - 2026-12-01｜富士フイルム｜台湾・新竹の先端半導体材料の新工場が竣工｜https://www.fujifilm.com/jp/ja/news/list/14244
-
-### T17 パワー半導体（5件、前の期間 5件）
-- 2026-12-15｜imec｜Imec's RF GaN-on-silicon HEMTs demonstrate record power density｜https://www.imec-int.com/en/press/imecs-rf-gan-silicon-hemts-demonstrate-record-power-density-6g-infrastructure-applications
-- 2026-12-11｜ルネサス｜ルネサス、GaNおよび先進的なパワーモジュール技術の基盤となるイノベーションを保護するため、Navitasに対して反訴を提起｜https://www.renesas.com/ja/about/newsroom/renesas-files-counterclaims-against-navitas-protect-foundational-innovations-gan-and-advanced-power
-- 2026-12-10｜住友電気工業｜新規結晶の窒素極性GaNを用いた次世代基地局向けGaN HEMTの実用化技術を開発 ―信頼性・量産性を向上し、通信の高速化・大容量化に貢献―｜https://sumitomoelectric.com/jp/press/2026/12/prs146
-- 2026-12-04｜三菱電機｜「S帯200W GaN増幅器」「L／S帯20W GaN増幅器」サンプル提供開始｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1204_sd/
-- 2026-11-24｜STMicro｜STMicroelectronics introduces VL53LB, its smallest Time-of-Flight ranging sensor that completes the FlightSense™ portfolio, bringing longer-range depth sensing to slimmer, lower-power devices｜https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-p4806.html
 
 ### T10 プロセッサ・ISA・SoC（5件、前の期間 24件）
 - 2026-12-15｜Qualcomm｜Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio｜https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon
@@ -224,13 +227,13 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T08 先端パッケージ・チップレット：期間 9件／全期間 86件（レゾナック16、imec11、Rapidus7）
 - T09 EDA・設計手法：期間 2件／全期間 22件（Synopsys15、Rapidus2、ミライズ2）
 - T10 プロセッサ・ISA・SoC：期間 5件／全期間 211件（ルネサス39、STMicro29、AMD22）
-- T11 AI演算・アクセラレータ：期間 17件／全期間 328件（NVIDIA91、AMD41、Infineon16）
+- T11 AI演算・アクセラレータ：期間 19件／全期間 331件（NVIDIA91、AMD42、Infineon16）
 - T12 DRAM・HBM：期間 4件／全期間 68件（SK hynix24、Samsung17、IEDM5）
 - T13 不揮発メモリ・記憶媒体：期間 7件／全期間 130件（キオクシア58、SSDM21、Samsung17）
 - T14 IP・FPGA（設計資産・再構成可能論理）：期間 0件／全期間 23件（Synopsys12、Arm3、Rapidus2）
 - T15 アナログ・ミックスドシグナル：期間 6件／全期間 51件（ローム7、SSDM7、imec6）
 - T16 高周波・無線デバイス：期間 2件／全期間 77件（JAXA13、STMicro9、ソフトバンク7）
-- T17 パワー半導体：期間 5件／全期間 137件（Infineon24、SSDM22、ミライズ18）
+- T17 パワー半導体：期間 6件／全期間 138件（Infineon25、SSDM22、ミライズ18）
 - T18 イメージセンサ・光検出：期間 1件／全期間 86件（理研30、ソニーセミコン12、STMicro9）
 - T19 MEMS・センサ：期間 4件／全期間 41件（STMicro16、ミライズ6、Infineon4）
 - T20 光電融合・シリコンフォトニクス：期間 4件／全期間 59件（IEDM10、STMicro8、SSDM6）
@@ -244,12 +247,13 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T28 製造DX・デジタルツイン・材料探索：期間 3件／全期間 41件（NVIDIA17、Synopsys7、ソフトバンク4）
 - T29 セキュリティ・経済安保：期間 6件／全期間 111件（NTTドコモビジネス28、ソフトバンク11、富士通9）
 
-## 未分類の見出し（126件。新しいタグ候補を探す）
+## 未分類の見出し（127件。新しいタグ候補を探す）
 - 2026-12-18｜理研｜二酸化炭素から「超分子プラスチック」を高速合成
 - 2026-12-18｜理研｜ニッケル–リンめっきシートの加熱プレス成形性を発見
 - 2026-12-18｜理研｜負イオンの力で大強度イオンビームを安定輸送
 - 2026-12-18｜理研｜細菌の「リボソーム冬眠」に予想外の多様性
 - 2026-12-18｜トヨタ｜トヨタの技術開発の現在地「技術IR」
+- 2026-12-18｜Synopsys｜Celebrating 40 Years of Synopsys
 - 2026-12-18｜DNP｜国立国会図書館の「ジャパンサーチ」と「秀英体・活版印刷デジタルライブラリー」が連携
 - 2026-12-17｜鴻海｜Hon Hai Technology Group (Foxconn) and ElectroMobility Poland Advance Toward 1st Locally Developed EV With JV Deal
 - 2026-12-17｜理研｜ヒトゲノムの「二重の暗号設計」を解明

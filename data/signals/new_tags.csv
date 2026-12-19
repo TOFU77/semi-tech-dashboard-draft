@@ -26,3 +26,9 @@ HAPS,T22,成層圏通信・衛星通信の電波干渉の記事が未分類,ITU-
 Kubernetes,T23,AIクラウド基盤のシステムソフトの記事が未分類。クラウド運用の記事まで拾い過ぎる可能性があるので要判断,日本初、「Infrinia AI Cloud OS」が「Kubernetes Conformance」と「Kubernetes AI Conformance」の二つの認証を取得（ソフトバンク）,候補（2026-12-18）
 不正アクセス,T29,不正アクセス・情報漏洩の記事が未分類（「サイバー」「セキュリティ」の語が見出しに無い）,地球観測データ公開系情報システムへの不正アクセスによる情報漏洩（JAXA）,候補（2026-12-18）
 微細組織,T28,AIで材料の組織画像から特性を予測する記事が未分類,AIでセラミックスの微細組織画像から強度を予測する新技術を開発しました（産総研）,候補（2026-12-18）
+本人確認,T29,本人確認・ID認証の記事が2件未分類。金融・行政の窓口業務の記事まで拾う可能性があるので要判断,パナソニック コネクトの本人確認ソリューションが、足利銀行の全134店舗の窓口に本格導入（パナソニック コネクト）,候補（2026-12-20）
+図面,T28,製造業の図面をAIで活用する記事が未分類,製造業の図面を情報資産に変えるAIサービスの機能を拡充（DNP）,候補（2026-12-20）
+Terafab,T07|T06,SpaceX・Tesla の自社半導体工場の記事が未分類,Breaking Ground on Terafab in Texas（SpaceX）,候補（2026-12-20）
+Starlink,T22,衛星通信の記事が未分類,THE FUTURE OF STARLINK DIRECT TO CELL（SpaceX）,候補（2026-12-20）
+mobile network,T22,衛星による携帯通信網の記事が未分類（見出しに Starlink の語が無い）,BUILDING THE WORLD’S MOST ADVANCED MOBILE NETWORK（SpaceX）,候補（2026-12-20）
+Compute Partnership,T11,AI計算基盤の提供の記事が未分類（compute 単体は拾い過ぎる可能性）,New Compute Partnership with Anthropic（SpaceX）,候補（2026-12-20）

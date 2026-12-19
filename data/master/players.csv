@@ -63,3 +63,5 @@ ASE,"ASE Technology Holding Co., Ltd.（日月光）",TW,https://www.aseglobal.c
 IBM,International Business Machines Corporation,US,https://newsroom.ibm.com/announcements,常設,海外,量子・先端ロジック研究・プロセッサ（T21・T06・T10）。全社一覧のうち半導体・量子・計算機の見出しのみ採る
 鴻海,鴻海精密工業股份有限公司（Hon Hai / Foxconn）,TW,https://www.foxconn.com/en-us/press-center/press-releases/latest-news,常設,海外,電子機器受託製造・AIサーバ・EV（T11・T24）。英語版。年ごとの最新10件だけ読める
 MediaTek,MediaTek Inc.,TW,https://www.mediatek.com/press-room,常設,海外,モバイルSoC・無線（T10・T16）
+SpaceX,Space Exploration Technologies Corp.,US,https://www.spacex.com/updates/,常設,海外,衛星通信 Starlink・AI計算基盤・自社半導体工場 Terafab（T22・T11・T06・T07）。IR・Updates・旧 xAI のニュース（spacexsi.com）の3経路。半導体・計算機・通信の見出しのみ採る
+Tesla,"Tesla, Inc.",US,https://ir.tesla.com/press,常設,海外,AIチップ・Terafab・ロボット・電池（T11・T06・T24・T26）。公式サイト（www・ir とも）が自動取得を拒否（403）のため未収集

@@ -507,3 +507,30 @@ date_after = true   # 日付は見出しの後ろにある
 link_pattern = "mediatek\\.com/press-room/[a-z0-9-]+$"
 min_title_len = 15
 exclude_title = ["earnings", "financial results", "quarter", "fiscal", "dividend", "investor", "conference call", "webcast", "webinar", "executive", "board", "appoint", "appointed", "appointment", "CEO", "CFO", "retire", "retirement", "sponsorship", "award", "community", "sustainability report", "ESG", "event", "trade show", "to present at", "to participate", "to host", "keynote", "media alert", "shareholder", "annual meeting", "annual report", "notes offering", "share repurchase"]
+
+[[org]]
+id = "SpaceX"
+# 読み方の違う3経路（[[org.sources]]）。除外語・採用語は3経路共通。打ち上げ・機体・Grok のモデル発表が大半なので、include_title で半導体・計算機・通信・データセンターの見出しだけを残す
+include_title = ["Terafab", "chip", "semiconductor", "silicon", "fab", "GPU", "compute", "supercomputer", "Colossus", "Starmind", "data center", "datacenter", "orbital data", "Starlink", "satellite", "direct to cell", "Direct2Cell", "mobile network", "spectrum", "laser", "xAI joins"]
+exclude_title = ["earnings", "financial results", "quarter", "fiscal", "dividend", "investor", "conference call", "webcast", "webinar", "executive", "board", "appoint", "appointed", "appointment", "CEO", "CFO", "retire", "retirement", "sponsorship", "award", "community", "sustainability report", "ESG", "event", "trade show", "to present at", "to participate", "to host", "keynote", "media alert", "shareholder", "annual meeting", "annual report", "notes offering", "share repurchase", "bond", "public offering", "Wells Fargo", "Goldman Sachs"]
+
+[[org.sources]]
+# IR のプレスリリース。一覧ページは JavaScript で描くが、中身はこの JSON（Q4 の仕組み、全件が1回で返る）
+list_urls = ["https://ir.spacex.com/feed/PressRelease.svc/GetPressReleaseList?LanguageId=1&bodyType=0&pressReleaseDateFilter=3&categoryId=1cb807d2-208f-4bc3-9133-6a9ad45ac3b0&pageSize=-1&pageNumber=0&tagList=&includeTags=true&year=-1&excludeSelection=1"]
+json_fields = ["Headline", "LinkToDetailPage", "PressReleaseDate"]
+date_format = "%m/%d/%Y"
+link_pattern = "ir\\.spacex\\.com/"
+
+[[org.sources]]
+# spacex.com の Updates。1ページに全記事が並び、記事ごとの URL は #識別名。中身の JSON を読む
+list_urls = ["https://content.spacex.com/api/spacex-website/updates"]
+json_fields = ["title", "updateId", "date"]
+url_format = "https://www.spacex.com/updates#{}"
+link_pattern = "spacex\\.com/updates#[a-z0-9-]+$"
+
+[[org.sources]]
+# 旧 xAI（2026年2月に SpaceX が吸収合併）のニュース。x.ai/news は spacexsi.com/news に転送される
+list_urls = ["https://spacexsi.com/news"]
+link_pattern = "spacexsi\\.com/news/[a-z0-9.-]+$"
+strip_title = ["^Read post : ", "^(Product|Company|API|Research)\\s+[A-Z][a-z]{2} \\d{1,2}, 20\\d{2}\\s+", "^Grok [\\d.]+ [A-Z][a-z]{2} 20\\d{2}$"]   # 最後は上部の年表のリンク（日付が月まで）
+min_title_len = 6
