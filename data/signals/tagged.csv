@@ -526,7 +526,7 @@ STMicro,2026-11-04,"STMicroelectronics’ STM32H7P MCUs embed digital signal pro
 STMicro,2026-11-04,STMicroelectronics streamlines AI model development for STM32 developers,https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-streamlines-ai-model-development-for-stm32-developers-n4800.html,2026-12-13,採用,STM32,T10
 STMicro,2026-11-04,STMicroelectronics reveals advanced microcontrollers for real-time power control in AI datacenters and robotics,https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-reveals-advanced-microcontrollers-for-real-time-power-control-in-ai-datacenters-and-robotics-p4797.html,2026-12-13,採用,microcontroller|datacenter|robotics,T10|T11|T24
 STMicro,2026-11-04,"STM32 Summit 2026: STMicroelectronics announces its unified MCU platform, addressing technology convergence across industrial, automotive and physical AI applications",https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-announces-its-unified-mcu-platform-addressing-technology-convergence-across-industrial-automotive-and-physical-ai-applications-t4802.html,2026-12-13,採用,Physical AI|STM32|MCU,T24|T10
-Qualcomm,2026-11-04,SpaceX Selects Qualcomm to Accelerate Starlink Mobile’s Nationwide 5G Network,https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi,2026-12-18,採用,5G,T22
+Qualcomm,2026-11-04,SpaceX Selects Qualcomm to Accelerate Starlink Mobile’s Nationwide 5G Network,https://www.qualcomm.com/news/releases/2026/11/spacex-selects-qualcomm-to-accelerate-starlink-mobile-s-nationwi,2026-12-18,採用,Starlink|5G,T22
 Preferred Networks,2026-11-04,PFN、スーパーコンピュータの国際会議SC26にMN-Coreシリーズを出展,https://www.preferred.jp/ja/news/pr20261104,2026-12-13,除外,,
 Microsoft,2026-11-04,Predicting and detecting failures: How Azure strengthens reliability for mission-critical workloads,https://azure.microsoft.com/en-us/blog/predicting-and-detecting-failures-how-azure-strengthens-reliability-for-mission-critical-workloads/,2026-12-18,除外,,
 Infineon,2026-11-04,Infineon redefines real-time compute and control for software-defined vehicles and Physical AI with new AURIX™ RC1,https://www.infineon.com/press-release/2026/infpr202611-026,2026-12-13,採用,software-defined vehicle|Physical AI,T23|T24
@@ -1046,7 +1046,7 @@ Apple,2026-09-11,"Get ready to experience iPhone 18 Pro, the new Apple Watch lin
 ルネサス,2026-09-10,高度なHMI機器からIoTエッジ機器までカバーする、64ビットMPU「RZ/G3L」、「RZ/G3SE」を発売,https://www.renesas.com/ja/about/newsroom/renesas-launches-64-bit-rzg3l-and-rzg3se-mpus-advanced-hmi-and-iot-edge-systems,2026-12-12,採用,MPU,T10
 パナソニック コネクト,2026-09-10,パナソニック アビオニクスのAstrova 4K OLEDが、機内エンゲージメントシステムとして初めてEyesafeディスプレイ要件3.0認証を取得,https://news.panasonic.com/jp/topics/206858.html,2026-12-13,未分類,ディスプレイ,
 ソフトバンク,2026-09-10,「iPhone Duo」「iPhone 18 Pro」「iPhone 18 Pro Max」「Apple Watch Series 12」「Apple Watch Ultra 4」「AirPods 5」を“ソフトバンク”で発売～「iPhone 18 Pro」「iPhone 18 Pro Max」および最新のApple Watchは9月12日に、「iPhone Duo」は10月16日に、それぞれ予約受け付けを開始～,https://www.softbank.jp/corp/news/press/sbkk/2026/20260910_02/,2026-12-12,除外,,
-ソフトバンク,2026-09-10,「SoftBank Starlink Direct」、9月28日から海外で利用可能に～4カ国で提供を開始し、対象の国・地域を順次拡大～,https://www.softbank.jp/corp/news/press/sbkk/2026/20260910_01/,2026-12-12,未分類,,
+ソフトバンク,2026-09-10,「SoftBank Starlink Direct」、9月28日から海外で利用可能に～4カ国で提供を開始し、対象の国・地域を順次拡大～,https://www.softbank.jp/corp/news/press/sbkk/2026/20260910_01/,2026-12-12,採用,Starlink,T22
 TSMC,2026-09-10,TSMC August 2026 Revenue Report,https://pr.tsmc.com/english/news/3340,2026-12-13,除外,,
 Preferred Networks,2026-09-10,NEDO K Program「小型無人機の自律制御・分散制御技術の研究開発」において航路の自動生成デモが可能な段階に到達,https://www.preferred.jp/ja/news/pr20260910,2026-12-13,未分類,,
 NVIDIA,2026-09-10,NVIDIA and Palantir Bring Sovereign Intelligence to Critical Supply Chains,https://nvidianews.nvidia.com/news/nvidia-and-palantir-bring-sovereign-intelligence-to-critical-supply-chains,2026-12-13,採用,supply chain,T29
@@ -1270,7 +1270,7 @@ NTTドコモビジネス,2026-08-17,NTTドコモビジネスとエクサウィ�
 Microsoft,2026-08-17,Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Cloud-Native Application Platforms,https://azure.microsoft.com/en-us/blog/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-cloud-native-application-platforms/,2026-12-18,除外,,
 Broadcom,2026-08-17,"VMware Explore 2026 Brings Technical Sessions, Labs and Certs to IT Practitioners, Arming them for the Private AI Cloud Era",https://www.broadcom.com/company/news/product-releases/64631,2026-12-18,除外,,
 SpaceX,2026-08-14,Grok 4.6 in GitHub Copilot,https://spacexsi.com/news/grok-4-6-github-copilot,2026-12-19,除外,,
-NTTドコモビジネス,2026-08-14,Starlinkと「docomo Starlink Direct」の機能拡充に向け「Starlink Mobile V2」の契約に合意,https://www.ntt.com/about-us/press-releases/news/article/2026/0814.html,2026-12-12,未分類,,
+NTTドコモビジネス,2026-08-14,Starlinkと「docomo Starlink Direct」の機能拡充に向け「Starlink Mobile V2」の契約に合意,https://www.ntt.com/about-us/press-releases/news/article/2026/0814.html,2026-12-12,採用,Starlink,T22
 理研,2026-08-13,冬の低温が植物再生を促進する仕組みを解明,https://www.riken.jp/press/2026/20260813_1/index.html,2026-12-12,未分類,,
 富士フイルム,2026-08-13,2026年8月13日からの大雨により被災した富士フイルム製品の特別修理料金対応についてのお知らせ,https://www.fujifilm.com/jp/ja/news/list/13852,2026-12-12,除外,,
 マイクロン,2026-08-13,Micron Ventures Launches $250 Million Fund to Invest in the Next Generation of AI,https://investors.micron.com/news/press-release/2026/Micron-Ventures-Launches-250-Million-Fund-to-Invest-in-the-Next-Generation-of-AI/default.aspx,2026-12-12,未分類,,
@@ -1315,7 +1315,7 @@ JAXA,2026-08-07,H3ロケット9号機による「みちびき7号機」の打上
 テルモ,2026-08-06,「令和8年熊本地震」被災地への支援について,https://www.terumo.co.jp/newsrelease/detail/20260806/11496,2026-12-13,未分類,,
 キオクシア,2026-08-06,令和8年熊本地震による被害に対する支援について,https://www.kioxia.com/ja-jp/about/news/2026/20260806-1.html,2026-12-12,未分類,,
 アドバンテスト,2026-08-06,トピックス 令和8年熊本地震に対する当社の支援について,https://www.advantest.com/ja/news/2026/20260806.html,2026-12-12,未分類,,
-SpaceX,2026-08-06,Breaking Ground on Terafab in Texas,https://www.spacex.com/updates#terafab,2026-12-19,未分類,,
+SpaceX,2026-08-06,Breaking Ground on Terafab in Texas,https://www.spacex.com/updates#terafab,2026-12-19,採用,Terafab,T07|T06
 SUMCO,2026-08-06,剰余金の配当（中間配当）に関するお知らせ,https://ssl4.eir-parts.net/doc/3436/tdnet/2864803/00.pdf,2026-12-13,除外,,
 SUMCO,2026-08-06,2026年12月期 第2四半期決算説明会資料,https://ssl4.eir-parts.net/doc/3436/tdnet/2864802/00.pdf,2026-12-13,除外,,
 SUMCO,2026-08-06,2026年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結）,https://ssl4.eir-parts.net/doc/3436/tdnet/2864795/00.pdf,2026-12-13,除外,,
@@ -1377,7 +1377,7 @@ Apple,2026-08-03,"Leagues Cup kicks off tomorrow, August 4, on Apple TV",https:/
 ルネサス,2026-07-31,高崎工場の段階的な生産終了および研究開発機能の維持・強化について,https://www.renesas.com/ja/about/newsroom/renesas-takasaki-factory-073126,2026-12-12,未分類,,
 ソフトバンク,2026-07-31,セブン-イレブンのリアル店舗とデジタルを融合させ、次世代のお客様体験および次世代生活インフラの共創へ,https://www.softbank.jp/corp/news/press/sbkk/2026/20260731_02/,2026-12-12,未分類,,
 キオクシア,2026-07-31,FTSE Russellの３つのESG投資指数の構成銘柄に初選定,https://www.kioxia-holdings.com/ja-jp/news/2026/20260731-1.html,2026-12-12,未分類,,
-NTTドコモビジネス,2026-07-31,令和8年熊本地震に伴い、「Starlink Business」やスマートフォンなどを無償で提供,https://www.ntt.com/about-us/press-releases/news/article/2026/0731_2.html,2026-12-12,未分類,,
+NTTドコモビジネス,2026-07-31,令和8年熊本地震に伴い、「Starlink Business」やスマートフォンなどを無償で提供,https://www.ntt.com/about-us/press-releases/news/article/2026/0731_2.html,2026-12-12,採用,Starlink,T22
 NTTドコモビジネス,2026-07-31,「docomo business RINK® WANセキュリティ」においてサプライチェーン・企業グループ全体を守る「脅威情報共有」の提供開始,https://www.ntt.com/about-us/press-releases/news/article/2026/0731.html,2026-12-12,採用,セキュリティ,T29
 JSR,2026-07-31,令和８年熊本地震に対する被災地・被災者への支援について,https://www.jsr.co.jp/news/2026/20260731.html,2026-12-13,未分類,,
 理研,2026-07-30,生体情報処理の高度化には“跳躍”がある,https://www.riken.jp/press/2026/20260730_2/index.html,2026-12-12,未分類,,
@@ -2366,7 +2366,7 @@ Preferred Networks,2026-04-03,自律稼働デバイス向けの視覚言語モ�
 テルモ,2026-04-02,テルモ、遠位橈骨動脈用止血デバイス「TR Band™ Distal」を発売 カテーテル治療時の安全かつ確実な止血を目指すと共に、簡便な止血管理にも寄与,https://www.terumo.co.jp/newsrelease/detail/20260402/11256,2026-12-13,採用,カテーテル,T27
 ソフトバンク,2026-04-02,「Starlink」を活用した衛星とスマートフォンとの直接通信サービスの提供について,https://www.softbank.jp/corp/news/press/sbkk/2026/20260402_01/,2026-12-12,除外,,
 キオクシア,2026-04-02,AI・GPU 主導のワークロードに最適化したSuper High IOPS SSD「KIOXIA GPシリーズ」が、CFMS 2026の「フラッシュメモリ＆SSD AIリーダーシップ賞」を受賞,https://www.kioxia.com/ja-jp/business/news/2026/20260402-1.html,2026-12-12,採用,フラッシュメモリ|GPU|SSD,T13|T11
-NTTドコモビジネス,2026-04-02,Starlink衛星とスマートフォンの直接通信サービス「docomo Starlink Direct」を4月27日から提供開始,https://www.ntt.com/about-us/press-releases/news/article/2026/0402.html,2026-12-12,未分類,,
+NTTドコモビジネス,2026-04-02,Starlink衛星とスマートフォンの直接通信サービス「docomo Starlink Direct」を4月27日から提供開始,https://www.ntt.com/about-us/press-releases/news/article/2026/0402.html,2026-12-12,採用,Starlink,T22
 JSR,2026-04-02,臨時報告書（財政状態、経営成績及びキャッシュ・フローの状況に著しい影響を与える事象）,https://www.jsr.co.jp/news/assets/pdf/8af7c6876b89a6ef53b8dac21614f26a.pdf,2026-12-13,除外,,
 IBM,2026-04-02,First-Ever ‘Masters at Madison Square Park’ Watch Party Tee’d Up for April 9-12,https://newsroom.ibm.com/2026-04-02-first-ever-masters-at-madison-square-park-watch-party-teed-up-for-april-9-12,2026-12-18,除外,,
 IBM,2026-04-02,IBM Announces Strategic Collaboration with Arm to Shape the Future of Enterprise Computing,https://newsroom.ibm.com/2026-04-02-ibm-announces-strategic-collaboration-with-arm-to-shape-the-future-of-enterprise-computing,2026-12-18,未分類,,
@@ -2639,7 +2639,7 @@ Apple,2026-03-04,Say hello to MacBook Neo,https://www.apple.com/newsroom/2026/03
 ソフトバンク,2026-03-03,「iPhone 17e」と新しい「iPad Air」を3月11日に発売〜予約受け付けを3月4日に開始〜,https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_02/,2026-12-12,除外,,
 ソフトバンク,2026-03-03,PayPay株式会社による米国預託株式の米国内での新規公開に向けたロードショー開始に関するお知らせ,https://www.softbank.jp/corp/news/press/sbkk/2026/20260303_01/,2026-12-12,除外,,
 NVIDIA,2026-03-03,NVIDIA CEO Jensen Huang and Global Technology Leaders to Showcase Age of AI at GTC 2026,https://nvidianews.nvidia.com/news/nvidia-ceo-jensen-huang-and-global-technology-leaders-to-showcase-age-of-ai-at-gtc-2026,2026-12-13,除外,,
-MediaTek,2026-03-03,MediaTek Demonstrates Emergency Satellite Services for Mobile Devices with Starlink Mobile,https://www.mediatek.com/press-room/mediatek-demonstrates-emergency-satellite-services-for-mobile-devices-with-starlink-mobile,2026-12-18,未分類,,
+MediaTek,2026-03-03,MediaTek Demonstrates Emergency Satellite Services for Mobile Devices with Starlink Mobile,https://www.mediatek.com/press-room/mediatek-demonstrates-emergency-satellite-services-for-mobile-devices-with-starlink-mobile,2026-12-18,採用,Starlink,T22
 Apple,2026-03-03,Apple introduces MacBook Pro with all-new M5 Pro and M5 Max,https://www.apple.com/newsroom/2026/03/apple-introduces-macbook-pro-with-all-new-m5-pro-and-m5-max/,2026-12-18,採用,M5 Pro|M5 Max,T10
 Apple,2026-03-03,Apple debuts M5 Pro and M5 Max to supercharge demanding pro workflows,https://www.apple.com/newsroom/2026/03/apple-debuts-m5-pro-and-m5-max-to-supercharge-the-most-demanding-pro-workflows/,2026-12-18,採用,M5 Pro|M5 Max,T10
 Apple,2026-03-03,Apple introduces the new MacBook Air with M5,https://www.apple.com/newsroom/2026/03/apple-introduces-the-new-macbook-air-with-m5/,2026-12-18,未分類,,
@@ -3155,7 +3155,7 @@ Infineon,2025-12-16,Infineon and Lenovo accelerate next level of autonomous driv
 オリンパス,2025-12-15,オリンパス、メドテックにおけるリーダーシップ強化に向けベンチャーキャピタルへの出資を3倍に拡大,https://www.olympus.co.jp/news/2025/nr02954.html,2026-12-13,未分類,,
 アドバンテスト,2025-12-15,「SEMICON Japan 2025」に出展,https://www.advantest.com/ja/news/2025/20251215.html,2026-12-12,除外,,
 STMicro,2025-12-15,5 questions to Remi El-Ouazzane on ST’s strategic position in the LEO market,https://newsroom.st.com/media-center/press-item.html/f0014.html,2026-12-13,未分類,,
-STMicro,2025-12-15,STMicroelectronics and SpaceX celebrate a decade-long partnership key to Starlink global connectivity,https://newsroom.st.com/media-center/press-item.html/t4741.html,2026-12-13,未分類,,
+STMicro,2025-12-15,STMicroelectronics and SpaceX celebrate a decade-long partnership key to Starlink global connectivity,https://newsroom.st.com/media-center/press-item.html/t4741.html,2026-12-13,採用,Starlink,T22
 Rapidus,2025-12-15,Rapidus、『SEMICON Japan 2025』に出展,https://www.rapidus.inc/news_topics/news-info/semicon-japan-2025/,2026-12-12,除外,,
 NVIDIA,2025-12-15,NVIDIA Debuts Nemotron 3 Family of Open Models,https://nvidianews.nvidia.com/news/nvidia-debuts-nemotron-3-family-of-open-models,2026-12-13,未分類,,
 NTTドコモビジネス,2025-12-15,NTTドコモビジネスとNTTドコモが協賛するJLPGAツアー「NTTドコモビジネスレディス」の開催が決定！,https://www.ntt.com/about-us/press-releases/news/article/2025/1215.html,2026-12-12,未分類,,
@@ -3929,7 +3929,7 @@ Apple,2025-09-09,Apple announces Final Cut Camera 2.0,https://www.apple.com/news
 ASML,2025-09-09,"ASML, Mistral AI enter strategic partnership",https://investor.asml.com/news-releases/news-release-details/asml-mistral-ai-enter-strategic-partnership,2026-12-13,未分類,,
 富士通,2025-09-08,AIの軽量化・省電力を実現する生成AI再構成技術を開発し、富士通の大規模言語モデル「Takane」を強化,https://global.fujitsu/ja-jp/pr/news/2025/09/08-01,2026-12-12,未分類,,
 ソフトバンク,2025-09-08,データセンターの設備の構築や保守作業などの自動化に向けて、ロボットフレンドリーな仕様のサーバーラックを開発～ケーブルレス構造によりサーバーの設置や保守作業などでのロボットの活用を推進～,https://www.softbank.jp/corp/news/press/sbkk/2025/20250908_01/,2026-12-12,採用,ロボット,T24
-SpaceX,2025-09-08,THE FUTURE OF STARLINK DIRECT TO CELL,https://www.spacex.com/updates#dtc-gen2-spectrum,2026-12-19,未分類,,
+SpaceX,2025-09-08,THE FUTURE OF STARLINK DIRECT TO CELL,https://www.spacex.com/updates#dtc-gen2-spectrum,2026-12-19,採用,Starlink,T22
 STMicro,2025-09-08,STMicroelectronics sets 20-year availability for popular automotive microcontrollers,https://newsroom.st.com/media-center/press-item.html/n4718.html,2026-12-13,採用,microcontroller,T10
 理研,2025-09-06,意識が変える学習の運命,https://www.riken.jp/press/2025/20250906_1/index.html,2026-12-12,未分類,,
 理研,2025-09-05,温室効果ガス削減効果を高めたダイズ・根粒菌共生系を開発,https://www.riken.jp/press/2025/20250905_4/index.html,2026-12-12,未分類,,
@@ -4336,7 +4336,7 @@ JAXA,2025-06-29,温室効果ガス・水循環観測技術衛星「いぶきGW�
 テルモ,2025-06-27,テルモ、子会社クイレム・メディカルの清算手続きを開始,https://www.terumo.co.jp/newsrelease/detail/20250627/10831,2026-12-13,未分類,,
 ソフトバンク,2025-06-27,支配株主等に関する事項について,https://www.softbank.jp/corp/news/press/sbkk/2025/20250627_01/,2026-12-12,除外,,
 オリンパス,2025-06-27,米国食品医薬品局による会津オリンパス製の一部医療機器に関する輸入警告について,https://www.olympus.co.jp/news/2025/nr02861.html,2026-12-13,未分類,,
-NTTドコモビジネス,2025-06-27,「Skydio Dock for X10」とStarlinkを組み合わせレベル3.5飛行での遠隔点検に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0627.html,2026-12-12,未分類,,
+NTTドコモビジネス,2025-06-27,「Skydio Dock for X10」とStarlinkを組み合わせレベル3.5飛行での遠隔点検に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0627.html,2026-12-12,採用,Starlink,T22
 JAXA,2025-06-27,温室効果ガス・水循環観測技術衛星（GOSAT-GW）の打上げ時刻および打上げ時間帯,https://www.jaxa.jp/press/2025/06/20250627-1_j.html,2026-12-13,除外,,
 理研,2025-06-26,「顧みられない熱帯病」マイセトーマ 病巣の保護構造形成メカニズムを解明,https://www.riken.jp/press/2025/20250626_1/index.html,2026-12-12,未分類,,
 東京エレクトロン,2025-06-26,「第14回日本 HR チャレンジ大賞」を受賞,https://www.tel.co.jp/news/topics/2025/20250626_001.html,2026-12-12,未分類,,
@@ -4371,7 +4371,7 @@ IBM,2025-06-24,"Parsons Corporation is Ready Now to Build America’s Brand New,
 Samsung,2025-06-23,Inside the Chip: The Fascinating Journey of Semiconductor Manufacturing – Part 3,https://news.samsungsemiconductor.com/global/inside-the-chip-the-fascinating-journey-of-semiconductor-manufacturing-part-3/,2026-12-18,未分類,,
 STMicro,2025-06-23,STMicroelectronics Announces Status of Common Share Repurchase Program,https://newsroom.st.com/media-center/press-item.html/c3344.html,2026-12-13,除外,,
 Rapidus,2025-06-23,Rapidus、シーメンスと2nm半導体設計に向け協業を開始,https://www.rapidus.inc/news_topics/news-info/rapidus-announces-collaboration-with-siemens-for-2nm-semiconductor-design/,2026-12-12,採用,2nm,T06
-NTTドコモビジネス,2025-06-23,東京港埠頭でドローンポート「Skydio Dock for X10」とStarlinkを活用した迅速な状況確認の実証実験に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0623_2.html,2026-12-12,未分類,,
+NTTドコモビジネス,2025-06-23,東京港埠頭でドローンポート「Skydio Dock for X10」とStarlinkを活用した迅速な状況確認の実証実験に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0623_2.html,2026-12-12,採用,Starlink,T22
 NTTドコモビジネス,2025-06-23,無料で学べるイベント「NTTドリームキッズ 2025」を開催！,https://www.ntt.com/about-us/press-releases/news/article/2025/0623.html,2026-12-12,未分類,,
 Microsoft,2025-06-23,"Celebrating innovation, scale, and real-world impact with Serverless Compute on Azure",https://azure.microsoft.com/en-us/blog/celebrating-innovation-scale-and-real-world-impact-with-serverless-compute-on-azure/,2026-12-18,除外,,
 IBM,2025-06-23,IBM and RIKEN Unveil First IBM Quantum System Two Outside of the U.S.,https://newsroom.ibm.com/2025-06-23-ibm-and-riken-unveil-first-ibm-quantum-system-two-outside-of-the-u-s,2026-12-18,採用,quantum,T21
@@ -4436,7 +4436,7 @@ JSR,2025-06-16,臨時報告書（財政状態、経営成績及びキャッシ�
 富士フイルム,2025-06-12,「フジノンレンズ XF23mmF2.8 R WR」新発売,https://www.fujifilm.com/jp/ja/news/list/12429,2026-12-12,除外,,
 キオクシア,2025-06-12,「KIOXIA AiSAQ™」が「Interop Tokyo 2025」の「Best of Show Award」の「ネットワークインフラ（AIインフラ）部門」で審査員特別賞を受賞,https://www.kioxia.com/ja-jp/business/news/2025/20250612-1.html,2026-12-12,未分類,,
 imec,2025-06-12,Record-breaking RF GaN-on-Si transistor performance for high-efficiency 6G power amplifiers,https://www.imec-int.com/en/press/imec-achieves-record-breaking-rf-gan-si-transistor-performance-high-efficiency-6g-power,2026-12-13,採用,transistor|amplifier|GaN|6G,T06|T15|T17|T22
-NTTドコモビジネス,2025-06-12,NTT Com、日本で初めてStarlinkを活用したスライシングの実証実験に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0612_2.html,2026-12-12,未分類,,
+NTTドコモビジネス,2025-06-12,NTT Com、日本で初めてStarlinkを活用したスライシングの実証実験に成功,https://www.ntt.com/about-us/press-releases/news/article/2025/0612_2.html,2026-12-12,採用,Starlink,T22
 NTTドコモビジネス,2025-06-12,「Interop Tokyo 2025 Best of Show Award」においてNTT Comの「APN専用線プラン powered by IOWN®」がAPN部門グランプリを受賞,https://www.ntt.com/about-us/press-releases/news/article/2025/0612.html,2026-12-12,未分類,,
 AMD,2025-06-12,"AMD Unveils Vision for an Open AI Ecosystem, Detailing New Silicon, Software and Systems at Advancing AI 2025",https://newsroom.amd.com/news/amd-unveils-vision-for-an-open-ai-ecosystem-detai/,2026-12-13,未分類,,
 理研,2025-06-11,装着型運動アシストロボットのAI駆動型制御手法を開発,https://www.riken.jp/press/2025/20250611_2/index.html,2026-12-12,採用,ロボット,T24
@@ -4795,7 +4795,7 @@ JSR,2025-04-22,株式会社医学生物学研究所およびJSRライフサイ�
 理研,2025-04-21,前頭側頭型認知症モデルマウスの開発,https://www.riken.jp/press/2025/20250421_2/index.html,2026-12-12,未分類,,
 理研,2025-04-21,変形性関節症の遺伝子座を962カ所発見,https://www.riken.jp/press/2025/20250421_1/index.html,2026-12-12,未分類,,
 パナソニック コネクト,2025-04-21,大阪大学附属図書館全4館に世界最高水準の顔認証を導入、 国立大学初、入館ゲートと自動貸出返却装置を顔認証で利用可能に,https://news.panasonic.com/jp/press/jn250421-1,2026-12-13,未分類,,
-NTTドコモビジネス,2025-04-21,災害時や山間部などの屋外環境においてもStarlink Businessアンテナを安全かつ効率的に運搬可能な可搬用リュックの販売開始,https://www.ntt.com/about-us/press-releases/news/article/2025/0421.html,2026-12-12,未分類,,
+NTTドコモビジネス,2025-04-21,災害時や山間部などの屋外環境においてもStarlink Businessアンテナを安全かつ効率的に運搬可能な可搬用リュックの販売開始,https://www.ntt.com/about-us/press-releases/news/article/2025/0421.html,2026-12-12,採用,Starlink,T22
 JAXA,2025-04-21,大西卓哉宇宙飛行士のISS船長（ISSコマンダー）就任,https://www.jaxa.jp/press/2025/04/20250421-1_j.html,2026-12-13,未分類,,
 IBM,2025-04-21,IBM Introduces Industry Solutions for AI Powered Experience Orchestration with Adobe,https://newsroom.ibm.com/2025-04-21-ibm-introduces-industry-solutions-for-ai-powered-experience-orchestration-with-adobe,2026-12-18,除外,,
 理研,2025-04-18,「オートファジー」が植物の接木に関与,https://www.riken.jp/press/2025/20250418_1/index.html,2026-12-12,未分類,,
@@ -5660,7 +5660,7 @@ Apple,2024-12-05,MLS Cup streams free on Apple TV this Saturday,https://www.appl
 ソフトバンク,2024-12-04,PXPがソフトバンクをリードインベスターとするシリーズAラウンドで総額15億円の資金調達を実施～軽量でフレキシブルかつエネルギー変換効率が高いPXPの次世代太陽電池を実用化し、さまざまな用途での活用を目指す～,https://www.softbank.jp/corp/news/press/sbkk/2024/20241204_01/,2026-12-12,採用,電池,T26
 キオクシア,2024-12-04,キオクシアの車載向けUFS 4.0準拠の組み込み式フラッシュメモリがAutomotive SPICE レベル 2認証を取得,https://www.kioxia.com/ja-jp/business/news/2024/20241204-1.html,2026-12-12,採用,フラッシュメモリ|UFS,T13
 Synopsys,2024-12-04,Synopsys Posts Financial Results for Fourth Quarter and Fiscal Year 2024,https://news.synopsys.com/2024-12-04-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2024,2026-12-18,除外,,
-NTTドコモビジネス,2024-12-04,福島県昭和村で自律飛行型ドローン「Skydio X10」と低軌道衛星「Starlink Business」を活用した夜間人物探索に成功,https://www.ntt.com/about-us/press-releases/news/article/2024/1204.html,2026-12-12,未分類,,
+NTTドコモビジネス,2024-12-04,福島県昭和村で自律飛行型ドローン「Skydio X10」と低軌道衛星「Starlink Business」を活用した夜間人物探索に成功,https://www.ntt.com/about-us/press-releases/news/article/2024/1204.html,2026-12-12,採用,Starlink,T22
 理研,2024-12-03,マウス臓器の透明化と解析のプロトコルを確立,https://www.riken.jp/press/2024/20241203_1/index.html,2026-12-12,未分類,,
 STMicro,2024-12-03,Ampere and STMicroelectronics collaborate on powerbox with long term supply for silicon carbide,https://newsroom.st.com/media-center/press-item.html/c3299.html,2026-12-13,採用,silicon carbide,T17
 Rapidus,2024-12-03,Rapidus半導体製造工場の排水に関する協定の締結について,https://www.rapidus.inc/news_topics/news-info/rapidus%e5%8d%8a%e5%b0%8e%e4%bd%93%e8%a3%bd%e9%80%a0%e5%b7%a5%e5%a0%b4%e3%81%ae%e6%8e%92%e6%b0%b4%e3%81%ab%e9%96%a2%e3%81%99%e3%82%8b%e5%8d%94%e5%ae%9a%e3%81%ae%e7%b7%a0%e7%b5%90%e3%81%ab%e3%81%a4/,2026-12-12,採用,半導体製造,T04
@@ -5757,7 +5757,7 @@ Apple,2024-11-20,Shazam hits 100 billion song recognitions,https://www.apple.com
 住友電気工業,2024-11-19,フレキシブルプリント回路製造時の排水からレアメタルを回収 国際資源循環に向け（株）ディーピーエスと契約締結,https://sumitomoelectric.com/jp/press/2024/11/prs129,2026-12-13,採用,資源循環,T26
 ソニーセミコン,2024-11-19,"Sony Semiconductor Solutions to Release an Industrial CMOS Image Sensor with Global Shutter for High-Speed Processing and High Pixel Count Offering an Expanded, High-Precision Product Lineup Supporting Faster Recognition and Inspection",https://www.sony-semicon.com/en/news/2024/2024111901.html,2026-12-12,採用,image sensor|CMOS,T18
 アドバンテスト,2024-11-19,V93000 EXA Scaleの新パワー・マルチプレクサ・カード「PMUX02 Power MUX」を発表,https://www.advantest.com/ja/news/2024/20241119.html,2026-12-12,未分類,,
-NTTドコモビジネス,2024-11-19,ドローンポートSkydio Dockと低軌道衛星Starlinkを活用した配水ポンプ場の自動巡回に成功,https://www.ntt.com/about-us/press-releases/news/article/2024/1119.html,2026-12-12,未分類,,
+NTTドコモビジネス,2024-11-19,ドローンポートSkydio Dockと低軌道衛星Starlinkを活用した配水ポンプ場の自動巡回に成功,https://www.ntt.com/about-us/press-releases/news/article/2024/1119.html,2026-12-12,採用,Starlink,T22
 Infineon,2024-11-19,Infineon and Quantinuum announce partnership to accelerate quantum computing towards meaningful real-world applications,https://www.infineon.com/press-release/2024/infxx202411-025,2026-12-13,採用,quantum,T21
 IBM,2024-11-19,Yonsei Deploys First IBM Quantum System One in the Republic of Korea,https://newsroom.ibm.com/2024-11-19-yonsei-deploys-first-ibm-quantum-system-one-in-the-republic-of-korea,2026-12-18,採用,quantum,T21
 IBM,2024-11-19,"Dun & Bradstreet Accelerates Procurement and Supplier Risk Decisions with AI Assistant, Powered by World-Class Data and IBM Technology","https://newsroom.ibm.com/2024-11-19-dun-bradstreet-accelerates-procurement-and-supplier-risk-decisions-with-ai-assistant,-powered-by-world-class-data-and-ibm-technology",2026-12-18,除外,,

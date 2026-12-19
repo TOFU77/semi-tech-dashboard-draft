@@ -28,7 +28,10 @@ Kubernetes,T23,AIクラウド基盤のシステムソフトの記事が未分類
 微細組織,T28,AIで材料の組織画像から特性を予測する記事が未分類,AIでセラミックスの微細組織画像から強度を予測する新技術を開発しました（産総研）,候補（2026-12-18）
 本人確認,T29,本人確認・ID認証の記事が2件未分類。金融・行政の窓口業務の記事まで拾う可能性があるので要判断,パナソニック コネクトの本人確認ソリューションが、足利銀行の全134店舗の窓口に本格導入（パナソニック コネクト）,候補（2026-12-20）
 図面,T28,製造業の図面をAIで活用する記事が未分類,製造業の図面を情報資産に変えるAIサービスの機能を拡充（DNP）,候補（2026-12-20）
-Terafab,T07|T06,SpaceX・Tesla の自社半導体工場の記事が未分類,Breaking Ground on Terafab in Texas（SpaceX）,候補（2026-12-20）
-Starlink,T22,衛星通信の記事が未分類,THE FUTURE OF STARLINK DIRECT TO CELL（SpaceX）,候補（2026-12-20）
-mobile network,T22,衛星による携帯通信網の記事が未分類（見出しに Starlink の語が無い）,BUILDING THE WORLD’S MOST ADVANCED MOBILE NETWORK（SpaceX）,候補（2026-12-20）
-Compute Partnership,T11,AI計算基盤の提供の記事が未分類（compute 単体は拾い過ぎる可能性）,New Compute Partnership with Anthropic（SpaceX）,候補（2026-12-20）
+Terafab,T07|T06,SpaceX・Tesla の自社半導体工場の記事が未分類,Breaking Ground on Terafab in Texas（SpaceX）,辞書に追加済み（2026-12-19 toru承認）
+Starlink,T22,衛星通信の記事が未分類,THE FUTURE OF STARLINK DIRECT TO CELL（SpaceX）,辞書に追加済み（2026-12-19 toru承認）
+mobile network,T22,衛星による携帯通信網の記事が未分類（見出しに Starlink の語が無い）,BUILDING THE WORLD’S MOST ADVANCED MOBILE NETWORK（SpaceX）,見送り（2026-12-19 toru）
+Compute Partnership,T11,AI計算基盤の提供の記事が未分類（compute 単体は拾い過ぎる可能性）,New Compute Partnership with Anthropic（SpaceX）,見送り（2026-12-19 toru）
+光ファイバー,T20|T21,原子と光ファイバーの接続の記事が未分類（量子技術への応用の可能性）。通信ケーブルの記事まで拾う可能性があるので要判断,100個以上の原子と光ファイバーを接続（理研）,候補（2026-12-20）
+Confidential,T29,処理中のデータを保護する技術とみられるクラウドの記事が未分類。一般語のため拾い過ぎる可能性があるので要判断,How Confidential Agents can help you achieve continuous compliance（Google）,候補（2026-12-20）
+自律運転,T28,設備の自律運転の記事が未分類。車両の自動運転とは別の語として製造DXに入れるか要判断,三菱電機と神鋼環境ソリューションが汚泥脱水設備の高度自律運転技術に関する共同開発契約を締結（三菱電機）,候補（2026-12-20）
