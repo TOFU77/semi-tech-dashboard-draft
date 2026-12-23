@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>絵を描く素子で計算する — 半導体産業の通史</title>
+  <link rel="stylesheet" href="../style.css">
+
+</head>
+<body>
+<header class="masthead">
+  <a class="series" href="../contents.html">半導体産業の通史</a>
+  <a class="back" href="https://tofu77.github.io/semi-tech-dashboard-draft/">本編に戻る</a>
+</header>
+<main>
+  <header>
+    <div class="chapter">第19頁　2000年代</div>
+    <h1>絵を描く素子で計算する</h1>
+  </header>
+  <hr>
+  <article>
+    <p>ゲームの映像を描く仕事のために作られていた素子に、別の使い方がないかと考える人々がいた。</p>
+    <p>たとえば水の流れを計算するときには、流れてゆく空間を小さな区画に分けて、それぞれの区画について似た計算を何度も行う。たくさんの点について同じような演算をするという点では、三次元の画像を描くときの仕事と似ているところがあった。</p>
+    <p>ゲーム用のGPUは、多くの小さな演算を同時にこなすための回路を持っていた。これを科学計算に使おうとする人々は、描画のための命令を工夫して計算を行っていた。使えるとはいっても、絵を描くための仕組みに合わせて、本来の計算を記述するのは手間がかかった。</p>
+    <p>二〇〇六年、NVIDIAは<a href="https://ja.wikipedia.org/wiki/CUDA" target="_blank" rel="noopener noreferrer">CUDA</a>という開発の仕組みを発表した。GPUに行わせたい計算を直接プログラムとして記述できるようにする仕事である。半導体を作る人のほかに、コンパイラや計算のためのライブラリを作る人、使い方を記した文書を整える人も必要になった。</p>
+    <p>研究室では、これまでの計算機よりも早く終わる仕事があるか、同じ答えが得られるかを調べることになる。GPUに向く計算もあれば、データの受け渡しに時間がかかってしまうものもある。一つの計算が速くなると、別の条件で計算を試せる機会が増え、これまで想像だけで考えていたことまで確かめられるようになった。</p>
+    <p>この時代にはまだ、のちの生成AIに使うために何万個ものGPUを並べた施設が、各地に用意されていたわけではない。研究者の仕事のためにコンパイラを改良したり、使いやすい計算の道具を揃えたりする仕事が、長い間続いたのである。</p>
+    <p>応用の当てがすべて決まってから、この仕事が始まったわけではなかった。何に使うのかという問いが開かれたまま、使える道具を用意した人々がいたことを記しておきたい。</p>
+  </article>
+  <div class="ending" aria-hidden="true">・　・　・</div>
+  <nav class="pages" aria-label="ページ移動">
+    <a class="page-link" href="../C16/">‹ 前の頁</a>
+    <a class="page-count" href="../contents.html">19 / 34</a>
+    <button class="page-link" disabled>次の頁 ›</button>
+  </nav>
+  <details>
+    <summary>この頁の資料</summary>
+    <p>本編 C17（CUDA(2006)、応用は未定、AI21社 4.2）をもとに再構成した読み物。筆者が実際に見聞きしたという記録ではない。本文中のリンクから関連するWikipedia項目を開ける。</p>
+    <ul>
+      <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html" target="_blank" rel="noopener noreferrer">NVIDIA — CUDA Programming Guide</a></li>
+    </ul>
+  </details>
+</main>
+</body>
+</html>
