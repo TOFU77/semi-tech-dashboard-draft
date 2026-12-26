@@ -231,7 +231,7 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T06 先端ロジック・微細化：期間 5件／全期間 124件（Rapidus20、SSDM19、富士フイルム11）
 - T07 ファウンドリ・受託生産：期間 2件／全期間 49件（Siemens EDA10、Samsung8、Synopsys7）
 - T08 先端パッケージ・チップレット：期間 8件／全期間 96件（レゾナック16、imec11、Siemens EDA10）
-- T09 EDA・設計手法：期間 2件／全期間 60件（Siemens EDA33、Synopsys15、Rapidus3）
+- T09 EDA・設計手法：期間 2件／全期間 58件（Siemens EDA32、Synopsys15、Rapidus3）
 - T10 プロセッサ・ISA・SoC：期間 6件／全期間 216件（ルネサス39、STMicro29、AMD22）
 - T11 AI演算・アクセラレータ：期間 16件／全期間 333件（NVIDIA91、AMD42、Infineon16）
 - T12 DRAM・HBM：期間 5件／全期間 69件（SK hynix24、Samsung18、IEDM5）

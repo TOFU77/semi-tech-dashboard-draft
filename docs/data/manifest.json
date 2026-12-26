@@ -83,8 +83,8 @@
    "media_type": "application/json",
    "encoding": "UTF-8",
    "records": 5866,
-   "bytes": 1801124,
-   "sha256": "f39c3a02db45a0313e2cda2a711b0c334452a63f8b6f25e2b221330ebf66dcd6",
+   "bytes": 1801156,
+   "sha256": "ae9c540b3915bdf0d0132b55f9be45fff646d26a250ea098736d93adb949c2a0",
    "description": "公開記事の分類"
   },
   {
@@ -94,8 +94,8 @@
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
    "records": 5866,
-   "bytes": 789355,
-   "sha256": "9b9c7fd2a9aec30eb19f199f3213c3ff54b6e91f31081fbc3094624fcb755d51",
+   "bytes": 789393,
+   "sha256": "5ef352b0aca03e56bc714982b8abcefcf25e03e85e26796901652a056864d3b7",
    "description": "公開記事の分類"
   },
   {
@@ -106,7 +106,7 @@
    "encoding": "UTF-8",
    "records": 203,
    "bytes": 50343,
-   "sha256": "2eb39b3cba2c9653f9cda61ce4d1b2ba0882d98bc4cd0e558beaba1dae4891eb",
+   "sha256": "3a5f7313799031be0fcaa52e389a7ed08a4840fe4b68022031a91744a560a0ed",
    "description": "技術と応用の組み合わせの観測状況"
   },
   {
@@ -117,7 +117,7 @@
    "encoding": "UTF-8 (BOM)",
    "records": 203,
    "bytes": 16328,
-   "sha256": "f0c929ac3ca7db04e65c167a23c32cfec59e227f462ad35aef375828425cf6a0",
+   "sha256": "c43d24b9c9dd9c612bf2c0ed8fb3aad4be45fd6f4b19fdcec0c1543c1b1582d5",
    "description": "技術と応用の組み合わせの観測状況"
   },
   {
