@@ -60,7 +60,7 @@
 {"player": "NVIDIA", "official_name": "NVIDIA Corporation", "country": "US", "side": "海外", "signal_count": 243},
 {"player": "AMD", "official_name": "Advanced Micro Devices, Inc.", "country": "US", "side": "海外", "signal_count": 119},
 {"player": "SK hynix", "official_name": "SK hynix Inc.", "country": "KR", "side": "海外", "signal_count": 47},
-{"player": "Samsung", "official_name": "Samsung Electronics Co., Ltd.（半導体部門）", "country": "KR", "side": "海外", "signal_count": 73},
+{"player": "Samsung", "official_name": "Samsung Electronics Co., Ltd.（半導体部門）", "country": "KR", "side": "海外", "signal_count": 74},
 {"player": "Arm", "official_name": "Arm Holdings plc", "country": "GB", "side": "海外", "signal_count": 56},
 {"player": "Synopsys", "official_name": "Synopsys, Inc.", "country": "US", "side": "海外", "signal_count": 75},
 {"player": "Broadcom", "official_name": "Broadcom Inc.", "country": "US", "side": "海外", "signal_count": 52},

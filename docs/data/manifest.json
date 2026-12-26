@@ -2,7 +2,7 @@
  "format_version": "1.0",
  "dataset": "semi-tech-dashboard-draft",
  "title": "半導体技術と応用の動向データ",
- "description": "半導体を中心とする技術29分類について、過去の転換点34件と、66機関の公開記事5,786件の分類、応用領域ごとの観測状況をまとめたデータです。",
+ "description": "半導体を中心とする技術29分類について、過去の転換点34件と、66機関の公開記事5,787件の分類、応用領域ごとの観測状況をまとめたデータです。",
  "data_date": "2026-12-25",
  "data_date_note": "収録した記事の最も新しい発表日。最も古いものは 2020-08-17",
  "creator": "福田徹",
@@ -19,7 +19,7 @@
  "counts": {
   "technologies": 29,
   "cases": 34,
-  "signals": 5786,
+  "signals": 5787,
   "gaps": 203,
   "organizations": 66
  },
@@ -82,9 +82,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 5786,
-   "bytes": 1776987,
-   "sha256": "987d50d56966388a5812f3e72fea20d06db197087d08465be037c3e791604f7c",
+   "records": 5787,
+   "bytes": 1777399,
+   "sha256": "215b07804b4e15c0a8d845faf48c0f28e8324fa7a4781482339794e6738dbeb1",
    "description": "公開記事の分類"
   },
   {
@@ -93,9 +93,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 5786,
-   "bytes": 779062,
-   "sha256": "2ecd780fe47c2d6dfc1693c8d67f57ce63f0093da337276916efac2fcdf113ff",
+   "records": 5787,
+   "bytes": 779302,
+   "sha256": "4ef9a094b1238d65e0767a68775ed5652bb732795101a274cda45f511a78499d",
    "description": "公開記事の分類"
   },
   {
@@ -128,7 +128,7 @@
    "encoding": "UTF-8",
    "records": 66,
    "bytes": 9336,
-   "sha256": "e28801e929cb28d26fadcb283336b3bc49ee407d51287b5a7ef512848f748cfb",
+   "sha256": "6f039ffdd41af5df58912a0cbbc462a2b920635c026b63f3d80a2440fd65d2df",
    "description": "収集の対象とした機関"
   },
   {
@@ -139,7 +139,7 @@
    "encoding": "UTF-8 (BOM)",
    "records": 66,
    "bytes": 3928,
-   "sha256": "07ea03eaadc69de380565f04736caa175933dcd973c23814ff8dd376c18cf65d",
+   "sha256": "597dcd00bcb6ba9cdeb1bcbf7fc248050ca1e12eb2df4c57ab5304779e7d10d9",
    "description": "収集の対象とした機関"
   }
  ]

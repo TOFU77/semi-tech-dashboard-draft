@@ -32,6 +32,13 @@ def load_synonyms():
     return dict(sorted(syn.items(), key=lambda kv: -len(kv[0])))
 
 
+def load_forced():
+    """手直し表で status=採用 とした記事の URL。除外語に当たっても除外しない。"""
+    fp = os.path.join(ROOT, "data", "master", "signal_overrides.csv")
+    if not os.path.exists(fp): return set()
+    return {r["url"] for r in csv.DictReader(open(fp, encoding="utf-8-sig")) if r.get("status") == "採用"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--raw", default=os.path.join(ROOT, "data", "signals", "raw.csv"))
@@ -39,7 +46,7 @@ def main():
     a = ap.parse_args()
     orgs = {o["id"]: o for o in tomllib.load(open(os.path.join(ROOT, "pipeline", "config", "orgs.toml"), "rb"))["org"]}
     sift = tomllib.load(open(os.path.join(ROOT, "pipeline", "config", "sift.toml"), "rb"))
-    syn = load_synonyms()
+    syn = load_synonyms(); forced = load_forced()
     out, stat = [], {"除外": 0, "採用": 0, "未分類": 0}
     rows = list(csv.DictReader(open(a.raw, encoding="utf-8-sig")))
     conf = os.path.join(ROOT, "data", "signals", "conf_raw.csv")  # 学会の招待講演・受賞論文（collect_conf.py）。選び済みなので除外語は当てない
@@ -52,7 +59,7 @@ def main():
         org_ex = orgs.get(r["org"], {}).get("exclude_title", [])
         org_in = orgs.get(r["org"], {}).get("include_title", [])  # 半導体以外の発表が大半の機関（Apple・IBM）：どれにも当たらなければ除外
         is_conf = r.pop("_conf", None)  # 学会の行は除外語を当てず、振り分けだけする
-        if not is_conf and (any(hit(k, t) for k in org_ex) or (org_in and not any(hit(k, t) for k in org_in)) or (any(hit(k, t) for k in sift["exclude"]) and not any(hit(k, t) for k in sift["include"]))):
+        if not is_conf and r["url"] not in forced and (any(hit(k, t) for k in org_ex) or (org_in and not any(hit(k, t) for k in org_in)) or (any(hit(k, t) for k in sift["exclude"]) and not any(hit(k, t) for k in sift["include"]))):
             r["status"] = "除外"; r["subtags"] = ""; r["themes"] = ""
         else:
             subs, themes = [], []

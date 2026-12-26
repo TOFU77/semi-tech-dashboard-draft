@@ -1,6 +1,6 @@
 # 段5 要約の入力（2026-11-26〜2026-12-26）
 
-採用 112 件・未分類 122 件（前の期間 2026-10-27〜：採用 90 件）
+採用 113 件・未分類 122 件（前の期間 2026-10-27〜：採用 90 件）
 
 ## 書いてほしいもの
 data/signals/summaries.json に次の形で。見出しから読み取れる範囲だけを書き、推測は「〜の可能性」と明記する。
@@ -101,6 +101,14 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-01｜産総研｜3D認識AIの識別能力と弱点を見極める検証方法を開発｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261201_2/pr20261201_2.html
 - 2026-11-26｜ソフトバンク｜会話の内容をリアルタイムでレンズに表示するスマートグラスを従業員の情報保障として導入 〜外部のサーバーにデータを送らず端末内で音声の文字起こしが可能なアプリを約2カ月で独自開発して、セキュリティーを確保～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261126_02/
 
+### T26 エネルギー変換・蓄電・水素（6件、前の期間 3件）
+- 2026-12-22｜産総研｜低純度水素に対しても性能劣化しない水素吸蔵合金およびその表面処理技術を開発｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261222/pr20261222.html
+- 2026-12-22｜住友電気工業｜長距離高圧直流海底ケーブルの異常早期検知技術が「Grid Innovation of the Year 2026」を受賞 ～最大600kmをリアルタイムで常時監視、送電網のレジリエンス向上に貢献～｜https://sumitomoelectric.com/jp/press/2026/12/prs148
+- 2026-12-16｜産総研｜2種類のカーボンナノチューブで高容量・高耐久のリチウムイオン電池用負極を開発｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261216/pr20261216.html
+- 2026-11-30｜Preferred Networks｜PFNとStarlight Engine、トカマク型統合実証プラント「FAST」によるフュージョン（核融合）エネルギーの発電実証に向け、 物理シミュレーションとAIを融合し、発電プラント設計AI技術の構築で協業｜https://www.preferred.jp/ja/news/pr20261130
+- 2026-11-27｜産総研｜冬までに水素を貯めるビル運用の仕組みを確立｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261127/pr20261127.html
+- 2026-11-26｜産総研｜高性能な熱電変換材料を安定して製造する鍵の一つはプロセス中の酸化制御｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261126/pr20261126.html
+
 ### T15 アナログ・ミックスドシグナル（6件、前の期間 0件）
 - 2026-12-15｜ローム｜ポータブルオーディオ向け小型32bit DACを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-12-15_news_dac&defaultGroupId=false
 - 2026-12-08｜ローム｜AIサーバー光通信向け超小型Si-Capを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-12-08_news_silicon-capacitor&defaultGroupId=false
@@ -109,13 +117,6 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-30｜富士フイルム｜抗体薬物複合体（ADC）の安定性向上に貢献する新コンジュゲーション技術を開発｜https://www.fujifilm.com/jp/ja/news/list/14247
 - 2026-11-26｜ローム｜最大12Aの大電流に対応する降圧DC-DCコンバータICを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-11-26_news_dcdc&defaultGroupId=false
 
-### T04 成膜・エッチング・プロセス装置（5件、前の期間 1件）
-- 2026-12-24｜東京エレクトロン｜東京エレクトロンと高エネルギー加速器研究機構、自由電子レーザーを活用した研究基盤と半導体製造分野への応用に向けた覚書を締結｜https://www.tel.co.jp/news/topics/2026/20261224_001.html
-- 2026-12-24｜富士通｜富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す｜https://global.fujitsu/ja-jp/pr/news/2026/12/24-01
-- 2026-12-08｜三菱電機｜半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1208_rd/
-- 2026-12-07｜産総研｜半導体製造で使用されるガス・薬液のCO 2 排出原単位データセットを構築｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261207/pr20261207.html
-- 2026-11-27｜住友電気工業｜半導体製造を支える独自の高機能材料 架橋フッ素樹脂FEX®、ポアフロン®、Slidea®を 「SEMICON Japan 2026」に出展｜https://sumitomoelectric.com/jp/press/2026/11/prs139
-
 ### T22 通信・ネットワーク機器（5件、前の期間 5件）
 - 2026-12-24｜ソフトバンク｜次世代衛星「Starlink Mobile V2」の活用に向け、スペースXと契約を締結～「Starlink Mobile V2」の国内商用展開が開始され次第、すみやかに高速データ通信を提供し、音声通話にも順次対応～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/
 - 2026-12-23｜SpaceX｜Starshield and Starlink in Ukraine｜https://www.spacex.com/updates#ukraine
@@ -123,12 +124,12 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-15｜ソフトバンク｜国内初、イベント会場などでの5G SA接続時にイベント独自のネットワークロゴを表示する取り組みを開始～第1弾は「Spotify On Stage Tokyo 2026」で実施し、会場の盛り上げを後押し～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261215_01/
 - 2026-12-01｜NTTドコモビジネス｜NTTドコモビジネス、米IDC社の「IDC MarketScape：Japan Enterprise Private 5G Solutions 2026 Vendor Assessment」でリーダーに選出｜https://www.ntt.com/about-us/press-releases/news/article/2026/1201.html
 
-### T26 エネルギー変換・蓄電・水素（5件、前の期間 3件）
-- 2026-12-22｜産総研｜低純度水素に対しても性能劣化しない水素吸蔵合金およびその表面処理技術を開発｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261222/pr20261222.html
-- 2026-12-16｜産総研｜2種類のカーボンナノチューブで高容量・高耐久のリチウムイオン電池用負極を開発｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261216/pr20261216.html
-- 2026-11-30｜Preferred Networks｜PFNとStarlight Engine、トカマク型統合実証プラント「FAST」によるフュージョン（核融合）エネルギーの発電実証に向け、 物理シミュレーションとAIを融合し、発電プラント設計AI技術の構築で協業｜https://www.preferred.jp/ja/news/pr20261130
-- 2026-11-27｜産総研｜冬までに水素を貯めるビル運用の仕組みを確立｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261127/pr20261127.html
-- 2026-11-26｜産総研｜高性能な熱電変換材料を安定して製造する鍵の一つはプロセス中の酸化制御｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261126/pr20261126.html
+### T12 DRAM・HBM（5件、前の期間 2件）
+- 2026-12-22｜Samsung｜[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory｜https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/
+- 2026-12-12｜IEDM｜Driving AI Memory Innovation: From Device Technology to AI Memory Platform｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#4e2d8de8c5
+- 2026-12-12｜IEDM｜Addressing the AI Memory Bottleneck with PIM/PNM-Based Attention Disaggregation｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#121f07dc91
+- 2026-12-10｜マイクロン｜Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge｜https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx
+- 2026-11-26｜キオクシア｜キオクシアとNVIDIAのコラボレーションで、SSDを活用したHBMの実効容量拡張に向けたAI向け実証を開始｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html
 
 ### T20 光電融合・シリコンフォトニクス（5件、前の期間 1件）
 - 2026-12-21｜STMicro｜STMicroelectronics expands silicon-photonics design and development capabilities with closing of the acquisition of PICadvanced｜https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html
@@ -172,17 +173,17 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-26｜ソフトバンク｜会話の内容をリアルタイムでレンズに表示するスマートグラスを従業員の情報保障として導入 〜外部のサーバーにデータを送らず端末内で音声の文字起こしが可能なアプリを約2カ月で独自開発して、セキュリティーを確保～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261126_02/
 - 2026-11-26｜NTTドコモビジネス｜YCC情報システム、AIを駆使してサイバー攻撃の脅威を分析・自動対処する「AI SOC」を導入｜https://www.ntt.com/about-us/press-releases/news/article/2026/1126.html
 
+### T04 成膜・エッチング・プロセス装置（4件、前の期間 1件）
+- 2026-12-24｜東京エレクトロン｜東京エレクトロンと高エネルギー加速器研究機構、自由電子レーザーを活用した研究基盤と半導体製造分野への応用に向けた覚書を締結｜https://www.tel.co.jp/news/topics/2026/20261224_001.html
+- 2026-12-08｜三菱電機｜半導体製造装置でナノメートル級の位置決めを実現するアクチュエーターを開発｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1208_rd/
+- 2026-12-07｜産総研｜半導体製造で使用されるガス・薬液のCO 2 排出原単位データセットを構築｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261207/pr20261207.html
+- 2026-11-27｜住友電気工業｜半導体製造を支える独自の高機能材料 架橋フッ素樹脂FEX®、ポアフロン®、Slidea®を 「SEMICON Japan 2026」に出展｜https://sumitomoelectric.com/jp/press/2026/11/prs139
+
 ### T02 プロセス材料（レジスト・ガス・薬液・実装材料）（4件、前の期間 0件）
 - 2026-12-15｜レゾナック｜「2026 TSMC Excellent Performance Award」を受賞 ~ 高品質な先端半導体材料における技術貢献が評価 ~｜https://www.resonac.com/jp/news/2026/12/15/4141.html
 - 2026-12-03｜富士フイルム｜フィルム型ポリイミドのサンプル試作を開始 製造・品質保証体制の構築を加速｜https://www.fujifilm.com/jp/ja/news/list/14262
 - 2026-12-03｜富士フイルム｜先端レジストへの投資を拡大、開発・品質保証設備を増強｜https://www.fujifilm.com/jp/ja/news/list/14260
 - 2026-12-01｜富士フイルム｜台湾・新竹の先端半導体材料の新工場が竣工｜https://www.fujifilm.com/jp/ja/news/list/14244
-
-### T12 DRAM・HBM（4件、前の期間 2件）
-- 2026-12-12｜IEDM｜Driving AI Memory Innovation: From Device Technology to AI Memory Platform｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#4e2d8de8c5
-- 2026-12-12｜IEDM｜Addressing the AI Memory Bottleneck with PIM/PNM-Based Attention Disaggregation｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#121f07dc91
-- 2026-12-10｜マイクロン｜Micron First to Ship Automotive-Grade LPDDR6, Accelerating AI at the Intelligent Edge｜https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx
-- 2026-11-26｜キオクシア｜キオクシアとNVIDIAのコラボレーションで、SSDを活用したHBMの実効容量拡張に向けたAI向け実証を開始｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html
 
 ### T16 高周波・無線デバイス（3件、前の期間 2件）
 - 2026-12-22｜理研｜SACLAにおける強電場テラヘルツパルス光源開発｜https://www.riken.jp/press/2026/20261222_2/index.html
@@ -222,7 +223,7 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T01 結晶・ウェハ・基板材料：期間 0件／全期間 0件
 - T02 プロセス材料（レジスト・ガス・薬液・実装材料）：期間 4件／全期間 33件（富士フイルム19、レゾナック9、JSR3）
 - T03 リソグラフィ・EUV：期間 3件／全期間 42件（imec12、レーザーテック6、東京エレクトロン6）
-- T04 成膜・エッチング・プロセス装置：期間 5件／全期間 37件（東京エレクトロン4、LSTC4、キオクシア4）
+- T04 成膜・エッチング・プロセス装置：期間 4件／全期間 36件（東京エレクトロン4、LSTC4、キオクシア4）
 - T05 検査・計測・品質：期間 5件／全期間 9件（アドバンテスト6、ASE1、レーザーテック1）
 - T06 先端ロジック・微細化：期間 5件／全期間 122件（Rapidus20、SSDM19、富士フイルム11）
 - T07 ファウンドリ・受託生産：期間 2件／全期間 39件（Samsung8、Synopsys7、Rapidus6）
@@ -230,7 +231,7 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T09 EDA・設計手法：期間 2件／全期間 22件（Synopsys15、Rapidus2、ミライズ2）
 - T10 プロセッサ・ISA・SoC：期間 5件／全期間 211件（ルネサス39、STMicro29、AMD22）
 - T11 AI演算・アクセラレータ：期間 16件／全期間 331件（NVIDIA91、AMD42、Infineon16）
-- T12 DRAM・HBM：期間 4件／全期間 68件（SK hynix24、Samsung17、IEDM5）
+- T12 DRAM・HBM：期間 5件／全期間 69件（SK hynix24、Samsung18、IEDM5）
 - T13 不揮発メモリ・記憶媒体：期間 7件／全期間 131件（キオクシア59、SSDM21、Samsung17）
 - T14 IP・FPGA（設計資産・再構成可能論理）：期間 0件／全期間 23件（Synopsys12、Arm3、Rapidus2）
 - T15 アナログ・ミックスドシグナル：期間 6件／全期間 51件（ローム7、SSDM7、imec6）
@@ -244,20 +245,20 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T23 システムソフト・組込み：期間 0件／全期間 12件（Infineon3、Synopsys2、Arm2）
 - T24 ロボティクス・フィジカルAI：期間 10件／全期間 144件（NVIDIA30、ファナック12、パナソニック コネクト12）
 - T25 エッジAI・認識：期間 6件／全期間 96件（ソフトバンク14、NTTドコモビジネス14、NVIDIA10）
-- T26 エネルギー変換・蓄電・水素：期間 5件／全期間 94件（住友電気工業22、理研20、NIMS14）
+- T26 エネルギー変換・蓄電・水素：期間 6件／全期間 98件（住友電気工業26、理研20、NIMS14）
 - T27 医療・バイオ計測：期間 5件／全期間 57件（オリンパス12、テルモ11、NVIDIA11）
 - T28 製造DX・デジタルツイン・材料探索：期間 3件／全期間 41件（NVIDIA17、Synopsys7、ソフトバンク4）
 - T29 セキュリティ・経済安保：期間 5件／全期間 111件（NTTドコモビジネス28、ソフトバンク11、富士通9）
 
 ## 未分類の見出し（122件。新しいタグ候補を探す）
 - 2026-12-24｜産総研｜CO 2 を吸収したアミンがハイドレートに
+- 2026-12-24｜富士通｜富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す
 - 2026-12-24｜レーザーテック｜給与制度の見直しについて
 - 2026-12-23｜理研｜1分子上の「電子の出口」を光の色でスイッチ
 - 2026-12-23｜三菱電機｜民間商業宇宙ステーションの開発・運営を目指す米Starlab Spaceへ出資
 - 2026-12-23｜トヨタ｜元町工場の老朽革新について -次の100年を担う「未来工場」へ-
 - 2026-12-23｜ソフトバンク｜国立健康危機管理研究機構とソフトバンク、高レジリエンスな情報通信基盤を構築して運用開始～複数の通信手段を組み合わせて、パンデミックや大規模災害などの有事に医療活動の継続を支える通信環境を実現～
 - 2026-12-22｜理研｜脳の神経細胞で抗体とT細胞受容体の遺伝子が共発現することを発見
-- 2026-12-22｜住友電気工業｜長距離高圧直流海底ケーブルの異常早期検知技術が「Grid Innovation of the Year 2026」を受賞 ～最大600kmをリアルタイムで常時監視、送電網のレジリエンス向上に貢献～
 - 2026-12-22｜JAXA｜H3ロケット12号機によるSDA衛星の打上げ
 - 2026-12-22｜ASML｜ASML Statement on MATCH Act
 - 2026-12-21｜産総研｜小型月着陸実証機（SLIM）の科学観測成果の科学誌「 Science 」および「 Science Advances 」論文掲載

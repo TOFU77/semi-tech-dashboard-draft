@@ -5,7 +5,7 @@
 トヨタ,2026-12-25,役員・幹部職人事について,https://global.toyota/jp/newsroom/corporate/45110239.html,2026-12-26,除外,,
 産総研,2026-12-24,CO 2 を吸収したアミンがハイドレートに,https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261224/pr20261224.html,2026-12-26,未分類,,
 東京エレクトロン,2026-12-24,東京エレクトロンと高エネルギー加速器研究機構、自由電子レーザーを活用した研究基盤と半導体製造分野への応用に向けた覚書を締結,https://www.tel.co.jp/news/topics/2026/20261224_001.html,2026-12-26,採用,半導体製造,T04
-富士通,2026-12-24,富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す,https://global.fujitsu/ja-jp/pr/news/2026/12/24-01,2026-12-26,採用,エアギャップ,T04
+富士通,2026-12-24,富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す,https://global.fujitsu/ja-jp/pr/news/2026/12/24-01,2026-12-26,未分類,,
 レーザーテック,2026-12-24,給与制度の見直しについて,https://www.lasertec.co.jp/news/2026/20261224_3952.html,2026-12-26,未分類,,
 ルネサス,2026-12-24,アトムとルネサス、ヒューマノイドロボット向け半導体の開発と、製造現場での活用に向けて協業,https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration,2026-12-26,採用,ヒューマノイド|ロボット,T24
 トヨタ,2026-12-24,GAZOO Racing、東京オートサロン2027に出展,https://global.toyota/jp/newsroom/corporate/45099227.html,2026-12-26,除外,,
@@ -20,10 +20,10 @@ SpaceX,2026-12-23,Starshield and Starlink in Ukraine,https://www.spacex.com/upda
 理研,2026-12-22,SACLAにおける強電場テラヘルツパルス光源開発,https://www.riken.jp/press/2026/20261222_2/index.html,2026-12-26,採用,テラヘルツ,T16
 理研,2026-12-22,脳の神経細胞で抗体とT細胞受容体の遺伝子が共発現することを発見,https://www.riken.jp/press/2026/20261222_1/index.html,2026-12-26,未分類,,
 富士フイルム,2026-12-22,レンズ一体型遠望カメラ「FUJIFILM SX802」新発売,https://www.fujifilm.com/jp/ja/news/list/14296,2026-12-26,除外,,
-住友電気工業,2026-12-22,長距離高圧直流海底ケーブルの異常早期検知技術が「Grid Innovation of the Year 2026」を受賞 ～最大600kmをリアルタイムで常時監視、送電網のレジリエンス向上に貢献～,https://sumitomoelectric.com/jp/press/2026/12/prs148,2026-12-26,未分類,,
+住友電気工業,2026-12-22,長距離高圧直流海底ケーブルの異常早期検知技術が「Grid Innovation of the Year 2026」を受賞 ～最大600kmをリアルタイムで常時監視、送電網のレジリエンス向上に貢献～,https://sumitomoelectric.com/jp/press/2026/12/prs148,2026-12-26,採用,高圧直流,T26
 パナソニック コネクト,2026-12-22,パナソニック コネクト吉備の樋口宏が「第76回障害者自立更生等厚生労働大臣表彰」を受賞,https://news.panasonic.com/jp/topics/207018.html,2026-12-26,除外,,
 ソフトバンク,2026-12-22,ソフトバンクと大和ハウス工業、建設業に特化したフィジカルAIの社会実装に向けて協業を開始～建設業界の構造的な課題解決を目指し、第一弾として施工業務の自動化に向けた共同検証を開始〜,https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/,2026-12-26,採用,フィジカルAI,T24
-Samsung,2026-12-22,[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory,https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/,2026-12-26,除外,,
+Samsung,2026-12-22,[CES Innovation Awards® 2027 Honoree] LPDDR5X SOCAMM2: A Compact AI Server Module Powered by Low-Power Mobile Memory,https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/,2026-12-26,採用,SOCAMM|LPDDR,T12
 JAXA,2026-12-22,H3ロケット12号機によるSDA衛星の打上げ,https://www.jaxa.jp/press/2026/12/20261222-1_j.html,2026-12-26,未分類,,
 ASML,2026-12-22,ASML Statement on MATCH Act,https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act,2026-12-26,未分類,,
 鴻海,2026-12-21,Hon Hai Technology Group (Foxconn) Leads Again At IR Impact Awards – Greater China 2026,https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2184,2026-12-26,除外,,
@@ -959,7 +959,7 @@ AMD,2026-09-29,Media Alert: AMD CEO Lisa Su to Lead Keynote at 2026 OCP,https://
 理研,2026-09-28,アト秒レーザーのサブミクロン集光を実現,https://www.riken.jp/press/2026/20260928_1/index.html,2026-12-12,未分類,,
 東京応化,2026-09-28,「技術」と「技術」が出会う「技術」の展示会「Material Technology Market」を開催,https://www.tok.co.jp/news/2026/260928,2026-12-13,除外,,
 東京エレクトロン,2026-09-28,「MSCI Selection Indexes」の構成銘柄に選定,https://www.tel.co.jp/news/sustainability/2026/20260928_001.html,2026-12-12,未分類,,
-住友電気工業,2026-09-28,世界初、600km級高圧直流海底ケーブルの異常早期検知に成功 CIGRE2026 パリ大会で最優秀論文賞を受賞,https://sumitomoelectric.com/jp/press/2026/09/prs106,2026-12-13,未分類,,
+住友電気工業,2026-09-28,世界初、600km級高圧直流海底ケーブルの異常早期検知に成功 CIGRE2026 パリ大会で最優秀論文賞を受賞,https://sumitomoelectric.com/jp/press/2026/09/prs106,2026-12-13,採用,高圧直流,T26
 Synopsys,2026-09-28,Synopsys Powers Autonomous Engineering with a Broad Portfolio of Long-Horizon Agents and Autopilot Platform,https://news.synopsys.com/2026-09-28-Synopsys-Powers-Autonomous-Engineering-with-a-Broad-Portfolio-of-Long-Horizon-Agents-and-Autopilot-Platform,2026-12-18,未分類,,
 NVIDIA,2026-09-28,NVIDIA Announces a $150 Billion Share Repurchase Authorization Increase,https://nvidianews.nvidia.com/news/nvidia-announces-a-150-billion-share-repurchase-authorization-increase,2026-12-13,除外,,
 NVIDIA,2026-09-28,NVIDIA Launches Open Agent Safety Platform to Secure Agents From Testing to Deployment,https://nvidianews.nvidia.com/news/open-agent-safety-platform,2026-12-13,未分類,,
@@ -1938,7 +1938,7 @@ STMicro,2026-06-02,STMicroelectronics raises its revenue ambition for Data Cente
 Preferred Networks,2026-06-02,三菱重工とPreferred Networks、ミッションクリティカル領域における国産AI技術の共同開発で業務提携,https://www.preferred.jp/ja/news/pr20260602,2026-12-13,未分類,,
 NTTドコモビジネス,2026-06-02,NTTジャパンラグビー リーグワン2025-26 プレーオフトーナメント決勝の舞台でIOWN®を活用したリモートによるTMOを実施,https://www.ntt.com/about-us/press-releases/news/article/2026/0602.html,2026-12-12,未分類,,
 Microsoft,2026-06-02,"New Azure Cobalt 200 VMs deliver 50% performance improvement, fully optimized for modern agentic AI workloads",https://azure.microsoft.com/en-us/blog/new-azure-cobalt-200-vms-deliver-50-performance-improvement-fully-optimized-for-modern-agentic-ai-workloads/,2026-12-18,採用,Azure Cobalt|Cobalt 200,T10
-LSTC,2026-06-02,【研究成果発表】次世代半導体配線構造ルテニウム／エアギャップの寿命ばらつきを解明,https://www.lstc.jp/assets/pdf/LSTCプレスリリース_IITC_共同プレス（LSTC 横国大 電通大）_（セット版）_（HP掲載版）.pdf,2026-12-12,採用,エアギャップ|配線構造,T04
+LSTC,2026-06-02,【研究成果発表】次世代半導体配線構造ルテニウム／エアギャップの寿命ばらつきを解明,https://www.lstc.jp/assets/pdf/LSTCプレスリリース_IITC_共同プレス（LSTC 横国大 電通大）_（セット版）_（HP掲載版）.pdf,2026-12-12,採用,配線構造,T04
 JAXA,2026-06-02,JAXAと株式会社IHIエアロスペースの間における契約不履行事案の発生と今後の対応,https://www.jaxa.jp/press/2026/06/20260602-1_j.html,2026-12-13,未分類,,
 IBM,2026-06-02,"IBM Commits More Than $10 Billion to Quantum Computing, Funding Its Roadmap from Today's Leading Systems to the World's First Fault-Tolerant Quantum Computers","https://newsroom.ibm.com/2026-06-02-ibm-commits-more-than-10-billion-to-quantum-computing,-funding-its-roadmap-from-todays-leading-systems-to-the-worlds-first-fault-tolerant-quantum-computers",2026-12-18,採用,quantum,T21
 Arm,2026-06-02,Oracle Cloud Infrastructure joins the Arm AGI CPU ecosystem as agentic AI accelerates,https://newsroom.arm.com/news/arm-agi-cpu-oracle-cloud-infrastructure-agentic-ai,2026-12-18,採用,CPU,T10
@@ -6406,7 +6406,7 @@ JAXA,2024-08-26,小型月着陸実証機（SLIM）の月面活動の終了,https
 Broadcom,2024-08-26,Hitachi Vantara and Broadcom Announce Advanced Private and Hybrid Cloud Solutions with VMware Cloud Foundation,https://www.broadcom.com/company/news/releases/vmware-explore-2024-hitachi-vantara-vcf,2026-12-18,除外,,
 Apple,2024-08-26,Apple announces Chief Financial Officer transition,https://www.apple.com/newsroom/2024/08/apple-announces-chief-financial-officer-transition/,2026-12-18,除外,,
 理研,2024-08-24,他人の選択を考慮する意思決定の脳回路,https://www.riken.jp/press/2024/20240824_1/index.html,2026-12-12,未分類,,
-住友電気工業,2024-08-23,アイルランドー英国間 国際連系送電システム建設プロジェクト 高圧直流送電ケーブル敷設を完工,https://sumitomoelectric.com/jp/press/2024/08/prs088,2026-12-13,未分類,,
+住友電気工業,2024-08-23,アイルランドー英国間 国際連系送電システム建設プロジェクト 高圧直流送電ケーブル敷設を完工,https://sumitomoelectric.com/jp/press/2024/08/prs088,2026-12-13,採用,高圧直流,T26
 ソフトバンク,2024-08-23,ソフトバンク、生成AIエージェント「satto」のベータ版を提供開始～限定先行ユーザーを8月23日から募集開始～,https://www.softbank.jp/corp/news/press/sbkk/2024/20240823_01/,2026-12-12,未分類,,
 Preferred Networks,2024-08-23,PFNのAIプロセッサーMN-Core 2が高性能チップの 国際学会Hot Chips 2024に採択,https://www.preferred.jp/ja/news/pr20240823,2026-12-13,採用,MN-Core,T11|T10
 JAXA,2024-08-23,観測ロケットS-520-34号機実験の実施時期,https://www.jaxa.jp/press/2024/08/20240823-1_j.html,2026-12-13,未分類,,
@@ -7148,7 +7148,7 @@ IBM,2024-04-26,"IBM, Government of Canada, Government of Quebec Sign Agreements 
 理研,2024-04-25,カオスを用いた脳型ベイズ計算モデル,https://www.riken.jp/press/2024/20240425_2/index.html,2026-12-12,未分類,,
 理研,2024-04-25,MAC感染で働くロングノンコーディングRNA,https://www.riken.jp/press/2024/20240425_1/index.html,2026-12-12,未分類,,
 富士フイルム,2024-04-25,X-H2/X-T5/X-S20/X100VI ファームウエアアップデート,https://www.fujifilm.com/jp/ja/news/list/11318,2026-12-12,除外,,
-住友電気工業,2024-04-25,北海道－本州間の北斗今別直流幹線増強（新々北本連系線）向け超高圧直流XLPEケーブル（HVDC）製造・施工を受注,https://sumitomoelectric.com/jp/press/2024/04/prs043,2026-12-13,未分類,,
+住友電気工業,2024-04-25,北海道－本州間の北斗今別直流幹線増強（新々北本連系線）向け超高圧直流XLPEケーブル（HVDC）製造・施工を受注,https://sumitomoelectric.com/jp/press/2024/04/prs043,2026-12-13,採用,高圧直流,T26
 レゾナック,2024-04-25,大分コンビナートのカーボンリサイクル事業に関する調査に参画 ～大分市や近隣企業と連携、CO2の化学品へのリサイクルを検討～,https://www.resonac.com/jp/news/2024/04/25/3062.html,2026-12-13,未分類,,
 レゾナック,2024-04-25,台湾東部における地震による被害への義援金について,https://www.resonac.com/jp/news/2024/04/25/3058.html,2026-12-13,除外,,
 ルネサス,2024-04-25,2024年12月期 第1四半期 決算概要,https://www.renesas.com/ja/about/newsroom/renesas-reports-financial-results-first-quarter-ended-march-31-2024,2026-12-12,除外,,
