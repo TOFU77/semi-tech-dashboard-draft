@@ -63,6 +63,7 @@
 {"player": "Samsung", "official_name": "Samsung Electronics Co., Ltd.（半導体部門）", "country": "KR", "side": "海外", "signal_count": 74},
 {"player": "Arm", "official_name": "Arm Holdings plc", "country": "GB", "side": "海外", "signal_count": 56},
 {"player": "Synopsys", "official_name": "Synopsys, Inc.", "country": "US", "side": "海外", "signal_count": 75},
+{"player": "Siemens EDA", "official_name": "Siemens EDA（Siemens Digital Industries Software）", "country": "US", "side": "海外", "signal_count": 79},
 {"player": "Broadcom", "official_name": "Broadcom Inc.", "country": "US", "side": "海外", "signal_count": 52},
 {"player": "Google", "official_name": "Google LLC", "country": "US", "side": "海外", "signal_count": 31},
 {"player": "Microsoft", "official_name": "Microsoft Corporation", "country": "US", "side": "海外", "signal_count": 26},

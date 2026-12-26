@@ -1,6 +1,6 @@
 # 段5 要約の入力（2026-11-26〜2026-12-26）
 
-採用 113 件・未分類 122 件（前の期間 2026-10-27〜：採用 90 件）
+採用 115 件・未分類 123 件（前の期間 2026-10-27〜：採用 90 件）
 
 ## 書いてほしいもの
 data/signals/summaries.json に次の形で。見出しから読み取れる範囲だけを書き、推測は「〜の可能性」と明記する。
@@ -56,6 +56,16 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-01｜NVIDIA｜NVIDIA Accelerates US Leadership With Infrastructure Across Energy, Robotics, Healthcare and Quantum Research｜https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research
 - 2026-11-30｜住友電気工業｜ロボットの小型・軽量化、高機能化を支える技術を「RoboNext 2026」に出展 ～高耐久な配線材、高速光伝送、圧電センサワイヤなど多彩な技術を提案～｜https://sumitomoelectric.com/jp/press/2026/11/prs140
 
+### T13 不揮発メモリ・記憶媒体（8件、前の期間 2件）
+- 2026-12-21｜キオクシア｜宇宙戦略基金事業における「宇宙線および温度変化対策・熱を利用した自己再生SSDの研究開発」の補助金交付決定および研究開発開始について｜https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html
+- 2026-12-18｜キオクシア｜AI市場の拡大を見据えSSDの生産・供給体制を強化｜https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html
+- 2026-12-16｜キオクシア｜第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe ® 5.0対応クライアントSSD「KIOXIA EG8シリーズ」を開発｜https://www.kioxia.com/ja-jp/business/news/2026/20261216-1.html
+- 2026-12-16｜imec｜Imec demonstrates high-voltage devices for 3D NAND flash periphery｜https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data
+- 2026-12-16｜Siemens EDA｜Siemens collaborates with GlobalFoundries to deliver production-ready MRAM testing｜https://news.siemens.com/en-us/siemens-globalfoundries-mram/
+- 2026-11-28｜NIMS｜物質中の「波の揺らぎ」を読む単純な回路で、物理AI計算を高性能に — 磁性体で実証、少ない読み出し信号で従来を上回る計算性能を達成 —｜https://www.nims.go.jp/press/2026/11/202611280.html
+- 2026-11-26｜キオクシア｜GPUとのダイレクトアクセスによってAIシステムの実効メモリ容量を拡張可能なSuper High IOPS SSD「KIOXIA GP2シリーズ」の開発について｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-2.html
+- 2026-11-26｜キオクシア｜キオクシアとNVIDIAのコラボレーションで、SSDを活用したHBMの実効容量拡張に向けたAI向け実証を開始｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html
+
 ### T08 先端パッケージ・チップレット（8件、前の期間 3件）
 - 2026-12-17｜マイクロン｜Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory｜https://investors.micron.com/news/press-release/2026/Micron-to-Invest-25-Billion-in-Marcy-New-York-for-its-First-U-S--Advanced-Packaging-Site-for-High-Bandwidth-Memory/default.aspx
 - 2026-12-08｜Rapidus｜最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 ～Design Solution、IP、EDA、Cloud、Chiplet Solutionの5カテゴリー、参画企業は計37社に～｜https://www.rapidus.inc/news_topics/news-info/20261208-1/
@@ -84,15 +94,6 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-10｜ミライズ｜IEEE ELECTRON DEVICE LETTERS に論文「Demonstration of AlGaN/GaN HBTs With Record Current Gain (>1500) Using Annealed Mg Base Contact」が掲載されました｜https://ieeexplore.ieee.org/document/11841819
 - 2026-12-04｜三菱電機｜「S帯200W GaN増幅器」「L／S帯20W GaN増幅器」サンプル提供開始｜https://www.mitsubishielectric.co.jp/ja/pr/2026/1204_sd/
 
-### T13 不揮発メモリ・記憶媒体（7件、前の期間 2件）
-- 2026-12-21｜キオクシア｜宇宙戦略基金事業における「宇宙線および温度変化対策・熱を利用した自己再生SSDの研究開発」の補助金交付決定および研究開発開始について｜https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html
-- 2026-12-18｜キオクシア｜AI市場の拡大を見据えSSDの生産・供給体制を強化｜https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html
-- 2026-12-16｜キオクシア｜第8世代BiCS FLASH™ QLC フラッシュメモリを採用したPCIe ® 5.0対応クライアントSSD「KIOXIA EG8シリーズ」を開発｜https://www.kioxia.com/ja-jp/business/news/2026/20261216-1.html
-- 2026-12-16｜imec｜Imec demonstrates high-voltage devices for 3D NAND flash periphery｜https://www.imec-int.com/en/press/imec-demonstrates-advanced-high-voltage-devices-3d-nand-flash-periphery-meet-rising-data
-- 2026-11-28｜NIMS｜物質中の「波の揺らぎ」を読む単純な回路で、物理AI計算を高性能に — 磁性体で実証、少ない読み出し信号で従来を上回る計算性能を達成 —｜https://www.nims.go.jp/press/2026/11/202611280.html
-- 2026-11-26｜キオクシア｜GPUとのダイレクトアクセスによってAIシステムの実効メモリ容量を拡張可能なSuper High IOPS SSD「KIOXIA GP2シリーズ」の開発について｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-2.html
-- 2026-11-26｜キオクシア｜キオクシアとNVIDIAのコラボレーションで、SSDを活用したHBMの実効容量拡張に向けたAI向け実証を開始｜https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html
-
 ### T25 エッジAI・認識（6件、前の期間 4件）
 - 2026-12-24｜ソフトバンク｜次世代衛星「Starlink Mobile V2」の活用に向け、スペースXと契約を締結～「Starlink Mobile V2」の国内商用展開が開始され次第、すみやかに高速データ通信を提供し、音声通話にも順次対応～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/
 - 2026-12-16｜三菱電機｜確率制御理論を用いた遠隔自動運転の実証｜https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1216_rd.pdf
@@ -108,6 +109,14 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-30｜Preferred Networks｜PFNとStarlight Engine、トカマク型統合実証プラント「FAST」によるフュージョン（核融合）エネルギーの発電実証に向け、 物理シミュレーションとAIを融合し、発電プラント設計AI技術の構築で協業｜https://www.preferred.jp/ja/news/pr20261130
 - 2026-11-27｜産総研｜冬までに水素を貯めるビル運用の仕組みを確立｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261127/pr20261127.html
 - 2026-11-26｜産総研｜高性能な熱電変換材料を安定して製造する鍵の一つはプロセス中の酸化制御｜https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261126/pr20261126.html
+
+### T10 プロセッサ・ISA・SoC（6件、前の期間 21件）
+- 2026-12-17｜Siemens EDA｜Siemens brings Innexis ANA virtual SoC-based software development to Google Cloud｜https://news.siemens.com/en-us/siemens-innexis-google-cloud-arm/
+- 2026-12-15｜Qualcomm｜Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio｜https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon
+- 2026-12-15｜AMD｜AMD Hyperloom Expands to Select Radeon GPUs and Ryzen AI Max｜https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/
+- 2026-12-10｜STMicro｜STM32 pioneering the convergence era｜https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html
+- 2026-12-01｜Arm｜AWS expands Arm-based Graviton5 portfolio with new high-frequency variant｜https://newsroom.arm.com/news/aws-expands-arm-based-graviton5-with-new-instances
+- 2026-11-30｜AMD｜6th Gen AMD EPYC CPUs Power New Amazon EC2 C9a Instance Preview｜https://newsroom.amd.com/news/6th-gen-epyc-power-amazon-ec2-c9a-instance-preview/
 
 ### T15 アナログ・ミックスドシグナル（6件、前の期間 0件）
 - 2026-12-15｜ローム｜ポータブルオーディオ向け小型32bit DACを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-12-15_news_dac&defaultGroupId=false
@@ -151,13 +160,6 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-08｜Rapidus｜最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 ～Design Solution、IP、EDA、Cloud、Chiplet Solutionの5カテゴリー、参画企業は計37社に～｜https://www.rapidus.inc/news_topics/news-info/20261208-1/
 - 2026-12-07｜レゾナック｜高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました －高まるニーズに対応できる国内企業の競争力強化に貢献－｜https://www.resonac.com/jp/news/2026/12/07/4133.html
 - 2026-12-01｜富士フイルム｜台湾・新竹の先端半導体材料の新工場が竣工｜https://www.fujifilm.com/jp/ja/news/list/14244
-
-### T10 プロセッサ・ISA・SoC（5件、前の期間 21件）
-- 2026-12-15｜Qualcomm｜Qualcomm Completes aiMotive Acquisition, Building on Snapdragon Ride's Comprehensive ADAS and Automated Driving Portfolio｜https://www.qualcomm.com/news/releases/2026/12/-qualcomm-completes-aimotive-acquisition--building-on-snapdragon
-- 2026-12-15｜AMD｜AMD Hyperloom Expands to Select Radeon GPUs and Ryzen AI Max｜https://newsroom.amd.com/news/amd-hyperloom-expands-to-select-radeon-gpus-and-ryzen-ai-max/
-- 2026-12-10｜STMicro｜STM32 pioneering the convergence era｜https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-convergence-era-2026.html
-- 2026-12-01｜Arm｜AWS expands Arm-based Graviton5 portfolio with new high-frequency variant｜https://newsroom.arm.com/news/aws-expands-arm-based-graviton5-with-new-instances
-- 2026-11-30｜AMD｜6th Gen AMD EPYC CPUs Power New Amazon EC2 C9a Instance Preview｜https://newsroom.amd.com/news/6th-gen-epyc-power-amazon-ec2-c9a-instance-preview/
 
 ### T05 検査・計測・品質（5件、前の期間 1件）
 - 2026-12-08｜アドバンテスト｜量産向けダイレベル・プローバ「HA1210」を発表｜https://www.advantest.com/ja/news/2026/20261208_02.html
@@ -222,35 +224,35 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 
 - T01 結晶・ウェハ・基板材料：期間 0件／全期間 0件
 - T02 プロセス材料（レジスト・ガス・薬液・実装材料）：期間 4件／全期間 33件（富士フイルム19、レゾナック9、JSR3）
-- T03 リソグラフィ・EUV：期間 3件／全期間 42件（imec12、レーザーテック6、東京エレクトロン6）
+- T03 リソグラフィ・EUV：期間 3件／全期間 43件（imec12、レーザーテック6、東京エレクトロン6）
 - T04 成膜・エッチング・プロセス装置：期間 4件／全期間 36件（東京エレクトロン4、LSTC4、キオクシア4）
 - T05 検査・計測・品質：期間 5件／全期間 9件（アドバンテスト6、ASE1、レーザーテック1）
-- T06 先端ロジック・微細化：期間 5件／全期間 122件（Rapidus20、SSDM19、富士フイルム11）
-- T07 ファウンドリ・受託生産：期間 2件／全期間 39件（Samsung8、Synopsys7、Rapidus6）
-- T08 先端パッケージ・チップレット：期間 8件／全期間 86件（レゾナック16、imec11、Rapidus7）
-- T09 EDA・設計手法：期間 2件／全期間 22件（Synopsys15、Rapidus2、ミライズ2）
-- T10 プロセッサ・ISA・SoC：期間 5件／全期間 211件（ルネサス39、STMicro29、AMD22）
-- T11 AI演算・アクセラレータ：期間 16件／全期間 331件（NVIDIA91、AMD42、Infineon16）
+- T06 先端ロジック・微細化：期間 5件／全期間 124件（Rapidus20、SSDM19、富士フイルム11）
+- T07 ファウンドリ・受託生産：期間 2件／全期間 49件（Siemens EDA10、Samsung8、Synopsys7）
+- T08 先端パッケージ・チップレット：期間 8件／全期間 90件（レゾナック16、imec11、Rapidus7）
+- T09 EDA・設計手法：期間 2件／全期間 31件（Synopsys15、Siemens EDA9、Rapidus2）
+- T10 プロセッサ・ISA・SoC：期間 6件／全期間 216件（ルネサス39、STMicro29、AMD22）
+- T11 AI演算・アクセラレータ：期間 16件／全期間 333件（NVIDIA91、AMD42、Infineon16）
 - T12 DRAM・HBM：期間 5件／全期間 69件（SK hynix24、Samsung18、IEDM5）
-- T13 不揮発メモリ・記憶媒体：期間 7件／全期間 131件（キオクシア59、SSDM21、Samsung17）
-- T14 IP・FPGA（設計資産・再構成可能論理）：期間 0件／全期間 23件（Synopsys12、Arm3、Rapidus2）
-- T15 アナログ・ミックスドシグナル：期間 6件／全期間 51件（ローム7、SSDM7、imec6）
+- T13 不揮発メモリ・記憶媒体：期間 8件／全期間 132件（キオクシア59、SSDM21、Samsung17）
+- T14 IP・FPGA（設計資産・再構成可能論理）：期間 0件／全期間 28件（Synopsys12、Siemens EDA5、Arm3）
+- T15 アナログ・ミックスドシグナル：期間 6件／全期間 56件（ローム7、SSDM7、imec6）
 - T16 高周波・無線デバイス：期間 3件／全期間 78件（JAXA13、STMicro9、ソフトバンク7）
-- T17 パワー半導体：期間 7件／全期間 141件（Infineon25、SSDM22、ミライズ20）
+- T17 パワー半導体：期間 7件／全期間 142件（Infineon25、SSDM22、ミライズ20）
 - T18 イメージセンサ・光検出：期間 1件／全期間 87件（理研30、ソニーセミコン12、STMicro9）
 - T19 MEMS・センサ：期間 2件／全期間 41件（STMicro16、ミライズ6、Infineon4）
 - T20 光電融合・シリコンフォトニクス：期間 5件／全期間 60件（IEDM10、STMicro9、SSDM6）
 - T21 量子技術：期間 7件／全期間 189件（IBM52、理研43、富士通16）
-- T22 通信・ネットワーク機器：期間 5件／全期間 162件（ソフトバンク59、Broadcom27、NTTドコモビジネス23）
+- T22 通信・ネットワーク機器：期間 5件／全期間 163件（ソフトバンク59、Broadcom27、NTTドコモビジネス23）
 - T23 システムソフト・組込み：期間 0件／全期間 12件（Infineon3、Synopsys2、Arm2）
 - T24 ロボティクス・フィジカルAI：期間 10件／全期間 144件（NVIDIA30、ファナック12、パナソニック コネクト12）
 - T25 エッジAI・認識：期間 6件／全期間 96件（ソフトバンク14、NTTドコモビジネス14、NVIDIA10）
 - T26 エネルギー変換・蓄電・水素：期間 6件／全期間 98件（住友電気工業26、理研20、NIMS14）
 - T27 医療・バイオ計測：期間 5件／全期間 57件（オリンパス12、テルモ11、NVIDIA11）
-- T28 製造DX・デジタルツイン・材料探索：期間 3件／全期間 41件（NVIDIA17、Synopsys7、ソフトバンク4）
-- T29 セキュリティ・経済安保：期間 5件／全期間 111件（NTTドコモビジネス28、ソフトバンク11、富士通9）
+- T28 製造DX・デジタルツイン・材料探索：期間 3件／全期間 45件（NVIDIA17、Synopsys7、ソフトバンク4）
+- T29 セキュリティ・経済安保：期間 5件／全期間 113件（NTTドコモビジネス28、ソフトバンク11、富士通9）
 
-## 未分類の見出し（122件。新しいタグ候補を探す）
+## 未分類の見出し（123件。新しいタグ候補を探す）
 - 2026-12-24｜産総研｜CO 2 を吸収したアミンがハイドレートに
 - 2026-12-24｜富士通｜富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す
 - 2026-12-24｜レーザーテック｜給与制度の見直しについて
@@ -373,3 +375,4 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-26｜東京エレクトロン｜「PRIDE指標2026」ゴールド認定を取得
 - 2026-11-26｜テルモ｜テルモ、ナイジェリア連邦共和国／鎌状赤血球症における血液交換療法の医療体制構築に向けた、自動血液処理（WBA）による血液製剤供給インフラのDX化実証事業が、経済産業省の令和7年度補正グローバルサウス未来志向型共創等事業費補助金（小規模実証・ＦＳ事業）に採択
 - 2026-11-26｜アドバンテスト｜トピックス TSMC社から「Excellent Performance Award」を2年連続で受賞
+- 2026-11-26｜Siemens EDA｜Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent

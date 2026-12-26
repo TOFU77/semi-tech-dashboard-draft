@@ -100,10 +100,12 @@ def find_date_last(text):
     return find_date(best.group(0)) if best else ""
 
 
-def fetch(url, render=None, more=None, wait_for=None):
+def fetch(url, render=None, more=None, wait_for=None, pager=None):
     """一覧ページの HTML を返す。render="js" はブラウザ描画。
     wait_for: 通信が止まらないページ用。この CSS セレクタの要素が出るまで待つ（Qualcomm）。
-    more: JavaScript の「もっとみる」ボタン用。more(html) が True を返す間、最大 max_clicks 回押す。"""
+    more: JavaScript の「もっとみる」ボタン用。more(html) が True を返す間、最大 max_clicks 回押す。
+    pager: ページ番号のボタンで中身が入れ替わる一覧用（Siemens EDA）。pager["want"](html) が True の間、次の番号を押し、
+    読んだページの HTML をつなげて返す。"""
     if render == "js":
         try:
             from playwright.sync_api import sync_playwright
@@ -125,7 +127,21 @@ def fetch(url, render=None, more=None, wait_for=None):
                     try: btn.first.click(timeout=10000)
                     except Exception: btn.first.evaluate("e => e.click()")  # クッキー同意の帯などに隠れて押せないとき（imec）
                     pg.wait_for_timeout(2000)
-            html = pg.content(); b.close(); return html
+            html = pg.content()
+            if pager:
+                pages = [html]; pager["capped"] = True
+                for n in range(2, pager["max_pages"] + 1):
+                    if not pager["want"](html): pager["capped"] = False; break
+                    btn = pg.locator(f'[aria-label="Page {n}"], a:text-is("{n}"), button:text-is("{n}")')
+                    if not btn.count(): pager["capped"] = False; break  # 次の番号が無い＝最後のページ
+                    first = pager["first"](html); btn.first.evaluate("e => e.click()")
+                    for _ in range(20):  # 中身が入れ替わるまで待つ
+                        pg.wait_for_timeout(500); html = pg.content()
+                        if pager["first"](html) != first: break
+                    else: raise RuntimeError(f"{n} ページ目に切り替わりません")
+                    pg.wait_for_timeout(1000); html = pg.content(); pages.append(html)
+                html = "\n".join(pages)
+            b.close(); return html
     import requests
     r = requests.get(url, headers={"User-Agent": UA}, timeout=30); r.raise_for_status()
     r.encoding = r.apparent_encoding or r.encoding
@@ -264,16 +280,24 @@ def collect_org(org, floor):
             return not ds or min(ds) >= floor
         count = lambda html: len({u for u in re.findall(r'href="([^"]+)"', html) if pat.search(u)})  # 記事リンクの数
         more = {"label": org["more_button"], "max_clicks": org.get("max_clicks", 30), "want": want, "count": count}
+    pager = None
+    if org.get("pager"):  # ページ番号のボタンで続きを読む一覧。古い記事が1件だけ混ざることがあるので、ページ内で最も新しい日付で判断する
+        page = lambda html: parse_page(org, org["list_urls"][0], html, set())
+        def want_next(html):
+            ds = [r["date"] for r in page(html) if r["date"]]
+            return not ds or max(ds) >= floor
+        pager = {"max_pages": org.get("max_pages", 30), "want": want_next, "first": lambda html: [r["url"] for r in page(html)][:3]}
     for lu in org["list_urls"]:
         lu = lu.format(year=date.today().year) if "{year}" in lu else lu  # 年ごとの一覧は今年のページから
         print(f"  {org['id']}: {lu}")
-        rows += parse_page(org, lu, fetch(lu, org.get("render"), more, org.get("wait_for")), seen)
+        rows += parse_page(org, lu, fetch(lu, org.get("render"), more, org.get("wait_for"), pager), seen)
         time.sleep(1.5)  # 相手サイトへの負荷を抑える
     oldest = lambda: min((r["date"] for r in rows if r["date"]), default="9999")
     # reached：floor まで届いた／最後のページまで読んだ（＝遡りは済み）。上限回数で止まったときは False で、次回また遡る
     reached = not (org.get("page_url") or org.get("year_url") or org.get("month_url") or more) or oldest() < floor
     if more and not reached:
         reached = not more.get("capped")
+    if pager: reached = not pager.get("capped")
     for lu in page_urls(org, floor):
         if oldest() < floor: reached = True; break  # 前回の続きまで届いた
         try:

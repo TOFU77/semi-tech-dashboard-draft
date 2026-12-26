@@ -3,9 +3,9 @@
   "from": "2026-11-26",
   "to": "2026-12-26"
  },
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "by": "AI（見出しから作成）",
- "overall": "AI演算の記事が最も多く、NVIDIA（SpaceXとの宇宙向けVera Rubin基盤、Cerebrasとのエージェント向け推論の協業）とAMD（スーパーコンピュータLux）が計算基盤を広げる一方、STMicroはAlmaeのレーザー技術の取得、AWSへのレーザー供給の拡大、PICadvancedの買収完了で、AIデータセンターの光接続に踏み込んだ。メモリとストレージでは、マイクロンがニューヨーク州に250億ドルを投じて同社初の米国HBM先端パッケージ拠点を置くと発表し、キオクシアはGPU直結SSDやNVIDIAとのHBM容量拡張の実証、SSDの生産・供給体制の強化に加え、宇宙向けの自己再生SSDの研究開発を始めた。製造と材料では、TSMCがテキサス州に先端工場を建設・運営する計画を発表し、imecはSamsung・ASMLとHigh NA EUVで18nmピッチの曲線配線を単一露光で示し、DNPのTGVガラスコア基板の量産ラインや富士フイルムの新竹工場の竣工など、材料・基板の投資も重なった。パワー半導体では、インフィニオンとレゾナックが200mm SiCへの移行を支える複数年契約を結び、GaNでは新しいデバイスの発表と特許をめぐる争いが並んだ。フィジカルAIでは、アトムがルネサス（ヒューマノイド向け半導体）とDNPのそれぞれと組み、ソフトバンクと大和ハウス工業が建設施工の自動化の検証を始めるなど、半導体から機体、現場での利用まで記事が出ている。",
+ "overall": "AI演算の記事が最も多く、NVIDIA（SpaceXとの宇宙向けVera Rubin基盤、Cerebrasとのエージェント向け推論の協業）とAMD（スーパーコンピュータLux）が計算基盤を広げる一方、STMicroはAlmaeのレーザー技術の取得、AWSへのレーザー供給の拡大、PICadvancedの買収完了で、AIデータセンターの光接続に踏み込んだ。メモリとストレージでは、マイクロンがニューヨーク州に250億ドルを投じて同社初の米国HBM先端パッケージ拠点を置くと発表し、SamsungはLPDDR5Xを使うAIサーバ向けの小型モジュールSOCAMM2がCES Innovation Awards 2027に選ばれ、キオクシアはGPU直結SSDやNVIDIAとのHBM容量拡張の実証、SSDの生産・供給体制の強化に加え、宇宙向けの自己再生SSDの研究開発を始めた。製造と材料では、TSMCがテキサス州に先端工場を建設・運営する計画を発表し、imecはSamsung・ASMLとHigh NA EUVで18nmピッチの曲線配線を単一露光で示し、DNPのTGVガラスコア基板の量産ラインや富士フイルムの新竹工場の竣工など、材料・基板の投資も重なった。パワー半導体では、インフィニオンとレゾナックが200mm SiCへの移行を支える複数年契約を結び、GaNでは新しいデバイスの発表と特許をめぐる争いが並んだ。フィジカルAIでは、アトムがルネサス（ヒューマノイド向け半導体）とDNPのそれぞれと組み、ソフトバンクと大和ハウス工業が建設施工の自動化の検証を始めるなど、半導体から機体、現場での利用まで記事が出ている。",
  "themes": {
   "T11": {
    "summary": "NVIDIAはSpaceXと宇宙向けVera Rubin NVL72基盤を発表し、Cerebrasとはエージェント向け推論の高速化で協業する。AMDは米国の科学研究とソブリンAIを支えるスーパーコンピュータLuxを発表し、STMicroはAlmaeのレーザー技術の取得とAWSへのレーザー供給でAIデータセンターの光接続に踏み込んだ。国内では富士通のKozuchi PHOTONによるLLMの10倍高速化、キオクシアのGPU直結SSD、大阪府の審査請求事務でのNTT版LLM「tsuzumi 2」の実証が並ぶ。",
@@ -125,7 +125,7 @@
    ]
   },
   "T13": {
-   "summary": "キオクシアが、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証、第8世代BiCS FLASHのQLCを使うクライアントSSD、SSDの生産・供給体制の強化を続けて発表し、宇宙戦略基金事業では宇宙線と温度変化に備える自己再生SSDの研究開発を始めた。imecは3D NANDの周辺回路向けの高耐圧デバイスを示し、NIMSは磁性体を使う物理AI計算の高性能化を実証した。",
+   "summary": "キオクシアが、GPU直結のGP2シリーズSSD、NVIDIAとのSSDによるHBM容量拡張の実証、第8世代BiCS FLASHのQLCを使うクライアントSSD、SSDの生産・供給体制の強化を続けて発表し、宇宙戦略基金事業では宇宙線と温度変化に備える自己再生SSDの研究開発を始めた。imecは3D NANDの周辺回路向けの高耐圧デバイスを示し、Siemens EDAはGlobalFoundriesと量産対応のMRAMテストで協業し、NIMSは磁性体を使う物理AI計算の高性能化を実証した。",
    "points": [
     {
      "text": "宇宙向けの自己再生SSDの研究開発を開始（キオクシア）",
@@ -218,8 +218,12 @@
    ]
   },
   "T26": {
-   "summary": "産総研が、低純度の水素でも性能が劣化しない水素吸蔵合金、2種類のカーボンナノチューブによる高容量・高耐久のリチウムイオン電池負極、水素を冬まで貯めるビル運用、熱電材料の酸化制御を発表した。PFNはStarlight Engineと核融合発電プラントの設計AIで協業する。",
+   "summary": "産総研が、低純度の水素でも性能が劣化しない水素吸蔵合金、2種類のカーボンナノチューブによる高容量・高耐久のリチウムイオン電池負極、水素を冬まで貯めるビル運用、熱電材料の酸化制御を発表した。住友電気工業は、最大600kmの高圧直流海底ケーブルを常時監視する異常早期検知技術で「Grid Innovation of the Year 2026」を受賞した。PFNはStarlight Engineと核融合発電プラントの設計AIで協業する。",
    "points": [
+    {
+     "text": "長距離高圧直流海底ケーブルの異常早期検知技術が受賞（住友電気工業）",
+     "url": "https://sumitomoelectric.com/jp/press/2026/12/prs148"
+    },
     {
      "text": "低純度水素でも劣化しない水素吸蔵合金（産総研）",
      "url": "https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261222/pr20261222.html"
@@ -282,7 +286,7 @@
    ]
   },
   "T10": {
-   "summary": "クラウド向けCPUでは、AMDの第6世代EPYCを使うAmazon EC2 C9aのプレビューと、AWSのArmベースGraviton5の高周波数版の追加が出た。AMDのHyperloomは一部のRadeonとRyzen AI Maxへ広がり、STMicroはSTM32の新しい展開を打ち出した。QualcommはaiMotiveの買収を完了し、Snapdragon Rideの運転支援・自動運転の製品群を強化する。",
+   "summary": "クラウド向けCPUでは、AMDの第6世代EPYCを使うAmazon EC2 C9aのプレビューと、AWSのArmベースGraviton5の高周波数版の追加が出た。AMDのHyperloomは一部のRadeonとRyzen AI Maxへ広がり、STMicroはSTM32の新しい展開を打ち出し、Siemens EDAは仮想SoCによるソフト開発環境Innexis ANAをGoogle Cloudに展開した。QualcommはaiMotiveの買収を完了し、Snapdragon Rideの運転支援・自動運転の製品群を強化する。",
    "points": [
     {
      "text": "ArmベースのGraviton5に高周波数版（Arm・AWS）",
@@ -346,8 +350,12 @@
    ]
   },
   "T12": {
-   "summary": "マイクロンが車載グレードのLPDDR6を初出荷した。IEDM 2026ではAIメモリのプラットフォーム化の講演と、PIM/PNMでAttentionを分離する発表があり、キオクシアとNVIDIAはSSDでHBMの実効容量を広げる実証を始めた。",
+   "summary": "Samsungの、モバイル向け省電力メモリLPDDR5XをAIサーバに使う小型モジュールSOCAMM2がCES Innovation Awards 2027に選ばれ、マイクロンは車載グレードのLPDDR6を初出荷した。IEDM 2026ではAIメモリのプラットフォーム化の講演と、PIM/PNMでAttentionを分離する発表があり、キオクシアとNVIDIAはSSDでHBMの実効容量を広げる実証を始めた。",
    "points": [
+    {
+     "text": "AIサーバ向け小型メモリモジュール LPDDR5X SOCAMM2（Samsung）",
+     "url": "https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/"
+    },
     {
      "text": "車載グレードLPDDR6を出荷（マイクロン）",
      "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx"
@@ -459,8 +467,8 @@
    ]
   },
   "T14": {
-   "level": "期間0件（全期間23件）",
-   "note": "これまでの記事はSynopsysが中心で、ほかの機関からは少ない。設計資産の話題は、Rapidus COREのIPカテゴリーのように製造や設計環境の発表の一部として出ている可能性。FPGA専業の企業の発表は見えていない。",
+   "level": "期間0件（全期間28件）",
+   "note": "これまでの記事はSynopsysが最も多く、Siemens EDAとArmが続く。設計資産の話題は、Rapidus COREのIPカテゴリーのように製造や設計環境の発表の一部として出ている可能性。FPGA専業の企業の発表は見えていない。",
    "candidates": [
     "Lattice Semiconductor",
     "Altera"
@@ -536,8 +544,12 @@
   "記憶産業": [
    {
     "pair": "T13 SSD × T12 HBM（AIメモリ階層）",
-    "reason": "キオクシアとNVIDIAがSSDでHBMの実効容量を広げる実証を始め、IEDM 2026でもAIメモリのプラットフォーム化が取り上げられた。HBMとSSDの間をつなぐ階層の採用事例が次に出る可能性。",
+    "reason": "キオクシアとNVIDIAがSSDでHBMの実効容量を広げる実証を始め、IEDM 2026でもAIメモリのプラットフォーム化が取り上げられた。SamsungのLPDDR5X SOCAMM2のように、省電力メモリをAIサーバに使うモジュールも出ている。HBMとSSDの間をつなぐ階層の採用事例が次に出る可能性。",
     "evidence": [
+     {
+      "text": "AIサーバ向け小型メモリモジュール LPDDR5X SOCAMM2（Samsung）",
+      "url": "https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/"
+     },
      {
       "text": "SSDを活用したHBMの実効容量拡張の実証（キオクシア・NVIDIA）",
       "url": "https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html"

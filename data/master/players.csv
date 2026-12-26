@@ -54,6 +54,7 @@ SK hynix,SK hynix Inc.,KR,https://news.skhynix.com/en/category/press/,常設,海
 Samsung,"Samsung Electronics Co., Ltd.（半導体部門）",KR,https://news.samsungsemiconductor.com/global/latest/,常設,海外,DRAM・HBM・NAND・ファウンドリ（T12・T13・T07・T06）。半導体部門のニュースルーム。技術解説の記事も含む
 Arm,Arm Holdings plc,GB,https://newsroom.arm.com/news,常設,海外,CPU IP・SoC（T10・T14・T11）
 Synopsys,"Synopsys, Inc.",US,https://news.synopsys.com/home,常設,海外,EDA・IP（T09・T14）
+Siemens EDA,Siemens EDA（Siemens Digital Industries Software）,US,https://news.siemens.com/en-us/search/,常設,海外,EDA・検証・テスト・電子基板設計（T09・T05・T08）。旧 Mentor Graphics。全社一覧のうち半導体・電子設計の見出しのみ採る
 Broadcom,Broadcom Inc.,US,https://www.broadcom.com/company/news/releases?tab=products,常設,海外,スイッチASIC・カスタムAIチップ・光（T22・T11・T20）。VMware などソフト事業の発表は除外語で落とす
 Google,Google LLC,US,https://cloud.google.com/blog/products/compute,常設,海外,TPU・AIインフラ（T11）。Google Cloud 公式ブログの Compute・AI infrastructure のみ。RSS の直近分だけで遡り無し
 Microsoft,Microsoft Corporation,US,https://azure.microsoft.com/en-us/blog/category/compute/,常設,海外,自社チップ Cobalt・Maia・AIインフラ（T11・T10）。Azure 公式ブログの Compute 分類のうち計算基盤の見出しのみ採る

@@ -2,7 +2,7 @@
  "format_version": "1.0",
  "dataset": "semi-tech-dashboard-draft",
  "title": "半導体技術と応用の動向データ",
- "description": "半導体を中心とする技術29分類について、過去の転換点34件と、66機関の公開記事5,787件の分類、応用領域ごとの観測状況をまとめたデータです。",
+ "description": "半導体を中心とする技術29分類について、過去の転換点34件と、67機関の公開記事5,866件の分類、応用領域ごとの観測状況をまとめたデータです。",
  "data_date": "2026-12-25",
  "data_date_note": "収録した記事の最も新しい発表日。最も古いものは 2020-08-17",
  "creator": "福田徹",
@@ -19,9 +19,9 @@
  "counts": {
   "technologies": 29,
   "cases": 34,
-  "signals": 5787,
+  "signals": 5866,
   "gaps": 203,
-  "organizations": 66
+  "organizations": 67
  },
  "excluded": [
   "記事の見出しと本文（著作権は発表元にあります）",
@@ -82,9 +82,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 5787,
-   "bytes": 1777399,
-   "sha256": "215b07804b4e15c0a8d845faf48c0f28e8324fa7a4781482339794e6738dbeb1",
+   "records": 5866,
+   "bytes": 1800661,
+   "sha256": "ab70244e77b6f771456f70e0cde4040881a919324da0310e2097ae13ca4f38a9",
    "description": "公開記事の分類"
   },
   {
@@ -93,9 +93,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 5787,
-   "bytes": 779302,
-   "sha256": "4ef9a094b1238d65e0767a68775ed5652bb732795101a274cda45f511a78499d",
+   "records": 5866,
+   "bytes": 788925,
+   "sha256": "cb0a9bc700dd5283678da5cafdab83481e53bfec92e31124a37b543350e3b0f0",
    "description": "公開記事の分類"
   },
   {
@@ -105,8 +105,8 @@
    "media_type": "application/json",
    "encoding": "UTF-8",
    "records": 203,
-   "bytes": 50319,
-   "sha256": "2925fef2f966c1ecd89cad6b08241f502c1258d00deb1ddfe29e8dbdcb118f80",
+   "bytes": 50331,
+   "sha256": "9fe1fd1893ab9a834a6e1ed3bb3bd1490345ed2be9996fb5680afb07f80486a7",
    "description": "技術と応用の組み合わせの観測状況"
   },
   {
@@ -116,8 +116,8 @@
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
    "records": 203,
-   "bytes": 16296,
-   "sha256": "a0ed4dfd44a40e6d38d920e26067746435a74829757802ab78811ce7ee1f7e21",
+   "bytes": 16312,
+   "sha256": "e58746b0699e5ea84f95c96302adbcc974d704249ef68df49872ab9ac20f46ce",
    "description": "技術と応用の組み合わせの観測状況"
   },
   {
@@ -126,9 +126,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/organizations.json",
    "media_type": "application/json",
    "encoding": "UTF-8",
-   "records": 66,
-   "bytes": 9336,
-   "sha256": "6f039ffdd41af5df58912a0cbbc462a2b920635c026b63f3d80a2440fd65d2df",
+   "records": 67,
+   "bytes": 9491,
+   "sha256": "94f199cc0343391733d0cfdf99c288fca52348d92e0a56869455858e3432262c",
    "description": "収集の対象とした機関"
   },
   {
@@ -137,9 +137,9 @@
    "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/organizations.csv",
    "media_type": "text/csv",
    "encoding": "UTF-8 (BOM)",
-   "records": 66,
-   "bytes": 3928,
-   "sha256": "597dcd00bcb6ba9cdeb1bcbf7fc248050ca1e12eb2df4c57ab5304779e7d10d9",
+   "records": 67,
+   "bytes": 4006,
+   "sha256": "9274da40c1d74b92e3c3356dd3f163becf9bbc77f8519b272f7e3108e096641e",
    "description": "収集の対象とした機関"
   }
  ]

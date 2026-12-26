@@ -288,5 +288,10 @@
   "latest": "2026-12-23",
   "backfilled_to": "2024-01-01",
   "last_run": "2026-12-26"
+ },
+ "Siemens EDA": {
+  "latest": "2026-12-21",
+  "backfilled_to": "2024-01-01",
+  "last_run": "2026-12-27"
  }
 }

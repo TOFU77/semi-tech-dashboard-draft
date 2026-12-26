@@ -421,6 +421,21 @@ min_title_len = 15
 exclude_title = ["earnings", "financial results", "quarter", "fiscal", "dividend", "investor", "conference call", "webcast", "webinar", "executive", "board", "appoint", "appointed", "appointment", "CEO", "CFO", "retire", "retirement", "sponsorship", "award", "community", "sustainability report", "ESG", "event", "trade show", "to present at", "to participate", "to host", "keynote", "media alert", "shareholder", "annual meeting", "annual report", "notes offering", "share repurchase", "earnings release date", "Letter to Stakeholders", "Responds to", "Issues Statement", "Channel Chief", "STEM", "Software Integrity", "Application Security", "Supply Chain Security", "Supply Chain Attacks", "Open Source", "VC Connect", "Necessary Approvals", "Regulatory Approval", "Expected Timing"]
 
 [[org]]
+id = "Siemens EDA"
+# Siemens Digital Industries Software のニュース一覧。EDA だけの分類は無く、PLM・工場向けの発表が大半なので、include_title で半導体・電子設計の見出しだけを残す
+# 1ページ10件。続きは画面のページ番号ボタンで読む（URL に ? を付けた読み方は robots.txt が断っているので使わない）
+list_urls = ["https://news.siemens.com/en-us/search/"]
+render = "js"
+wait_for = "a.card-image-left-link"
+pager = true
+max_pages = 80
+link_pattern = "news\\.siemens\\.com/en-us/[a-z0-9-]+/?$"
+skip_url = ["/en-us/(search|contact|press-contacts)/?$"]
+min_title_len = 15
+include_title = ["EDA", "Calibre", "Questa", "Tessent", "Solido", "Aprisa", "Veloce", "Innexis", "HyperLynx", "Xpedition", "PADS", "Catapult", "PowerPro", "Innovator3D", "semiconductor", "chip", "chiplet", "IC", "3D-IC", "integrated circuit", "foundry", "TSMC", "Rapidus", "GlobalFoundries", "SoC", "system-on-chip", "system-on-a-chip", "silicon", "PCB", "Fuse", "FPGA", "lithography", "MRAM", "IC packaging", "high-level verification", "PAVE360", "Neoverse"]   # どれかに当たる見出しだけを残す
+exclude_title = ["earnings", "financial results", "quarter", "fiscal", "dividend", "investor", "conference call", "webcast", "webinar", "executive", "appoint", "appointed", "appointment", "CEO", "CFO", "retire", "retirement", "sponsorship", "award", "sustainability report", "ESG", "trade show", "to present at", "keynote", "media alert", "shareholder", "Altair", "microcredential", "Education", "workforce", "gift", "circuit protection device"]
+
+[[org]]
 id = "Broadcom"
 # 製品リリースの一覧ページ（/company/news/releases?tab=products）の中身はこの JSON（年ごとの入れ子で全件）から来る。VMware などソフト事業の発表が多いので除外語で絞る
 list_urls = ["https://www.broadcom.com/api/news/productnews?id=bltce3a61fa876974ff&type=news_category&locale=en-us&years=10&microsite=broadcom"]
