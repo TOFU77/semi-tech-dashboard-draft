@@ -95,6 +95,8 @@ def main():
     run("assemble.py", "template.html", tmp, "dashboard_mock.html", cwd=os.path.join(ROOT, "mock"))
     os.makedirs(os.path.join(ROOT, "docs"), exist_ok=True)  # GitHub Pages の公開用
     run("assemble.py", "template.html", tmp, os.path.join(ROOT, "docs", "index.html"), cwd=os.path.join(ROOT, "mock"))
+    run(os.path.join(ROOT, "novelize", "build.py"))
+    run(os.path.join(ROOT, "pipeline", "open_data.py"), tmp)  # 配布用データ（docs/data/）とサイトマップ
     os.remove(tmp)
 
     after = org_counts(os.path.join(SIG, "raw.csv")) + org_counts(os.path.join(SIG, "conf_raw.csv"))

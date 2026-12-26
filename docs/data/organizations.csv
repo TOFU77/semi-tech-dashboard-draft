@@ -1,0 +1,67 @@
+﻿player,official_name,country,side,signal_count
+産総研,国立研究開発法人産業技術総合研究所,JP,技術側,18
+NIMS,国立研究開発法人物質・材料研究機構,JP,技術側,85
+理研,国立研究開発法人理化学研究所,JP,技術側,945
+NTTドコモビジネス,NTTドコモビジネス株式会社,JP,応用側,393
+ソニーセミコン,ソニーセミコンダクタソリューションズ株式会社,JP,技術側,20
+ソフトバンク,ソフトバンク株式会社,JP,応用側,319
+富士通,富士通株式会社,JP,応用側,165
+ミライズ,株式会社ミライズテクノロジーズ,JP,技術側,47
+Rapidus,Rapidus株式会社,JP,技術側,44
+富士フイルム,富士フイルム株式会社,JP,技術側,151
+Menlo,Menlo Research,SG,海外,9
+LSTC,技術研究組合最先端半導体技術センター,JP,コンソーシアム,5
+信越化学,信越化学工業株式会社,JP,技術側,2
+アドバンテスト,株式会社アドバンテスト,JP,技術側,89
+マイクロン,Micron Technology（マイクロンメモリジャパン）,US,海外,33
+キオクシア,キオクシア株式会社,JP,技術側,158
+ルネサス,ルネサス エレクトロニクス株式会社,JP,技術側,136
+ローム,ローム株式会社,JP,技術側,31
+東京エレクトロン,東京エレクトロン株式会社,JP,技術側,145
+DNP,大日本印刷株式会社,JP,技術側,21
+SUMCO,株式会社SUMCO,JP,技術側,1
+東京応化,東京応化工業株式会社,JP,技術側,43
+JSR,JSR株式会社,JP,技術側,84
+レーザーテック,レーザーテック株式会社,JP,技術側,25
+日立ハイテク,株式会社日立ハイテク,JP,技術側,0
+ソシオネクスト,株式会社ソシオネクスト,JP,技術側,5
+メガチップス,株式会社メガチップス,JP,技術側,7
+デンソー,株式会社デンソー,JP,応用側,0
+トヨタ,トヨタ自動車株式会社,JP,応用側,4
+オリンパス,オリンパス株式会社,JP,応用側,43
+テルモ,テルモ株式会社,JP,応用側,96
+JAXA,国立研究開発法人宇宙航空研究開発機構,JP,応用側,217
+三菱電機,三菱電機株式会社,JP,応用側,12
+ファナック,ファナック株式会社,JP,応用側,40
+安川電機,株式会社安川電機,JP,応用側,10
+ISSCC,IEEE International Solid-State Circuits Conference,US,学会,24
+IEDM,IEEE International Electron Devices Meeting,US,学会,103
+VLSI,Symposium on VLSI Technology and Circuits,JP/US,学会,40
+SSDM,International Conference on Solid State Devices and Materials,JP,学会,164
+Preferred Networks,株式会社Preferred Networks,JP,技術側,99
+レゾナック,株式会社レゾナック,JP,技術側,130
+住友電気工業,住友電気工業株式会社,JP,技術側,237
+パナソニック コネクト,パナソニック コネクト株式会社,JP,応用側,211
+imec,imec（Interuniversity Microelectronics Centre）,BE,海外,107
+ASML,ASML Holding N.V.,NL,海外,23
+Infineon,Infineon Technologies AG,DE,海外,91
+STMicro,STMicroelectronics N.V.,CH,海外,165
+TSMC,Taiwan Semiconductor Manufacturing Company,TW,海外,3
+Intel,Intel Corporation,US,海外,0
+NVIDIA,NVIDIA Corporation,US,海外,243
+AMD,"Advanced Micro Devices, Inc.",US,海外,119
+SK hynix,SK hynix Inc.,KR,海外,47
+Samsung,"Samsung Electronics Co., Ltd.（半導体部門）",KR,海外,73
+Arm,Arm Holdings plc,GB,海外,56
+Synopsys,"Synopsys, Inc.",US,海外,75
+Broadcom,Broadcom Inc.,US,海外,52
+Google,Google LLC,US,海外,31
+Microsoft,Microsoft Corporation,US,海外,26
+Apple,Apple Inc.,US,海外,34
+Qualcomm,Qualcomm Incorporated,US,海外,16
+ASE,"ASE Technology Holding Co., Ltd.（日月光）",TW,海外,20
+IBM,International Business Machines Corporation,US,海外,81
+鴻海,鴻海精密工業股份有限公司（Hon Hai / Foxconn）,TW,海外,18
+MediaTek,MediaTek Inc.,TW,海外,57
+SpaceX,Space Exploration Technologies Corp.,US,海外,8
+Tesla,"Tesla, Inc.",US,海外,0

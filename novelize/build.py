@@ -45,6 +45,9 @@ def document(title, css, body, canonical=''):
 </html>
 '''
 
+def head(url, description):
+    return f'  <link rel="canonical" href="{html.escape(url)}">\n  <meta name="description" content="{html.escape(description)}">'
+
 def header(contents):
     return f'''<header class="masthead">
   <a class="series" href="{contents}">半導体産業の通史</a>
@@ -98,15 +101,17 @@ def main():
 {source_list}
     </ul>
   </details>
+  <p class="reader-data"><a href="../../data/">研究・分析用データ</a></p>
 </main>'''
-        path.write_text(document(title,'../style.css',body),encoding='utf-8')
+        path.write_text(document(title,'../style.css',body,head(f'{BASE}novelize/{cid}/', f"{decade}。{case['event']}（{case['theme']}）。{case['driving_application']}に向けた技術の転換点をたどる読み物")),encoding='utf-8')
     contents = f'''{header("contents.html")}
 <main>
   <h1>目次</h1>
   <p class="chapter">執筆済み {len(written)} / {len(CASES)} 頁</p>
   <ol class="contents">{''.join(entries)}</ol>
+  <p class="reader-data"><a href="../data/">研究・分析用データ</a></p>
 </main>'''
-    (DEST/'contents.html').write_text(document('目次','style.css',contents),encoding='utf-8')
+    (DEST/'contents.html').write_text(document('目次','style.css',contents,head(f'{BASE}novelize/contents.html', f'半導体技術の転換点{len(written)}件を年代順にたどる読み物の目次')),encoding='utf-8')
     (DEST/'index.html').write_text('''<!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="refresh" content="0; url=C01/"><title>半導体産業の通史</title></head>

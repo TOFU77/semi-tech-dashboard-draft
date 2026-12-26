@@ -33,6 +33,14 @@ python pipeline/run_all.py --skip-collect   # 要約を入れて画面を作り�
 git add … && git commit && git push          # 公開ページは1〜2分で更新
 ```
 
+## 研究・分析用データ
+
+https://tofu77.github.io/semi-tech-dashboard-draft/data/ で、技術分類・資料から起こした転換点・公開記事の分類・技術と応用の観測状況・収集対象の機関を JSON と CSV で配布します。`pipeline/run_all.py` が画面と一緒に `docs/data/` と `docs/sitemap.xml` を作り直し、`python -m unittest discover tests` で元の表と照合します。
+
+- 公開する列は `pipeline/open_data.py` の `tables()` に挙げた分だけです。記事の見出し、目標年を抜き出した一文、資料の段落は、著作権が発表元にあるため出しません。
+- I番号・E番号との対応表は、[技術創出事例分析のデータ](https://tofu77.github.io/semi-innov-triangle/data/)にあります。
+- `pipeline/open_data_core.py` は三つのリポジトリで同じ内容です。直すときは三つとも直します。
+
 ## フォルダ構成
 
 ```
@@ -44,6 +52,7 @@ pipeline/            処理（すべて Python。AIは使わない）
   extract_targets.py   記事本文から実装・量産の目標年（年と一文だけ保存）
   extract_case_texts.py 資料（PDF）の事例ごとに根拠の段落を抜き出す（資料を直したときだけ手で回す）
   prep_summary.py      段5 要約の入力（Claude が読む）
+  open_data.py         配布用データとデータ案内ページ、サイトマップ（open_data_core.py は共通部品）
   run_all.py           上の一括実行と、機関ごとの件数の確認
   config/              orgs.toml（収集先）・sift.toml（ふるい分け）・classify.toml（列・性格・領域）
 data/master/         辞書・マスター（大テーマ、グループ、同義語、プレイヤー、目標年の推定ルール）

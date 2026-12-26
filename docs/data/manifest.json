@@ -1,0 +1,146 @@
+{
+ "format_version": "1.0",
+ "dataset": "semi-tech-dashboard-draft",
+ "title": "半導体技術と応用の動向データ",
+ "description": "半導体を中心とする技術29分類について、過去の転換点34件と、66機関の公開記事5,756件の分類、応用領域ごとの観測状況をまとめたデータです。",
+ "data_date": "2026-12-18",
+ "data_date_note": "収録した記事の最も新しい発表日。最も古いものは 2020-08-17",
+ "creator": "福田徹",
+ "homepage": "https://tofu77.github.io/semi-tech-dashboard-draft/",
+ "documentation": "https://tofu77.github.io/semi-tech-dashboard-draft/data/",
+ "repository": "https://github.com/TOFU77/semi-tech-dashboard-draft",
+ "license": {
+  "name": "CC BY-NC 4.0",
+  "url": "https://creativecommons.org/licenses/by-nc/4.0/deed.ja",
+  "applies_to": "作者による分類、転換点の整理、集計",
+  "does_not_apply_to": "収集した記事の見出し・日付・URLと記事そのもの、企業名・製品名などの第三者の権利、プログラム"
+ },
+ "stability": "公開時点の内容。更新、形式の維持、過去の版の保存は約束しない。",
+ "counts": {
+  "technologies": 29,
+  "cases": 34,
+  "signals": 5756,
+  "gaps": 203,
+  "organizations": 66
+ },
+ "excluded": [
+  "記事の見出しと本文（著作権は発表元にあります）",
+  "目標年を抜き出した記事の一文",
+  "転換点の根拠にした資料の段落",
+  "ふるい分けで除いた記事と、画面の対象外とした記事",
+  "AIによる月ごとの要約と見立て",
+  "読み物の全文（article_url で読めます）"
+ ],
+ "files": [
+  {
+   "table": "technologies",
+   "path": "data/technologies.json",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/technologies.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 29,
+   "bytes": 7362,
+   "sha256": "f88d3cd7e15b00b6b26a307ed83a3529dcac571e257641f2c70a9afff936052a",
+   "description": "技術分類"
+  },
+  {
+   "table": "technologies",
+   "path": "data/technologies.csv",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/technologies.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 29,
+   "bytes": 3695,
+   "sha256": "1b1503695c1f8acac6604abf4ec98b3b3deafb466e373c6c673647425ada943d",
+   "description": "技術分類"
+  },
+  {
+   "table": "cases",
+   "path": "data/cases.json",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/cases.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 34,
+   "bytes": 17864,
+   "sha256": "725b483e504346a3619b284d868d9dbac5a1eefdf72862f7e2a9481169757f5d",
+   "description": "資料から起こした転換点"
+  },
+  {
+   "table": "cases",
+   "path": "data/cases.csv",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/cases.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 34,
+   "bytes": 10198,
+   "sha256": "f0f42643d2da672fa49dc83cf341d6b6db06e7dcf5df1fb905a3ed452c18513d",
+   "description": "資料から起こした転換点"
+  },
+  {
+   "table": "signals",
+   "path": "data/signals.json",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 5756,
+   "bytes": 1767763,
+   "sha256": "fb00edaca664896fa5da50a590a8c171f65f3e77313cb846ea755d42961c3750",
+   "description": "公開記事の分類"
+  },
+  {
+   "table": "signals",
+   "path": "data/signals.csv",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/signals.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 5756,
+   "bytes": 775018,
+   "sha256": "37b66c0570ec736964db3cb1fe9013728bb6a7509548143f066dbf6ecc4e9cf3",
+   "description": "公開記事の分類"
+  },
+  {
+   "table": "gaps",
+   "path": "data/gaps.json",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/gaps.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 203,
+   "bytes": 50307,
+   "sha256": "076e28602d99f3a03e1c3dbf09c03b04a34bf6e5c4d0170591534a109d378d2c",
+   "description": "技術と応用の組み合わせの観測状況"
+  },
+  {
+   "table": "gaps",
+   "path": "data/gaps.csv",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/gaps.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 203,
+   "bytes": 16280,
+   "sha256": "2bef04e84a7e9c6f5ddc49bedd881ecf0f98ab35e136e7ad1cc38b911515c85a",
+   "description": "技術と応用の組み合わせの観測状況"
+  },
+  {
+   "table": "organizations",
+   "path": "data/organizations.json",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/organizations.json",
+   "media_type": "application/json",
+   "encoding": "UTF-8",
+   "records": 66,
+   "bytes": 9336,
+   "sha256": "98b86dfa61520f04447e01582ac11b3470d821511dc98bb88585971c42008d55",
+   "description": "収集の対象とした機関"
+  },
+  {
+   "table": "organizations",
+   "path": "data/organizations.csv",
+   "url": "https://tofu77.github.io/semi-tech-dashboard-draft/data/organizations.csv",
+   "media_type": "text/csv",
+   "encoding": "UTF-8 (BOM)",
+   "records": 66,
+   "bytes": 3928,
+   "sha256": "db212726180a97cf4ec6b008e21586d714bf31ae2ccb5b0c0a07a301cb8848ce",
+   "description": "収集の対象とした機関"
+  }
+ ]
+}
