@@ -1,4 +1,18 @@
 ﻿url,org,date,target_year,snippet,checked,status
+https://global.fujitsu/ja-jp/pr/news/2026/12/25-01,富士通,2026-12-25,2027,長期間の秘匿が求められる通信データに対する盗聴対策を優先し、2027年度にPQC対応の鍵交換を導入します。,2026-12-26,あり
+https://www.tel.co.jp/news/topics/2026/20261224_001.html,東京エレクトロン,2026-12-24,,,2026-12-26,なし
+https://global.fujitsu/ja-jp/pr/news/2026/12/24-01,富士通,2026-12-24,2027,富士通は、2027年秋を目途に、これらの適合性評価とインフラストラクチャ・オペレーターパートナー認定取得の完了,2026-12-26,あり
+https://www.renesas.com/ja/about/newsroom/atom-renesas-collaboration,ルネサス,2026-12-24,,,2026-12-26,なし
+https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/,ソフトバンク,2026-12-24,,,2026-12-26,なし
+https://www.spacex.com/updates#ukraine,SpaceX,2026-12-23,,,2026-12-26,なし
+https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261222_2/pr20261222_2.html,産総研,2026-12-22,,,2026-12-26,なし
+https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261222/pr20261222.html,産総研,2026-12-22,,,2026-12-26,なし
+https://www.riken.jp/press/2026/20261222_2/index.html,理研,2026-12-22,,,2026-12-26,なし
+https://www.softbank.jp/corp/news/press/sbkk/2026/20261222_01/,ソフトバンク,2026-12-22,,,2026-12-26,なし
+https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2183,鴻海,2026-12-21,,,2026-12-26,なし
+https://www.resonac.com/jp/news/2026/12/21/4138.html,レゾナック,2026-12-21,,,2026-12-26,なし
+https://www.kioxia.com/ja-jp/about/news/2026/20261221-1.html,キオクシア,2026-12-21,,,2026-12-26,なし
+https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-expands-silicon-photonics-design-and-development-capabilities-with-closing-of-the-acquisition-of-picadvanced-2026-c3432.html,STMicro,2026-12-21,,,2026-12-26,なし
 https://www.foxconn.com/en-us/press-center/press-releases/latest-news/2180,鴻海,2026-12-18,,,2026-12-18,なし
 https://www.riken.jp/press/2026/20261218_2/index.html,理研,2026-12-18,,,2026-12-18,なし
 https://www.kioxia.com/ja-jp/about/news/2026/20261218-1.html,キオクシア,2026-12-18,,,2026-12-18,なし
@@ -32,6 +46,7 @@ https://newsroom.st.com/media-center/press-item.html/stm32-pioneering-the-conver
 https://newsroom.ibm.com/2026-12-10-ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade,IBM,2026-12-10,2028,um computer to its challenges by 2028.,2026-12-18,あり
 https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing,Synopsys,2026-12-10,,,2026-12-19,なし
 https://www.spacex.com/updates#supercomputer-principles,SpaceX,2026-12-10,,,2026-12-19,なし
+https://ieeexplore.ieee.org/document/11841819,ミライズ,2026-12-10,,,2026-12-26,なし
 https://www.aist.go.jp/aist_j/press_release/pr2026/pr20261209/pr20261209.html,産総研,2026-12-09,,,2026-12-12,なし
 https://global.fujitsu/ja-jp/pr/news/2026/12/09-01,富士通,2026-12-09,,,2026-12-12,なし
 https://www.nims.go.jp/press/2026/12/202612090.html,NIMS,2026-12-09,,,2026-12-12,なし
@@ -448,6 +463,7 @@ https://newsroom.amd.com/news/microsoft-azure-ai-infrastructure/,AMD,2026-07-20,
 https://cloud.google.com/blog/topics/partners/panasonic-automotive-vskipgen-runs-on-axion-based-c4a-metal/,Google,2026-07-20,,,2026-12-19,なし
 https://www.rapidus.inc/news_topics/news-info/20260717-3/,Rapidus,2026-07-17,,,2026-12-12,なし
 https://menlo.ai/blog/kepler-v01,Menlo,2026-07-17,,,2026-12-12,なし
+https://ieeexplore.ieee.org/document/11614275,ミライズ,2026-07-17,,,2026-12-26,なし
 https://global.fujitsu/ja-jp/pr/news/2026/07/16-01,富士通,2026-07-16,,,2026-12-12,なし
 https://www.rohm.co.jp/news-detail?news-title=2026-07-16_news_mosfet&defaultGroupId=false,ローム,2026-07-16,,,2026-12-12,なし
 https://www.fanuc.co.jp/ja/profile/pr/newsrelease/2026/news20260716.html,ファナック,2026-07-16,,,2026-12-13,なし
