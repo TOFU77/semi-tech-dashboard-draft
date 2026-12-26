@@ -1,6 +1,6 @@
 # 段5 要約の入力（2026-11-26〜2026-12-26）
 
-採用 115 件・未分類 123 件（前の期間 2026-10-27〜：採用 90 件）
+採用 116 件・未分類 122 件（前の期間 2026-10-27〜：採用 91 件）
 
 ## 書いてほしいもの
 data/signals/summaries.json に次の形で。見出しから読み取れる範囲だけを書き、推測は「〜の可能性」と明記する。
@@ -126,6 +126,14 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-30｜富士フイルム｜抗体薬物複合体（ADC）の安定性向上に貢献する新コンジュゲーション技術を開発｜https://www.fujifilm.com/jp/ja/news/list/14247
 - 2026-11-26｜ローム｜最大12Aの大電流に対応する降圧DC-DCコンバータICを開発｜https://www.rohm.co.jp/news-detail?news-title=2026-11-26_news_dcdc&defaultGroupId=false
 
+### T05 検査・計測・品質（6件、前の期間 1件）
+- 2026-12-08｜アドバンテスト｜量産向けダイレベル・プローバ「HA1210」を発表｜https://www.advantest.com/ja/news/2026/20261208_02.html
+- 2026-12-08｜ASE｜ASE BRINGS NEW EFFICIENCY AND PRECISION TO SEMICONDUCTOR FAILURE ANALYSIS｜https://www.aseglobal.com/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis
+- 2026-12-07｜アドバンテスト｜AI駆動型テストセルを実現する「ACS Edge 4.0」を発表｜https://www.advantest.com/ja/news/2026/20261207_02.html
+- 2026-12-07｜アドバンテスト｜次世代高電力デバイス向けの高度な温度制御を実現するバーンイン・テストシステム「6037」を発表｜https://www.advantest.com/ja/news/2026/20261207.html
+- 2026-11-27｜レーザーテック｜新製品 Die to Wafer積層プロセス向けD2Wオーバーレイ測定装置OLICシリーズを発表｜https://www.lasertec.co.jp/news/2026/20261127_3942.html
+- 2026-11-26｜Siemens EDA｜Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent｜https://news.siemens.com/en-us/siemens-tessent-asahi-kasei-microdevices/
+
 ### T22 通信・ネットワーク機器（5件、前の期間 5件）
 - 2026-12-24｜ソフトバンク｜次世代衛星「Starlink Mobile V2」の活用に向け、スペースXと契約を締結～「Starlink Mobile V2」の国内商用展開が開始され次第、すみやかに高速データ通信を提供し、音声通話にも順次対応～｜https://www.softbank.jp/corp/news/press/sbkk/2026/20261224_01/
 - 2026-12-23｜SpaceX｜Starshield and Starlink in Ukraine｜https://www.spacex.com/updates#ukraine
@@ -160,13 +168,6 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-08｜Rapidus｜最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 ～Design Solution、IP、EDA、Cloud、Chiplet Solutionの5カテゴリー、参画企業は計37社に～｜https://www.rapidus.inc/news_topics/news-info/20261208-1/
 - 2026-12-07｜レゾナック｜高密度化・大型化に対応する先端半導体パッケージの一体開発・評価を実現しました －高まるニーズに対応できる国内企業の競争力強化に貢献－｜https://www.resonac.com/jp/news/2026/12/07/4133.html
 - 2026-12-01｜富士フイルム｜台湾・新竹の先端半導体材料の新工場が竣工｜https://www.fujifilm.com/jp/ja/news/list/14244
-
-### T05 検査・計測・品質（5件、前の期間 1件）
-- 2026-12-08｜アドバンテスト｜量産向けダイレベル・プローバ「HA1210」を発表｜https://www.advantest.com/ja/news/2026/20261208_02.html
-- 2026-12-08｜ASE｜ASE BRINGS NEW EFFICIENCY AND PRECISION TO SEMICONDUCTOR FAILURE ANALYSIS｜https://www.aseglobal.com/press-room/ase-brings-new-efficiency-and-precision-to-semiconductor-failure-analysis
-- 2026-12-07｜アドバンテスト｜AI駆動型テストセルを実現する「ACS Edge 4.0」を発表｜https://www.advantest.com/ja/news/2026/20261207_02.html
-- 2026-12-07｜アドバンテスト｜次世代高電力デバイス向けの高度な温度制御を実現するバーンイン・テストシステム「6037」を発表｜https://www.advantest.com/ja/news/2026/20261207.html
-- 2026-11-27｜レーザーテック｜新製品 Die to Wafer積層プロセス向けD2Wオーバーレイ測定装置OLICシリーズを発表｜https://www.lasertec.co.jp/news/2026/20261127_3942.html
 
 ### T29 セキュリティ・経済安保（5件、前の期間 8件）
 - 2026-12-07｜IBM｜IBM Accelerates Efforts to Help Businesses and Governments Transition to Post-Quantum Cryptography｜https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography
@@ -206,7 +207,7 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-12-17｜TSMC｜TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas｜https://pr.tsmc.com/english/news/3364
 - 2026-12-12｜IEDM｜Technology Trends in the IDM Semiconductor Business｜https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#2823e3c53e
 
-### T09 EDA・設計手法（2件、前の期間 1件）
+### T09 EDA・設計手法（2件、前の期間 2件）
 - 2026-12-10｜Synopsys｜Synopsys Announces Next-Generation TCAD Platform to Advance Semiconductor R&D and Manufacturing｜https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing
 - 2026-12-08｜Rapidus｜最先端半導体の開発・量産を支えるグローバルエコシステム「Rapidus CORE」を拡充 ～Design Solution、IP、EDA、Cloud、Chiplet Solutionの5カテゴリー、参画企業は計37社に～｜https://www.rapidus.inc/news_topics/news-info/20261208-1/
 
@@ -226,11 +227,11 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T02 プロセス材料（レジスト・ガス・薬液・実装材料）：期間 4件／全期間 33件（富士フイルム19、レゾナック9、JSR3）
 - T03 リソグラフィ・EUV：期間 3件／全期間 43件（imec12、レーザーテック6、東京エレクトロン6）
 - T04 成膜・エッチング・プロセス装置：期間 4件／全期間 36件（東京エレクトロン4、LSTC4、キオクシア4）
-- T05 検査・計測・品質：期間 5件／全期間 9件（アドバンテスト6、ASE1、レーザーテック1）
+- T05 検査・計測・品質：期間 6件／全期間 14件（アドバンテスト6、Siemens EDA5、ASE1）
 - T06 先端ロジック・微細化：期間 5件／全期間 124件（Rapidus20、SSDM19、富士フイルム11）
 - T07 ファウンドリ・受託生産：期間 2件／全期間 49件（Siemens EDA10、Samsung8、Synopsys7）
-- T08 先端パッケージ・チップレット：期間 8件／全期間 90件（レゾナック16、imec11、Rapidus7）
-- T09 EDA・設計手法：期間 2件／全期間 31件（Synopsys15、Siemens EDA9、Rapidus2）
+- T08 先端パッケージ・チップレット：期間 8件／全期間 96件（レゾナック16、imec11、Siemens EDA10）
+- T09 EDA・設計手法：期間 2件／全期間 60件（Siemens EDA33、Synopsys15、Rapidus3）
 - T10 プロセッサ・ISA・SoC：期間 6件／全期間 216件（ルネサス39、STMicro29、AMD22）
 - T11 AI演算・アクセラレータ：期間 16件／全期間 333件（NVIDIA91、AMD42、Infineon16）
 - T12 DRAM・HBM：期間 5件／全期間 69件（SK hynix24、Samsung18、IEDM5）
@@ -252,7 +253,7 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - T28 製造DX・デジタルツイン・材料探索：期間 3件／全期間 45件（NVIDIA17、Synopsys7、ソフトバンク4）
 - T29 セキュリティ・経済安保：期間 5件／全期間 113件（NTTドコモビジネス28、ソフトバンク11、富士通9）
 
-## 未分類の見出し（123件。新しいタグ候補を探す）
+## 未分類の見出し（122件。新しいタグ候補を探す）
 - 2026-12-24｜産総研｜CO 2 を吸収したアミンがハイドレートに
 - 2026-12-24｜富士通｜富士通、Google Distributed Cloud エアギャップにおいて Google Cloud と提携し、富士通のサーバ・プロセッサ技術を生かした、日本のデジタル主権を支えるソブリンクラウド基盤の提供を目指す
 - 2026-12-24｜レーザーテック｜給与制度の見直しについて
@@ -375,4 +376,3 @@ data/signals/summaries.json に次の形で。見出しから読み取れる範�
 - 2026-11-26｜東京エレクトロン｜「PRIDE指標2026」ゴールド認定を取得
 - 2026-11-26｜テルモ｜テルモ、ナイジェリア連邦共和国／鎌状赤血球症における血液交換療法の医療体制構築に向けた、自動血液処理（WBA）による血液製剤供給インフラのDX化実証事業が、経済産業省の令和7年度補正グローバルサウス未来志向型共創等事業費補助金（小規模実証・ＦＳ事業）に採択
 - 2026-11-26｜アドバンテスト｜トピックス TSMC社から「Excellent Performance Award」を2年連続で受賞
-- 2026-11-26｜Siemens EDA｜Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent

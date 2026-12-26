@@ -341,7 +341,7 @@ JAXA,2026-11-27,日本人宇宙飛行士候補者の新規募集に関する発�
 キオクシア,2026-11-26,GPUとのダイレクトアクセスによってAIシステムの実効メモリ容量を拡張可能なSuper High IOPS SSD「KIOXIA GP2シリーズ」の開発について,https://www.kioxia.com/ja-jp/business/news/2026/20261126-2.html,2026-12-12,採用,GPU|SSD,T11|T13
 キオクシア,2026-11-26,キオクシアとNVIDIAのコラボレーションで、SSDを活用したHBMの実効容量拡張に向けたAI向け実証を開始,https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html,2026-12-12,採用,HBM|SSD,T12|T13
 アドバンテスト,2026-11-26,トピックス TSMC社から「Excellent Performance Award」を2年連続で受賞,https://www.advantest.com/ja/news/2026/20261126.html,2026-12-12,未分類,,
-Siemens EDA,2026-11-26,Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent,https://news.siemens.com/en-us/siemens-tessent-asahi-kasei-microdevices/,2026-12-27,未分類,,
+Siemens EDA,2026-11-26,Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent,https://news.siemens.com/en-us/siemens-tessent-asahi-kasei-microdevices/,2026-12-27,採用,Tessent,T05
 NTTドコモビジネス,2026-11-26,YCC情報システム、AIを駆使してサイバー攻撃の脅威を分析・自動対処する「AI SOC」を導入,https://www.ntt.com/about-us/press-releases/news/article/2026/1126.html,2026-12-12,採用,サイバー,T29
 富士通,2026-11-25,OpenAIとの連携を拡大し、攻撃者視点で実際に悪用できる脆弱性を特定するサービスを提供開始,https://global.fujitsu/ja-jp/pr/news/2026/11/25-01,2026-12-12,採用,脆弱性,T29
 住友電気工業,2026-11-25,生成AI対話型ロボットで高齢者の暮らしを支援～長門市・ながとてれびと地域見守りサービスの実証を開始～,https://sumitomoelectric.com/jp/press/2026/11/prs138,2026-12-13,採用,ロボット,T24
@@ -409,7 +409,7 @@ Apple,2026-11-18,Meet the 2026 App Store Award finalists,https://www.apple.com/n
 アドバンテスト,2026-11-17,次世代AI/HPCデバイス向けにV93000 EXA Scale用の新テストヘッド「EXA Scale QX」を発表,https://www.advantest.com/ja/news/2026/20261117.html,2026-12-12,採用,テストヘッド,T05
 TSMC,2026-11-17,TSMC 2026 Supply Chain Management Forum Presents Awards to Outstanding Suppliers,https://pr.tsmc.com/english/news/3355,2026-12-13,除外,,
 Siemens EDA,2026-11-17,Siemens officially opens new Raleigh area facility to accelerate delivery of critical power infrastructure,https://news.siemens.com/en-us/raleigh-skid-assembly-factory/,2026-12-27,除外,,
-Siemens EDA,2026-11-17,Siemens to acquire Breker Verification Systems to expand system-on-chip verification portfolio,https://news.siemens.com/en-us/siemens-to-acquire-breker-verification-systems/,2026-12-27,未分類,,
+Siemens EDA,2026-11-17,Siemens to acquire Breker Verification Systems to expand system-on-chip verification portfolio,https://news.siemens.com/en-us/siemens-to-acquire-breker-verification-systems/,2026-12-27,採用,chip verification,T09
 Qualcomm,2026-11-17,"Qualcomm and Cirrascale Collaborate to Advance Next-Generation, Energy-Efficient AI Inference",https://www.qualcomm.com/news/releases/2026/11/qualcomm-and-cirrascale-collaborate-to-advance-next-generation--,2026-12-18,採用,AI inference,T11
 NVIDIA,2026-11-17,NVIDIA Expands Commitments With Supply Chain Partners to Support AI Infrastructure Buildout,https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout,2026-12-13,採用,AI infrastructure|supply chain,T11|T29
 NVIDIA,2026-11-17,NVIDIA Announces Financial Results for Third Quarter Fiscal 2027,https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027,2026-12-13,除外,,
@@ -740,8 +740,8 @@ Apple,2026-10-22,Developers bring incredible new app experiences to iPhone Duo,h
 レゾナック,2026-10-21,株式会社レゾナック（日本）及び連結子会社（中華圏）における接着剤事業の譲渡に関するお知らせ,https://www.resonac.com/jp/news/2026/10/21/4084.html,2026-12-13,除外,,
 ソフトバンク,2026-10-21,「DIGNO® BX4」を法人向けに“ソフトバンク”で10月28日に発売,https://www.softbank.jp/corp/news/press/sbkk/2026/20261021_01/,2026-12-12,除外,,
 Synopsys,2026-10-21,Synopsys at NVIDIA GTC Berlin: Delivering Engineering Precision with Speed,https://news.synopsys.com/2026-10-21-Synopsys-at-NVIDIA-GTC-Berlin-Delivering-Engineering-Precision-with-Speed,2026-12-18,未分類,,
-Siemens EDA,2026-10-21,Siemens and NVIDIA advance AI-powered PCB inspection from Digital Twin to factory,https://news.siemens.com/en-us/siemens-nvidia-pcba-digital-twin-factory/,2026-12-27,採用,digital twin,T28
-Siemens EDA,2026-10-21,Siemens expands agentic AI collaboration to tackle 3D IC power and thermal challenges with NVIDIA,https://news.siemens.com/en-us/siemens-nvidia-gtc-3d-ic-thermal-ai/,2026-12-27,未分類,,
+Siemens EDA,2026-10-21,Siemens and NVIDIA advance AI-powered PCB inspection from Digital Twin to factory,https://news.siemens.com/en-us/siemens-nvidia-pcba-digital-twin-factory/,2026-12-27,採用,digital twin|PCB,T28|T09
+Siemens EDA,2026-10-21,Siemens expands agentic AI collaboration to tackle 3D IC power and thermal challenges with NVIDIA,https://news.siemens.com/en-us/siemens-nvidia-gtc-3d-ic-thermal-ai/,2026-12-27,採用,3D IC,T08
 Samsung,2026-10-21,[Interview] A Rocket Toward Her Future: Eva Neill’s Career Journey at Samsung,https://news.samsungsemiconductor.com/global/interview-a-rocket-toward-her-future-eva-neills-career-journey-at-samsung/,2026-12-18,除外,,
 SK hynix,2026-10-21,Q3 2026 Earnings Conference Call Invitation,https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/,2026-12-18,除外,,
 Qualcomm,2026-10-21,Qualcomm Announces Quarterly Cash Dividend,https://www.qualcomm.com/news/releases/2026/10/qualcomm-announces-quarterly-cash-dividend-,2026-12-18,除外,,
@@ -840,7 +840,7 @@ ASML,2026-10-14,ASML reports €11.7 billion total net sales and €5.0 billion 
 オリンパス,2026-10-13,オリンパス、米国食品医薬品局よりWarning Letterを受領,https://www.olympus.co.jp/news/2026/nr03053.html,2026-12-13,未分類,,
 アドバンテスト,2026-10-13,「SEMICON West 2026」に出展,https://www.advantest.com/ja/news/2026/20261013_02.html,2026-12-12,除外,,
 アドバンテスト,2026-10-13,半導体テストの国際学会「International Test Conference（ITC）2026」に出展,https://www.advantest.com/ja/news/2026/20261013.html,2026-12-12,未分類,,
-Siemens EDA,2026-10-13,Siemens’ Tessent ecosystem enables direct test pattern execution via PCIe and USB,https://news.siemens.com/en-us/siemens-tessent-silicon-executable/,2026-12-27,未分類,,
+Siemens EDA,2026-10-13,Siemens’ Tessent ecosystem enables direct test pattern execution via PCIe and USB,https://news.siemens.com/en-us/siemens-tessent-silicon-executable/,2026-12-27,採用,Tessent,T05
 STMicro,2026-10-13,STMicroelectronics to propose the reappointment of Jean-Marc Chery as President & CEO,https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-to-propose-the-reappointment-of-jean-marc-chery-as-president-ceo-c3416.html,2026-12-13,除外,,
 Qualcomm,2026-10-13,"gFiber, Qualcomm, and Gemtek Unveil an AI-Native Wi-Fi 8 Broadband Gateway at Network X 2026",https://www.qualcomm.com/news/releases/2026/10/gfiber--qualcomm--and-gemtek-unveil-an-ai-native-wi-fi-8-broadba,2026-12-18,採用,Wi-Fi 8,T22|T16
 Qualcomm,2026-10-13,Qualcomm Launches 2027 Innovation Fellowship Program for North America,https://www.qualcomm.com/news/releases/2026/10/qualcomm-launches-2027-innovation-fellowship-program-for-north-a,2026-12-18,除外,,
@@ -1033,7 +1033,7 @@ AMD,2026-09-24,"With AMD Ryzen AI Max Series Processors, Perplexity Brings Porta
 理研,2026-09-23,ゲノムの「壊れやすい場所」を一網打尽に,https://www.riken.jp/press/2026/20260923_1/index.html,2026-12-12,未分類,,
 imec,2026-09-23,IC-Link by imec expands collaboration with TSMC,https://www.imec-int.com/en/press/ic-link-imec-expands-collaboration-tsmc-accelerate-customer-access-advanced-node-chip-design,2026-12-13,未分類,,
 Synopsys,2026-09-23,Synopsys and TSMC Partner to Accelerate AI Systems Innovation with Agentic AI and Advanced Design,https://news.synopsys.com/2026-09-23-Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design,2026-12-18,未分類,,
-Siemens EDA,2026-09-23,Siemens and TSMC advance AI-powered semiconductor design automation,https://news.siemens.com/en-us/siemens-tsmc-oip-ecosystem-forum-2026/,2026-12-27,未分類,,
+Siemens EDA,2026-09-23,Siemens and TSMC advance AI-powered semiconductor design automation,https://news.siemens.com/en-us/siemens-tsmc-oip-ecosystem-forum-2026/,2026-12-27,採用,semiconductor design,T09
 Samsung,2026-09-23,"Samsung P9 and P7 Portable SSDs, First Unveiled at Gamescom, To Launch in September",https://news.samsungsemiconductor.com/global/samsung-p9-and-p7-portable-ssds-first-unveiled-at-gamescom-to-launch-in-september/,2026-12-18,採用,SSD,T13
 Qualcomm,2026-09-23,Qualcomm to Acquire PickNik to Advance the Future of Open Robotics and Physical AI,https://www.qualcomm.com/news/releases/2026/09/qualcomm-to-acquire-picknik-to-advance-the-future-of-open-roboti,2026-12-18,採用,Physical AI|robotics,T24
 Qualcomm,2026-09-23,Snapdragon Leads the Agentic AI Age with Two of the World’s Fastest Mobile SoCs Powering the Next Generation of Smartphones,https://www.qualcomm.com/news/releases/2026/09/snapdragon-leads-the-agentic-ai-age-with-two-of-the-world-s-fast,2026-12-18,採用,Snapdragon|SoC,T10
@@ -1539,7 +1539,7 @@ STMicro,2026-07-27,STMicroelectronics announces status of common share repurchas
 NVIDIA,2026-07-27,Ilya Sutskever’s Safe Superintelligence Inc. and NVIDIA Announce Long-Term Strategic Partnership,https://nvidianews.nvidia.com/news/ilya-sutskevers-safe-superintelligence-inc-and-nvidia-announce-long-term-strategic-partnership,2026-12-13,未分類,,
 AMD,2026-07-27,AMD and Korea’s Ministry of Science and ICT Partner to Advance a Sovereign AI Ecosystem,https://newsroom.amd.com/news/amd-and-korea-s-ministry-of-science-and-ict-partner-to-advance-a-sovereign-ai-ecosystem/,2026-12-13,未分類,,
 Synopsys,2026-07-26,"Synopsys Showcases Comprehensive Autonomous Engineering Workflows from Silicon to Systems, Developed with NVIDIA Technology","https://news.synopsys.com/2026-07-26-Synopsys-Showcases-Comprehensive-Autonomous-Engineering-Workflows-from-Silicon-to-Systems,-Developed-with-NVIDIA-Technology",2026-12-18,未分類,,
-Siemens EDA,2026-07-26,Siemens advances self-verifying agentic AI workflows for semiconductor and PCB design,https://news.siemens.com/en-us/siemens-nvidia-dac-2026/,2026-12-27,未分類,,
+Siemens EDA,2026-07-26,Siemens advances self-verifying agentic AI workflows for semiconductor and PCB design,https://news.siemens.com/en-us/siemens-nvidia-dac-2026/,2026-12-27,採用,PCB,T09
 NVIDIA,2026-07-26,"NVIDIA Expands NVIDIA Agent Toolkit With NVIDIA PhysicsNeMo and CUDA-X Libraries to Transform How the World Engineers, Designs and Builds",https://nvidianews.nvidia.com/news/nvidia-expands-nvidia-agent-toolkit-with-nvidia-physicsnemo-and-cuda-x-libraries-to-transform-how-the-world-engineers-designs-and-builds,2026-12-13,未分類,,
 Samsung,2026-07-25,Samsung Electronics and Broadcom Expand Strategic Collaboration Across Memory and Foundry Technologies,https://news.samsungsemiconductor.com/global/samsung-electronics-and-broadcom-expand-strategic-collaboration-across-memory-and-foundry-technologies/,2026-12-18,採用,foundry,T07
 SK hynix,2026-07-25,SK Group and NVIDIA Expand Strategic Partnership Across AI Factories and Next-Generation Memory,https://news.skhynix.com/en/skhynix-nvidia-partnership-2026/,2026-12-18,採用,AI factories,T11
@@ -1647,7 +1647,7 @@ AMD,2026-07-16,AMD Appoints Alan Smith as Newest Corporate Fellow,https://newsro
 レゾナック,2026-07-15,現場発のAIエージェントを標準化・全社展開する独自モデルを構築 ～生成AI導入半年で活用率95%・月当たり4.7億円相当の業務削減を達成～,https://www.resonac.com/jp/news/2026/07/15/3926.html,2026-12-13,未分類,,
 マイクロン,2026-07-15,Micron Announces Participation in Investor Event,https://investors.micron.com/news/press-release/2026/Micron-Announces-Participation-in-Investor-Event-dafb80110/default.aspx,2026-12-12,除外,,
 ソフトバンク,2026-07-15,"“ワイモバイル”、「シンプル3 M/L」が加入翌月から1年間、毎月1,000円引きになる「超！おトク割」を7月17日に開始",https://www.softbank.jp/corp/news/press/sbkk/2026/20260715_01/,2026-12-12,除外,,
-Siemens EDA,2026-07-15,Siemens expands Saskatoon R&D hub to advance Industrial AI in semiconductor design,https://news.siemens.com/en-us/saskatoon-research-development-hub-2026/,2026-12-27,未分類,,
+Siemens EDA,2026-07-15,Siemens expands Saskatoon R&D hub to advance Industrial AI in semiconductor design,https://news.siemens.com/en-us/saskatoon-research-development-hub-2026/,2026-12-27,採用,semiconductor design,T09
 NVIDIA,2026-07-15,Japan’s Robotics and Manufacturing Leaders Build on NVIDIA Cosmos to Advance Physical AI Frontier,https://nvidianews.nvidia.com/news/japans-robotics-and-manufacturing-leaders-build-on-nvidia-cosmos-to-advance-physical-ai-frontier,2026-12-13,採用,Physical AI|robotics,T24
 NVIDIA,2026-07-15,Japan’s Enterprises and Startups Build Industry-Specialized AI With NVIDIA Nemotron Open Models,https://nvidianews.nvidia.com/news/japans-enterprises-and-startups-build-industry-specialized-ai-with-nvidia-nemotron-open-models,2026-12-13,未分類,,
 NTTドコモビジネス,2026-07-15,ファミリーマート、NTTドコモ、NTTドコモビジネス、石川県能登地域における移動型販売店舗の運行の実証実験を開始,https://www.ntt.com/about-us/press-releases/news/article/2026/0715.html,2026-12-12,未分類,,
@@ -2067,7 +2067,7 @@ MediaTek,2026-06-01,FOXTRON and MediaTek Collaborate to Advance AI-Powered Intel
 MediaTek,2026-06-01,MediaTek Collaborates with NVIDIA on RTX Spark to Power the Next Wave of Windows PC Experiences,https://www.mediatek.com/press-room/mediatek-collaborates-with-nvidia-on-rtx-spark-to-power-the-next-wave-of-windows-pc-experiences,2026-12-18,採用,RTX Spark,T11|T10
 JSR,2026-06-01,JSRコーポレートサイト、事業をわかりやすく紹介するWebページを公開,https://www.jsr.co.jp/news/2026/20260601.html,2026-12-13,未分類,,
 Broadcom,2026-06-01,Broadcom Connects the AI Edge with Comprehensive Multi-Gig Broadband and Wi-Fi 8 Innovations,https://www.broadcom.com/company/news/product-releases/64356,2026-12-18,採用,Wi-Fi 8,T22|T16
-NVIDIA,2026-05-31,NVIDIA and TSMC Bring AI Into Fabs to Advance Semiconductor Design and Manufacturing,https://nvidianews.nvidia.com/news/nvidia-and-tsmc-bring-ai-into-fabs-to-advance-semiconductor-design-and-manufacturing,2026-12-13,採用,fab,T07
+NVIDIA,2026-05-31,NVIDIA and TSMC Bring AI Into Fabs to Advance Semiconductor Design and Manufacturing,https://nvidianews.nvidia.com/news/nvidia-and-tsmc-bring-ai-into-fabs-to-advance-semiconductor-design-and-manufacturing,2026-12-13,採用,semiconductor design|fab,T09|T07
 NVIDIA,2026-05-31,"NVIDIA, Foxconn and Taiwan Medical Centers Bring Agentic and Physical AI to ‘Healthy Taiwan’",https://nvidianews.nvidia.com/news/nvidia-foxconn-and-taiwan-medical-centers-bring-agentic-and-physical-ai-to-healthy-taiwan,2026-12-13,採用,Physical AI|medical,T24|T27
 NVIDIA,2026-05-31,NVIDIA Releases Major Collection of Open Source Agent Tools and Skills for Physical AI,https://nvidianews.nvidia.com/news/nvidia-releases-major-collection-of-open-source-agent-tools-and-skills-for-physical-ai,2026-12-13,採用,Physical AI,T24
 NVIDIA,2026-05-31,NVIDIA Announces NVIDIA Isaac GR00T Reference Humanoid Robot for Academic Research,https://nvidianews.nvidia.com/news/nvidia-open-humanoid-robot-reference-design,2026-12-13,採用,humanoid robot,T24
@@ -2257,7 +2257,7 @@ imec,2026-05-12,Imec demonstrates first 3D implementation of a CCD for AI memory
 SpaceX,2026-05-12,Introducing Starship V3,https://www.spacex.com/updates#starship-v3,2026-12-19,除外,,
 Siemens EDA,2026-05-12,Siemens democratizes EDA software access for European electronics industry through the Chips JU European Chips Design Platform (EuroCDP) project,https://news.siemens.com/en-us/siemens-chipju-software-framework/,2026-12-27,採用,EDA,T09
 Siemens EDA,2026-05-12,New-generation smoke detectors are coming,https://news.siemens.com/en-us/new-generation-smoke-detectors-are-coming/,2026-12-27,除外,,
-Siemens EDA,2026-05-12,Siemens unveils AI-powered library characterization to accelerate semiconductor design,https://news.siemens.com/en-us/siemens-solido-characterizer/,2026-12-27,未分類,,
+Siemens EDA,2026-05-12,Siemens unveils AI-powered library characterization to accelerate semiconductor design,https://news.siemens.com/en-us/siemens-solido-characterizer/,2026-12-27,採用,semiconductor design,T09
 SUMCO,2026-05-12,配当予想の修正に関するお知らせ,https://ssl4.eir-parts.net/doc/3436/tdnet/2804215/00.pdf,2026-12-13,除外,,
 SUMCO,2026-05-12,2026年12月期 第1四半期決算説明会資料,https://ssl4.eir-parts.net/doc/3436/tdnet/2804214/00.pdf,2026-12-13,除外,,
 SUMCO,2026-05-12,2026年12月期 第1四半期決算短信〔日本基準〕（連結）,https://ssl4.eir-parts.net/doc/3436/tdnet/2804205/00.pdf,2026-12-13,除外,,
@@ -2394,7 +2394,7 @@ JAXA,2026-04-23,革新的衛星技術実証4号機キューブサットの打上
 ソフトバンク,2026-04-22,ソフトバンクとエリクソンが連携して、5G SAの上り通信の高速化を実現する「Uplink Tx Switching」のネットワーク対応を開始～キャリアアグリゲーションとMIMOの高度化により、AI時代に重要な上り通信を高速化～,https://www.softbank.jp/corp/news/press/sbkk/2026/20260422_01/,2026-12-12,採用,5G,T22
 アドバンテスト,2026-04-22,「V93000 EXA Scale」向け新カード「Pin Scale 5000B」を発表,https://www.advantest.com/ja/news/2026/20260422.html,2026-12-12,未分類,,
 Synopsys,2026-04-22,Synopsys Partners with TSMC to Power Next-Generation AI Systems with Silicon Proven IP and Certified EDA Flows,https://news.synopsys.com/2026-04-22-Synopsys-Partners-with-TSMC-to-Power-Next-Generation-AI-Systems-with-Silicon-Proven-IP-and-Certified-EDA-Flows,2026-12-18,採用,EDA|IP,T09|T14
-Siemens EDA,2026-04-22,Siemens collaborates with TSMC to advance AI for semiconductor design,https://news.siemens.com/en-us/siemens-eda-tsmc-technology-symposium-2026/,2026-12-27,未分類,,
+Siemens EDA,2026-04-22,Siemens collaborates with TSMC to advance AI for semiconductor design,https://news.siemens.com/en-us/siemens-eda-tsmc-technology-symposium-2026/,2026-12-27,採用,semiconductor design,T09
 SK hynix,2026-04-22,SK hynix Announces 1Q26 Financial Results,https://news.skhynix.com/en/q1-2026-business-results/,2026-12-18,除外,,
 SK hynix,2026-04-22,Q1 2026 Earnings Conference Call Invitation,https://news.skhynix.com/en/q1-2026-earnings-conference-call-invitation/,2026-12-18,除外,,
 Infineon,2026-04-22,Quantum chips: Infineon contributes industrialization know-how to European quantum pilot lines,https://www.infineon.com/press-release/2026/infpss202604-080,2026-12-13,採用,quantum,T21
@@ -2509,7 +2509,7 @@ ASE,2026-04-10,ASE Breaks Ground on New Renwu Plant to Build Hi-tech Testing Clu
 理研,2026-04-09,植物の生育促進に関与する新種の細菌2種を発見,https://www.riken.jp/press/2026/20260409_1/index.html,2026-12-12,未分類,,
 富士フイルム,2026-04-09,「患者対応監査支援AI機能」新発売 統合診療プラットフォーム「CITA Clinical Finder」の新機能として提供開始,https://www.fujifilm.com/jp/ja/news/list/13515,2026-12-12,除外,,
 住友電気工業,2026-04-09,タングステンの供給能力を約1.5倍に増強 総額約159億円を投資、2028年度上期稼働へ,https://sumitomoelectric.com/jp/press/2026/04/prs033,2026-12-13,未分類,,
-Siemens EDA,2026-04-09,Siemens accelerates AI chip verification to trillion‑cycle scale with NVIDIA technology,https://news.siemens.com/en-us/siemens-nvidia-veloce/,2026-12-27,未分類,,
+Siemens EDA,2026-04-09,Siemens accelerates AI chip verification to trillion‑cycle scale with NVIDIA technology,https://news.siemens.com/en-us/siemens-nvidia-veloce/,2026-12-27,採用,chip verification,T09
 LSTC,2026-04-09,NEDOによる 「ポスト５G情報通信システム基盤強化研究開発事業/先端半導体製造技術の開発（委託）/光電融合を加速する半導体パッケージング技術開発と先端後工程拠点形成」の採択について,https://www.lstc.jp/assets/pdf/LSTC_d6_press_20260409（セット版）.pdf,2026-12-12,採用,ポスト5G情報通信システム基盤強化|パッケージ|半導体製造|先端半導体|光電融合,T06|T08|T04|T20
 IBM,2026-04-09,"Open Source, After Mythos","https://newsroom.ibm.com/2026-04-09-Open-Source,-After-Mythos",2026-12-18,除外,,
 理研,2026-04-08,強い相互作用だけで束縛した中間子原子核の兆候を初観測,https://www.riken.jp/press/2026/20260408_3/index.html,2026-12-12,未分類,,
@@ -2711,7 +2711,7 @@ Arm,2026-03-17,Arm to host ‘Arm Everywhere’ event and webcast,https://newsro
 パナソニック コネクト,2026-03-16,ビジネスもレッツノートも、AIで次の時代へ 個人店頭・パナソニックストアプラス向け レッツノート 「SC7」「FC7」が登場,https://news.panasonic.com/jp/press/jn260316-3,2026-12-13,未分類,,
 パナソニック コネクト,2026-03-16,「ビジネスを止めない」信頼のレッツノートが、 ついに Copilot+ PC に進化 法人向けレッツノート「SC7」「NC7」「FC7」登場,https://news.panasonic.com/jp/press/jn260316-2,2026-12-13,未分類,,
 Synopsys,2026-03-16,Synopsys Showcases NVIDIA Partnership Impact and Ecosystem Innovation at GTC 2026,https://news.synopsys.com/2026-03-16-Synopsys-Showcases-NVIDIA-Partnership-Impact-and-Ecosystem-Innovation-at-GTC-2026,2026-12-18,未分類,,
-Siemens EDA,2026-03-16,"Siemens launches Fuse EDA AI Agent for automation across semiconductor, 3D IC and PCB system workflows",https://news.siemens.com/en-us/siemens-fuse-eda-ai-agent/,2026-12-27,採用,EDA,T09
+Siemens EDA,2026-03-16,"Siemens launches Fuse EDA AI Agent for automation across semiconductor, 3D IC and PCB system workflows",https://news.siemens.com/en-us/siemens-fuse-eda-ai-agent/,2026-12-27,採用,3D IC|EDA|PCB,T08|T09
 STMicro,2026-03-16,STMicroelectronics and Leopard Imaging accelerate robotics vision with NVIDIA Jetson-ready multi-sensor module,https://newsroom.st.com/media-center/press-item.html/t4765.html,2026-12-13,採用,robotics|sensor,T24|T19
 STMicro,2026-03-16,STMicroelectronics accelerates global adoption and market growth of Physical AI with NVIDIA,https://newsroom.st.com/media-center/press-item.html/t4764.html,2026-12-13,採用,Physical AI,T24
 SK hynix,2026-03-16,SK hynix to Showcase AI Memory Leadership at NVIDIA GTC 2026,https://news.skhynix.com/en/skhynix-at-gtc2026/,2026-12-18,採用,AI Memory,T12
@@ -2876,7 +2876,7 @@ NVIDIA,2026-02-28,NVIDIA and Global Telecom Leaders Commit to Build 6G on Open a
 ソフトバンク,2026-02-27,ソフトバンクとエリクソン、AI-RANを活用した低遅延・高信頼ネットワークによるフィジカルAIの実証に成功～AI処理の動的なオフロードと通信ネットワークの最適化により、安定したフィジカルAIを実現～,https://www.softbank.jp/corp/news/press/sbkk/2026/20260227_01/,2026-12-12,採用,フィジカルAI,T24
 キオクシア,2026-02-27,執行役員人事について,https://www.kioxia-holdings.com/ja-jp/news/2026/20260227-1.html,2026-12-12,除外,,
 キオクシア,2026-02-27,財務統括責任者（CFO）の異動について,https://www.kioxia-holdings.com/ja-jp/news/2026/20260227-2.html,2026-12-12,未分類,,
-Siemens EDA,2026-02-27,Siemens accelerates integrated circuit design and verification with agentic AI in Questa One,https://news.siemens.com/en-us/questa-one-agentic-ai-toolkit/,2026-12-27,未分類,,
+Siemens EDA,2026-02-27,Siemens accelerates integrated circuit design and verification with agentic AI in Questa One,https://news.siemens.com/en-us/questa-one-agentic-ai-toolkit/,2026-12-27,採用,Questa,T09
 STMicro,2026-02-27,STMicroelectronics powers up next-generation digital access control with Aliro-compliant wireless and secure technologies,https://newsroom.st.com/media-center/press-item.html/n4755.html,2026-12-13,採用,wireless,T16
 Rapidus,2026-02-27,"Rapidus、政府と民間から総額約2,676億円の資金調達実施 ～大型資金調達によって、2027年の最先端半導体量産へ着実につなげる～",https://www.rapidus.inc/news_topics/news-info/rapidus-secures-267-6-billion-yen-in-funding-from-japan-government-and-private-sector-companies/,2026-12-12,採用,先端半導体,T06
 Rapidus,2026-02-27,Rapidus Secures 267.6 Billion Yen in Funding from Japan Government and Private Sector Companies This strategic funding plan will enable Rapidus to steadily progress from its current R&D phase to mass production of 2nm logic semiconductors by 2027,https://www.rapidus.inc/news_topics/news-info/rapidus-secures-267-6-billion-yen-in-funding-from-japan-government-and-private-sector-companies-jp/,2026-12-12,採用,2nm,T06
@@ -3190,7 +3190,7 @@ JAXA,2026-01-15,国際宇宙ステーション長期滞在クルー 油井亀美
 IBM,2026-01-15,IBM Introduces New Software to Address Growing Digital Sovereignty Imperative,https://newsroom.ibm.com/2026-01-15-ibm-introduces-new-software-to-address-growing-digital-sovereignty-imperative,2026-12-18,除外,,
 富士通,2026-01-14,ブロックチェーン技術を活用し、鉄鋼業界におけるグリーン鉄の価値流通についての調査事業を開始,https://global.fujitsu/ja-jp/pr/news/2026/01/14-02,2026-12-12,未分類,,
 富士通,2026-01-14,トヨタシステムズと富士通、持続可能な開発体制に向け量子インスパイアード技術とAIを活用し、車載コンピュータ設計の効率化を実現,https://global.fujitsu/ja-jp/pr/news/2026/01/14-01,2026-12-12,採用,量子,T21
-ミライズ,2026-01-14,IEEE Sensors Lettersに論文「Bend Stress Isolation Structure on the PCB: Fourfold Crab-Leg Stabilize Accelerometer Bias」が掲載されました,https://ieeexplore.ieee.org/abstract/document/11353233,2026-12-12,採用,accelerometer|sensor,T19
+ミライズ,2026-01-14,IEEE Sensors Lettersに論文「Bend Stress Isolation Structure on the PCB: Fourfold Crab-Leg Stabilize Accelerometer Bias」が掲載されました,https://ieeexplore.ieee.org/abstract/document/11353233,2026-12-12,採用,accelerometer|sensor|PCB,T19|T09
 Synopsys,2026-01-14,Synopsys Enters Definitive Agreement with GlobalFoundries For Sale of Processor IP Solutions Business,https://news.synopsys.com/2026-01-14-Synopsys-Enters-Definitive-Agreement-with-GlobalFoundries-For-Sale-of-Processor-IP-Solutions-Business,2026-12-18,採用,processor|IP,T10|T14
 Siemens EDA,2026-01-14,Siemens unveils technologies to accelerate the industrial AI revolution at CES 2026,https://news.siemens.com/en-us/siemens-unveils-technologies-to-accelerate-the-industrial-ai-revolution-at-ces-2026/,2026-12-27,除外,,
 NTTドコモビジネス,2026-01-14,豪雪・寒冷地における自動運転バスの安定走行モデル実証を千歳市で開始,https://www.ntt.com/about-us/press-releases/news/article/2026/0114.html,2026-12-12,採用,自動運転,T25
@@ -3201,7 +3201,7 @@ Apple,2026-01-14,Popular PC franchise Civilization comes to Apple Arcade on Febr
 住友電気工業,2026-01-13,DisplayPort 2.1対応で最長3.0 m・80 Gbpsの高精度伝送を実現 — DP80 LLケーブルが規格認証を取得,https://sumitomoelectric.com/jp/press/2026/01/prs004,2026-12-13,未分類,,
 住友電気工業,2026-01-13,陸上競技選手の採用内定について,https://sumitomoelectric.com/jp/press/2026/01/prs003,2026-12-13,除外,,
 レーザーテック,2026-01-13,第40回ネプコンジャパンに出展します,https://www.lasertec.co.jp/news/2026/20260113_3924.html,2026-12-13,除外,,
-Siemens EDA,2026-01-13,Siemens acquires ASTER Technologies to deliver industry-leading PCB test engineering solutions,https://news.siemens.com/en-us/siemens-acquires-aster-technologies/,2026-12-27,未分類,,
+Siemens EDA,2026-01-13,Siemens acquires ASTER Technologies to deliver industry-leading PCB test engineering solutions,https://news.siemens.com/en-us/siemens-acquires-aster-technologies/,2026-12-27,採用,PCB,T09
 Apple,2026-01-13,"Introducing Apple Creator Studio, an inspiring collection of creative apps",https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/,2026-12-18,除外,,
 AMD,2026-01-13,TCS and AMD Announce Strategic Collaboration to Drive AI Adoption at Scale,https://newsroom.amd.com/news/tcs-and-amd-announce-strategic-collaboration-to-dr/,2026-12-13,未分類,,
 Synopsys,2026-01-12,Sassine Ghazi 2026 Letter to Stakeholders: Re-engineering Engineering in the Age of AI,https://news.synopsys.com/2026-01-12-Sassine-Ghazi-2026-Letter-to-Stakeholders-Re-engineering-Engineering-in-the-Age-of-AI,2026-12-18,除外,,
@@ -3361,7 +3361,7 @@ ASE,2025-12-17,USI Invests in Optical Transceiver Manufacturing Capacity and Lau
 ソフトバンク,2025-12-16,自動運転レベル4の実用化を目指して、横須賀市で大型路線バスによる実証を開始,https://www.softbank.jp/corp/news/press/sbkk/2025/20251216_01/,2026-12-12,採用,自動運転,T25
 アドバンテスト,2025-12-16,トピックス アドバンテストと東京精密、ダイ・レベル・プローバを共同開発することを発表,https://www.advantest.com/ja/news/2025/20251216.html,2026-12-12,採用,プローバ,T05
 imec,2025-12-16,Strategic alignment between imec and Japan’s ASRA,https://www.imec-int.com/en/press/strategic-alignment-between-imec-and-japans-asra-aims-harmonize-standardization-automotive,2026-12-13,採用,ASRA,T10|T08|T11
-Siemens EDA,2025-12-16,Toshiba to accelerate semiconductor design innovation with Siemens’ EDA software,https://news.siemens.com/en-us/siemens-toshiba-edsc/,2026-12-27,採用,EDA,T09
+Siemens EDA,2025-12-16,Toshiba to accelerate semiconductor design innovation with Siemens’ EDA software,https://news.siemens.com/en-us/siemens-toshiba-edsc/,2026-12-27,採用,semiconductor design|EDA,T09
 Preferred Networks,2025-12-16,GENIAC第3期で自律稼働デバイス向けの軽量な大規模視覚言語モデルPLaMo 2.1-8B-VLを開発,https://www.preferred.jp/ja/news/pr20251216,2026-12-13,未分類,,
 NTTドコモビジネス,2025-12-16,生成AIエージェントによるコールセンターソリューションを金融機関に提供開始,https://www.ntt.com/about-us/press-releases/news/article/2025/1216.html,2026-12-12,未分類,,
 JAXA,2025-12-16,世界初「リモートセンシング技術を活用した定期旅客便による大気成分等の自動観測を開始」,https://www.jaxa.jp/press/2025/12/20251216-1_j.html,2026-12-13,未分類,,
@@ -4062,7 +4062,7 @@ IBM,2025-09-25,HashiCorp Previews the Future of Agentic Infrastructure Automatio
 imec,2025-09-24,Imec technology lights the path to utility scale for Diraq’s quantum chips,https://www.imec-int.com/en/press/imec-technology-lights-path-utility-scale-diraqs-quantum-chips,2026-12-13,採用,quantum,T21
 Synopsys,2025-09-24,Synopsys Collaborates with TSMC to Enable 2D and 3D Design Solutions,https://news.synopsys.com/2025-09-24-Synopsys-Collaborates-with-TSMC-to-Enable-2D-and-3D-Design-Solutions,2026-12-18,未分類,,
 Synopsys,2025-09-24,Synopsys Collaborates with TSMC to Drive the Next Wave of AI and Multi-Die Innovation,https://news.synopsys.com/2025-09-24-Synopsys-Collaborates-with-TSMC-to-Drive-the-Next-Wave-of-AI-and-Multi-Die-Innovation,2026-12-18,採用,Multi-Die,T08|T09
-Siemens EDA,2025-09-24,Siemens collaborates with TSMC to accelerate 3D IC and AI-driven circuit and systems design,https://news.siemens.com/en-us/siemens-tsmc-oip-na-2025/,2026-12-27,未分類,,
+Siemens EDA,2025-09-24,Siemens collaborates with TSMC to accelerate 3D IC and AI-driven circuit and systems design,https://news.siemens.com/en-us/siemens-tsmc-oip-na-2025/,2026-12-27,採用,3D IC,T08
 Siemens EDA,2025-09-24,Siemens adds AI to Simcenter Testlab to reinvent modal testing and analysis processes,https://news.siemens.com/en-us/siemens-simcenter-testlab-2025/,2026-12-27,除外,,
 NTTドコモビジネス,2025-09-24,ホンダモビリティランドとNTTドコモビジネス、モビリティリゾートもてぎにて最新無線技術の広域検証フィールドを構築,https://www.ntt.com/about-us/press-releases/news/article/2025/0924_2.html,2026-12-12,未分類,,
 NTTドコモビジネス,2025-09-24,NTTドコモビジネスとTBSテレビが共同でリモートプロダクションセンターを構築,https://www.ntt.com/about-us/press-releases/news/article/2025/0924.html,2026-12-12,未分類,,
@@ -4083,7 +4083,7 @@ AMD,2025-09-23,AMD and Cohere Expand Global AI Collaboration to Power Enterprise
 ソフトバンク,2025-09-22,日本とシンガポールを結ぶ国際海底ケーブル「Candle」の建設に合意～24ファイバーペアのケーブルを採用し、大容量通信を実現～,https://www.softbank.jp/corp/news/press/sbkk/2025/20250922_01/,2026-12-12,未分類,,
 imec,2025-09-22,Imec achieves new milestones in single-patterning High NA EUV,https://www.imec-int.com/en/press/imec-achieves-new-milestones-single-patterning-high-na-euv-lithography-both-damascene-and,2026-12-13,採用,High NA|EUV,T03
 Siemens EDA,2025-09-22,ADMARES industrializes sustainable housing design and manufacturing with Siemens Xcelerator,https://news.siemens.com/en-us/siemens-admares/,2026-12-27,除外,,
-Siemens EDA,2025-09-22,Siemens accelerates complex semiconductor design and test with Tessent IJTAG Pro,https://news.siemens.com/en-us/siemens-tessent-ijtag-pro/,2026-12-27,未分類,,
+Siemens EDA,2025-09-22,Siemens accelerates complex semiconductor design and test with Tessent IJTAG Pro,https://news.siemens.com/en-us/siemens-tessent-ijtag-pro/,2026-12-27,採用,semiconductor design|Tessent,T09|T05
 STMicro,2025-09-22,"STMicroelectronics joins FiRa board, strengthening commitment to UWB ecosystem and automotive Digital Key adoption",https://newsroom.st.com/media-center/press-item.html/t4721.html,2026-12-13,除外,,
 NVIDIA,2025-09-22,OpenAI and NVIDIA Announce Strategic Partnership to Deploy 10 Gigawatts of NVIDIA Systems,https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems,2026-12-13,未分類,,
 MediaTek,2025-09-22,"MediaTek Dimensity 9500 Unleashes Best-in-Class Performance, AI Experiences, and Power Efficiency for the Next Generation of Mobile Devices",https://www.mediatek.com/press-room/mediatek-dimensity-9500-unleashes-best-in-class-performance-ai-experiences-and-power-efficiency-for-the-next-generation-of-mobile-devices,2026-12-18,採用,Dimensity,T10
@@ -4130,7 +4130,7 @@ Broadcom,2025-09-17,Lloyds Banking Group Extends Strategic Partnership with Broa
 東京エレクトロン,2025-09-16,統合報告書2025発行,https://www.tel.co.jp/news/sustainability/2025/20250916_001.html,2026-12-12,未分類,,
 レゾナック,2025-09-16,山形にSiCエピタキシャルウェハー生産建屋が完成 竣工式を開催,https://www.resonac.com/jp/news/2025/09/16/3614.html,2026-12-13,採用,SiC,T17
 Siemens EDA,2025-09-16,Siemens scales up data center vertical focus with new expert appointment,https://news.siemens.com/en-us/kirk-wetherell-appointment/,2026-12-27,除外,,
-Siemens EDA,2025-09-16,Siemens unveils groundbreaking Tessent AnalogTest software for automated analog circuit test generation,https://news.siemens.com/en-us/siemens-tessent-analogtest/,2026-12-27,採用,analog,T15
+Siemens EDA,2025-09-16,Siemens unveils groundbreaking Tessent AnalogTest software for automated analog circuit test generation,https://news.siemens.com/en-us/siemens-tessent-analogtest/,2026-12-27,採用,Tessent|analog,T05|T15
 Samsung,2025-09-16,The Unseen Engine: How Modern Processors Handle Trillions of Operations Every Second,https://news.samsungsemiconductor.com/global/the-unseen-engine-how-modern-processors-handle-trillions-of-operations-every-second/,2026-12-18,採用,processor,T10
 NVIDIA,2025-09-16,"NVIDIA and United Kingdom Build Nation’s AI Infrastructure and Ecosystem to Fuel Innovation, Economic Growth and Jobs",https://nvidianews.nvidia.com/news/nvidia-and-united-kingdom-build-nations-ai-infrastructure-and-ecosystem-to-fuel-innovation-economic-growth-and-jobs,2026-12-13,採用,AI infrastructure,T11
 NTTドコモビジネス,2025-09-16,AIで顧客接点を進化させる新コミュニケーションサービス「docomo business ANCAR™」を提供開始,https://www.ntt.com/about-us/press-releases/news/article/2025/0916.html,2026-12-12,未分類,,
@@ -4498,7 +4498,7 @@ ASML,2025-07-16,ASML reports €7.7 billion total net sales and €2.3 billion n
 富士フイルム,2025-07-15,PFASフリー ネガ型ArF液浸レジスト 新開発,https://www.fujifilm.com/jp/ja/news/list/12568,2026-12-12,採用,レジスト,T02
 住友電気工業,2025-07-15,高齢者の生活支援に向けた対話型AIロボット用アプリを開発 ～安心で快適な暮らしのパートナーに～,https://sumitomoelectric.com/jp/press/2025/07/prs093,2026-12-13,採用,ロボット,T24
 キオクシア,2025-07-15,「いわて県民情報交流センター（アイーナ）」のネーミングライツ契約を締結,https://www.kioxia.com/ja-jp/about/news/2025/20250715-1.html,2026-12-12,未分類,,
-Siemens EDA,2025-07-15,Siemens collaborates with SK keyfoundry to launch 130nm automotive power semiconductor Calibre PERC PDK,https://news.siemens.com/en-us/siemens-sk-keyfoundry/,2026-12-27,採用,power semiconductor,T17
+Siemens EDA,2025-07-15,Siemens collaborates with SK keyfoundry to launch 130nm automotive power semiconductor Calibre PERC PDK,https://news.siemens.com/en-us/siemens-sk-keyfoundry/,2026-12-27,採用,power semiconductor|Calibre,T17|T09
 NTTドコモビジネス,2025-07-15,KDDIとNTTドコモビジネス、奥能登デジタル地域拠点整備事業推進業務に採択,https://www.ntt.com/about-us/press-releases/news/article/2025/0715.html,2026-12-12,未分類,,
 JAXA,2025-07-15,観測ロケットS-310-46号機実験の実施結果,https://www.jaxa.jp/press/2025/07/20250715-3_j.html,2026-12-13,未分類,,
 Broadcom,2025-07-15,Broadcom Ships Tomahawk Ultra: Reimagining the Ethernet Switch for HPC and AI Scale-up,https://www.broadcom.com/company/news/product-releases/63341,2026-12-18,採用,Ethernet|Tomahawk,T22
@@ -4511,7 +4511,7 @@ Apple,2025-07-15,Apple expands U.S. supply chain with $500 million commitment,ht
 オリンパス,2025-07-14,7月14日は「内視鏡の日」,https://www.olympus.co.jp/news/2025/nr02866.html,2026-12-13,採用,内視鏡,T27
 Synopsys,2025-07-14,Synopsys Receives All Necessary Approvals for Proposed Acquisition of Ansys,https://news.synopsys.com/2025-07-14-Synopsys-Receives-All-Necessary-Approvals-for-Proposed-Acquisition-of-Ansys,2026-12-18,除外,,
 SpaceX,2025-07-14,Announcing xAI for Government,https://spacexsi.com/news/government,2026-12-19,除外,,
-Siemens EDA,2025-07-14,Siemens’ Veloce CS selected by Arm for Neoverse Compute Subsystems verification and validation,https://news.siemens.com/en-us/veloce-cs-arm-neoverse/,2026-12-27,採用,Neoverse,T10
+Siemens EDA,2025-07-14,Siemens’ Veloce CS selected by Arm for Neoverse Compute Subsystems verification and validation,https://news.siemens.com/en-us/veloce-cs-arm-neoverse/,2026-12-27,採用,Neoverse|Veloce,T10|T09
 Siemens EDA,2025-07-14,Environmentally friendly demolition: this is where the future of construction begins,https://news.siemens.com/en-us/environmentally-friendly-demolition/,2026-12-27,除外,,
 STMicro,2025-07-14,STMicroelectronics Announces Status of Common Share Repurchase Program,https://newsroom.st.com/media-center/press-item.html/c3347.html,2026-12-13,除外,,
 IBM,2025-07-14,Nedgia Transforms its Customer Service with a Pioneering Virtual AI Agent Solution Together with IBM Consulting,https://newsroom.ibm.com/2025-07-14-nedgia-transforms-its-customer-service-with-a-pioneering-virtual-ai-agent-solution-together-with-ibm-consulting,2026-12-18,除外,,
@@ -4657,7 +4657,7 @@ Apple,2025-06-25,"Apple Sports serves up tennis, just in time for Wimbledon",htt
 パナソニック コネクト,2025-06-24,明治大学との共同研究成果がネイチャー系ジャーナルに採択,https://news.panasonic.com/jp/topics/206295.html,2026-12-13,未分類,,
 パナソニック コネクト,2025-06-24,パナソニック コネクト 新サービス「VeriMe（ベリミー）」を提供開始 iPhoneのマイナンバーカードによる本人確認が可能に,https://news.panasonic.com/jp/press/jn250624-3,2026-12-13,未分類,,
 キオクシア,2025-06-24,四日市工場がRBA監査でプラチナ・ステータスを取得,https://www.kioxia-holdings.com/ja-jp/news/2025/20250624-1.html,2026-12-12,未分類,,
-Siemens EDA,2025-06-24,"Siemens streamlines design and analysis of complex, heterogeneously integrated 3D ICs",https://news.siemens.com/en-us/siemens-eda-3d-ic-dac-2025/,2026-12-27,未分類,,
+Siemens EDA,2025-06-24,"Siemens streamlines design and analysis of complex, heterogeneously integrated 3D ICs",https://news.siemens.com/en-us/siemens-eda-3d-ic-dac-2025/,2026-12-27,採用,3D IC,T08
 Siemens EDA,2025-06-24,Siemens and OMV become partners in a project for heavy-duty electric vehicle charging stations,https://news.siemens.com/en-us/siemens-and-omv-become-partners-in-a-project-for-heavy-duty-electric-vehicle-charging-stations/,2026-12-27,除外,,
 Siemens EDA,2025-06-24,"Siemens and Delgaz Grid completed an integrated data management solution for 1,500,000 meters",https://news.siemens.com/en-us/siemens-and-delgaz-grid-completed-an-integrated-data-management-solution-for-1500000-meters/,2026-12-27,除外,,
 Siemens EDA,2025-06-24,Siemens launches free online tool for building energy performance classification,https://news.siemens.com/en-us/siemens-launches-free-online-tool-for-building-energy-performance-classification/,2026-12-27,除外,,
@@ -4670,8 +4670,8 @@ IBM,2025-06-24,"Parsons Corporation is Ready Now to Build America’s Brand New,
 テルモ,2025-06-23,テルモ、ICタグ付きのニトログリセリンプレフィルドシリンジを発売 院内の安全な薬剤投与の新たなソリューションを提供,https://www.terumo.co.jp/newsrelease/detail/20250623/10816,2026-12-13,未分類,,
 ソフトバンク,2025-06-23,「motorola edge 60s pro」を7月11日に“ソフトバンク”で発売,https://www.softbank.jp/corp/news/press/sbkk/2025/20250623_02/,2026-12-12,除外,,
 ソフトバンク,2025-06-23,「moto g66y 5G」を7月10日に“ワイモバイル”で発売,https://www.softbank.jp/corp/news/press/sbkk/2025/20250623_01/,2026-12-12,除外,,
-Siemens EDA,2025-06-23,Siemens turbocharges semiconductor and PCB design portfolio with generative and agentic AI,https://news.siemens.com/en-us/siemens-eda-ai-dac-2025/,2026-12-27,未分類,,
-Siemens EDA,2025-06-23,Rapidus announces collaboration with Siemens for 2nm semiconductor design,https://news.siemens.com/en-us/rapidus-siemens-eda/,2026-12-27,採用,2nm,T06
+Siemens EDA,2025-06-23,Siemens turbocharges semiconductor and PCB design portfolio with generative and agentic AI,https://news.siemens.com/en-us/siemens-eda-ai-dac-2025/,2026-12-27,採用,PCB,T09
+Siemens EDA,2025-06-23,Rapidus announces collaboration with Siemens for 2nm semiconductor design,https://news.siemens.com/en-us/rapidus-siemens-eda/,2026-12-27,採用,semiconductor design|2nm,T09|T06
 Samsung,2025-06-23,Inside the Chip: The Fascinating Journey of Semiconductor Manufacturing – Part 3,https://news.samsungsemiconductor.com/global/inside-the-chip-the-fascinating-journey-of-semiconductor-manufacturing-part-3/,2026-12-18,未分類,,
 STMicro,2025-06-23,STMicroelectronics Announces Status of Common Share Repurchase Program,https://newsroom.st.com/media-center/press-item.html/c3344.html,2026-12-13,除外,,
 Rapidus,2025-06-23,Rapidus、シーメンスと2nm半導体設計に向け協業を開始,https://www.rapidus.inc/news_topics/news-info/rapidus-announces-collaboration-with-siemens-for-2nm-semiconductor-design/,2026-12-12,採用,2nm,T06
@@ -4933,7 +4933,7 @@ Apple,2025-05-22,Apple products transform care at Emory Healthcare,https://www.a
 レゾナック,2025-05-21,弊社にて発生したセキュリティインシデントについて（第二報）,https://www.resonac.com/jp/news/2025/05/21/3509.html,2026-12-13,採用,セキュリティ,T29
 ソフトバンク,2025-05-21,5月21日に成立した改正NTT法について,https://www.softbank.jp/corp/news/press/sbkk/2025/20250521_01/,2026-12-12,未分類,,
 imec,2025-05-21,Imec will work with MIT labs to explore groundbreaking diagnostic devices,https://www.imec-int.com/en/press/imec-joins-forces-mits-research-laboratory-electronics-accelerate-personalized-healthcare,2026-12-13,未分類,,
-Siemens EDA,2025-05-21,Siemens democratizes AI-driven PCB design for small and medium electronics teams,https://news.siemens.com/en-us/siemens-pads-pro-xpedition-ai/,2026-12-27,未分類,,
+Siemens EDA,2025-05-21,Siemens democratizes AI-driven PCB design for small and medium electronics teams,https://news.siemens.com/en-us/siemens-pads-pro-xpedition-ai/,2026-12-27,採用,PCB,T09
 STMicro,2025-05-21,STMicroelectronics announces expanded “Lab-in-Fab” collaboration in Singapore to advance Piezoelectric MEMS technology,https://newsroom.st.com/media-center/press-item.html/t4698.html,2026-12-13,採用,MEMS|fab,T19|T07
 SK hynix,2025-05-21,SK hynix Develops UFS 4.1 Solution Based on 321-High NAND,https://news.skhynix.com/en/sk-hynix-develops-ufs-solution-based-on-321-high-nand/,2026-12-18,採用,NAND|UFS,T13
 理研,2025-05-20,メンデルの時代にはなかった“欠けた染色体”の力,https://www.riken.jp/press/2025/20250520_3/index.html,2026-12-12,未分類,,
@@ -5007,7 +5007,7 @@ AMD,2025-05-14,AMD Announces New $6 Billion Share Repurchase Authorization,https
 住友電気工業,2025-05-13,住友電工ファインポリマー（株）敷地内における PFOSおよびPFOAの検出に伴う対応について,https://sumitomoelectric.com/jp/press/2025/05/prs064,2026-12-13,未分類,,
 ソフトバンク,2025-05-13,「Xperia 1 VII」を6月5日に“ソフトバンク”で発売,https://www.softbank.jp/corp/news/press/sbkk/2025/20250513_01/,2026-12-12,除外,,
 Siemens EDA,2025-05-13,Tatra Trucks adopts Siemens’ Teamcenter to drive digital transformation in truck industry in Czechia,https://news.siemens.com/en-us/siemens-tatra-trucks-teamcenter/,2026-12-27,除外,,
-Siemens EDA,2025-05-13,Siemens leverages AI to close industry’s IC verification productivity gap in new Questa One smart verification solution,https://news.siemens.com/en-us/siemens-questa-one/,2026-12-27,未分類,,
+Siemens EDA,2025-05-13,Siemens leverages AI to close industry’s IC verification productivity gap in new Questa One smart verification solution,https://news.siemens.com/en-us/siemens-questa-one/,2026-12-27,採用,Questa,T09
 STMicro,2025-05-13,STMicroelectronics combines activity tracking and high-impact sensing in miniature AI-enabled sensor for personal electronics and IoT,https://newsroom.st.com/media-center/press-item.html/p4693.html,2026-12-13,採用,tracking|sensor,T25|T19
 Preferred Networks,2025-05-13,PLaMoの開発・社会実装強化のためPFNとPFEを統合,https://www.preferred.jp/ja/news/pr20250513,2026-12-13,未分類,,
 NVIDIA,2025-05-13,Saudi Arabia and NVIDIA to Build AI Factories to Power Next Wave of Intelligence for the Age of Reasoning,https://nvidianews.nvidia.com/news/saudi-arabia-and-nvidia-to-build-ai-factories-to-power-next-wave-of-intelligence-for-the-age-of-reasoning,2026-12-13,採用,AI factories,T11
@@ -5085,7 +5085,7 @@ NTTドコモビジネス,2025-04-30,「Global InfoSec Awards 2025」において
 NIMS,2025-04-30,高輝度放射光を用いて高温超伝導体中の電子の振動を解明 〜 超伝導発現機構の解明や転移温度を高める手がかりになると期待 〜,https://www.nims.go.jp/press/2025/04/202504300.html,2026-12-12,未分類,,
 imec,2025-04-29,Imec coordinates EU Chips Design Platform,https://www.imec-int.com/en/press/imec-coordinates-eu-chips-design-platform,2026-12-13,未分類,,
 Synopsys,2025-04-29,Synopsys and Intel Foundry Propel Angstrom-Scale Chip Designs on Intel 18A and Intel 18A-P Technologies,https://news.synopsys.com/2025-04-29-Synopsys-and-Intel-Foundry-Propel-Angstrom-Scale-Chip-Designs-on-Intel-18A-and-Intel-18A-P-Technologies,2026-12-18,採用,foundry|18A,T07|T06
-Siemens EDA,2025-04-29,Siemens and Intel Foundry advance their collaboration to enable cutting-edge integrated circuits and advanced packaging solutions for 2D and 3D IC,https://news.siemens.com/en-us/siemens-intel-foundry-2025/,2026-12-27,採用,advanced packaging|foundry,T08|T07
+Siemens EDA,2025-04-29,Siemens and Intel Foundry advance their collaboration to enable cutting-edge integrated circuits and advanced packaging solutions for 2D and 3D IC,https://news.siemens.com/en-us/siemens-intel-foundry-2025/,2026-12-27,採用,advanced packaging|foundry|3D IC,T08|T07
 Microsoft,2025-04-29,Adaptability by design: Unifying cloud and edge infrastructure trends,https://azure.microsoft.com/en-us/blog/adaptability-by-design-unifying-cloud-and-edge-infrastructure-trends/,2026-12-18,未分類,,
 IBM,2025-04-29,Box and IBM Partner to Bring New Enterprise-Level AI Models to Support Content Generation and Productivity,https://newsroom.ibm.com/2025-04-29-box-and-ibm-partner-to-bring-new-enterprise-level-ai-models-to-support-content-generation-and-productivity,2026-12-18,除外,,
 IBM,2025-04-29,IBM BOARD APPROVES INCREASE IN QUARTERLY CASH DIVIDEND FOR THE 30th CONSECUTIVE YEAR,https://newsroom.ibm.com/2025-04-29-IBM-BOARD-APPROVES-INCREASE-IN-QUARTERLY-CASH-DIVIDEND-FOR-THE-30th-CONSECUTIVE-YEAR,2026-12-18,除外,,
@@ -5117,7 +5117,7 @@ ASE,2025-04-25,ASE announces the official release of the Equipment Energy Manage
 ルネサス,2025-04-24,業績予想に関するお知らせ,https://www.renesas.com/ja/about/newsroom/renesas-announces-consolidated-forecasts-2025-04-24,2026-12-12,未分類,,
 テルモ,2025-04-24,テルモ、「ハタラクエール2025」で「福利厚生推進法人」に選定 イキイキと働き・学び・成長できる環境を提供,https://www.terumo.co.jp/newsrelease/detail/20250424/10736,2026-12-13,未分類,,
 ソフトバンク,2025-04-24,役員人事について,https://www.softbank.jp/corp/news/press/sbkk/2025/20250424_01/,2026-12-12,除外,,
-Siemens EDA,2025-04-24,Siemens collaborates with TSMC to drive further innovation in semiconductor design and integration,https://news.siemens.com/en-us/siemens-tsmc-oip-2025/,2026-12-27,未分類,,
+Siemens EDA,2025-04-24,Siemens collaborates with TSMC to drive further innovation in semiconductor design and integration,https://news.siemens.com/en-us/siemens-tsmc-oip-2025/,2026-12-27,採用,semiconductor design,T09
 STMicro,2025-04-24,STMicroelectronics Reports 2025 First Quarter Financial Results,https://newsroom.st.com/media-center/press-item.html/c3332.html,2026-12-13,除外,,
 SK hynix,2025-04-24,SK hynix Announces 1Q25 Financial Results,https://news.skhynix.com/en/sk-hynix-announces-1q25-financial-results/,2026-12-18,除外,,
 理研,2025-04-23,ナノカーボンを簡便に可溶化・変換する新手法を開発,https://www.riken.jp/press/2025/20250423_1/index.html,2026-12-12,未分類,,
@@ -5212,7 +5212,7 @@ AMD,2025-04-09,5th Gen AMD EPYC Processors Deliver Leadership Performance,https:
 ソフトバンク,2025-04-08,最新規格Wi-Fi 7対応の「SoftBank 光・10ギガ」向け新ルーターを提供開始,https://www.softbank.jp/corp/news/press/sbkk/2025/20250408_01/,2026-12-12,採用,Wi-Fi 7,T22|T16
 キオクシア,2025-04-08,次世代グリーンデータセンター向けPCIe 5.0対応広帯域光SSDの開発について,https://www.kioxia.com/ja-jp/business/news/2025/20250408-1.html,2026-12-12,採用,SSD,T13
 Siemens EDA,2025-04-08,Tremonia Mobility delivers efficient and sustainable minibuses with Siemens Xcelerator,https://news.siemens.com/en-us/tremonia-mobility-siemens-xcelerator/,2026-12-27,除外,,
-Siemens EDA,2025-04-08,Siemens acquires DownStream Technologies to expand PCB design-to-manufacturing flow,https://news.siemens.com/en-us/siemens-acquires-downstream-technologies/,2026-12-27,未分類,,
+Siemens EDA,2025-04-08,Siemens acquires DownStream Technologies to expand PCB design-to-manufacturing flow,https://news.siemens.com/en-us/siemens-acquires-downstream-technologies/,2026-12-27,採用,PCB,T09
 STMicro,2025-04-08,Notice of Update to Proposed Resolutions for STMicroelectronics 2025 Annual General Meeting of Shareholders,https://newsroom.st.com/media-center/press-item.html/c3328.html,2026-12-13,除外,,
 Microsoft,2025-04-08,Learn more about what’s new with Microsoft Azure Storage at KubeCon Europe 2025,https://azure.microsoft.com/en-us/blog/learn-more-about-whats-new-with-microsoft-azure-storage-at-kubecon-europe-2025/,2026-12-18,除外,,
 Arm,2025-04-08,Arm Announces Earnings Release Date for Fourth Quarter and Fiscal Year Ended 2025,https://newsroom.arm.com/news/arm-announces-earnings-release-date-for-fourth-quarter-fiscal-year-ended-2025,2026-12-18,除外,,
@@ -5966,7 +5966,7 @@ JSR,2024-12-19,JSR、NEDO「マテリアル革新技術先導研究プログラ�
 IBM,2024-12-19,IBM Study: More Companies Turning to Open-Source AI Tools to Unlock ROI,https://newsroom.ibm.com/2024-12-19-IBM-Study-More-Companies-Turning-to-Open-Source-AI-Tools-to-Unlock-ROI,2026-12-18,除外,,
 東京エレクトロン,2024-12-18,ESG投資指標「DJSI Asia Pacific」の構成銘柄に選定,https://www.tel.co.jp/news/sustainability/2024/20241218_001.html,2026-12-12,未分類,,
 ソフトバンク,2024-12-18,大規模災害発生時におけるネットワークの早期復旧に向けた通信事業者間の協力体制を強化～各社のアセットの共同利用や船上基地局を活用～,https://www.softbank.jp/corp/news/press/sbkk/2024/20241218_01/,2026-12-12,未分類,,
-Siemens EDA,2024-12-18,Siemens extends Veloce hardware-assisted verification support of EPGM Ethernet to 1.6 Tbps,https://news.siemens.com/en-us/veloce-virtualab-ethernet-1-6tbps/,2026-12-27,採用,Ethernet,T22
+Siemens EDA,2024-12-18,Siemens extends Veloce hardware-assisted verification support of EPGM Ethernet to 1.6 Tbps,https://news.siemens.com/en-us/veloce-virtualab-ethernet-1-6tbps/,2026-12-27,採用,Ethernet|Veloce,T22|T09
 Siemens EDA,2024-12-18,Altair® RapidMiner® unlocks next-level capabilities with advanced AI agent framework,https://news.siemens.com/en-us/altair-rapidminer-unlocks-next-level-capabilities-with-advanced-ai-agent-framework/,2026-12-27,除外,,
 SK hynix,2024-12-18,"SK hynix Develops ‘PS1012 U.2’, High Capacity SSD for AI Data Centers",https://news.skhynix.com/en/sk-hynix-develops-ps1012-ssd-for-ai-data-centers/,2026-12-18,採用,data center|SSD,T11|T13
 Rapidus,2024-12-18,Rapidus、日本で初めて量産対応EUV露光装置「NXE:3800E」のIIMへの設置作業を開始,https://www.rapidus.inc/news_topics/news-info/rapidus%e3%80%81%e6%97%a5%e6%9c%ac%e3%81%a7%e5%88%9d%e3%82%81%e3%81%a6%e9%87%8f%e7%94%a3%e5%af%be%e5%bf%9ceuv%e9%9c%b2%e5%85%89%e8%a3%85%e7%bd%aeiim%e3%81%b8%e3%81%ae%e8%a8%ad%e7%bd%ae%e4%bd%9c/,2026-12-12,採用,量産対応|EUV|IIM,T07|T03|T06
@@ -6019,7 +6019,7 @@ Samsung,2024-12-11,Samsung Signs MOU with Ministry of Environment and Local Gove
 STMicro,2024-12-11,STMicroelectronics introduces first STM32-ready wireless IoT modules leveraging collaboration with Qualcomm,https://newsroom.st.com/media-center/press-item.html/p4666.html,2026-12-13,採用,wireless|STM32,T16|T10
 Rapidus,2024-12-11,Rapidus、AIおよびHPC向け 最先端2nm半導体設計ソリューションでケイデンスと協業 ～2nm GAA BSPDN技術に対応したAIドリブンのリファレンス・フローと インターフェイスおよびメモリIPに関する協業～,https://www.rapidus.inc/news_topics/news-info/rapidus-collaborates-with-cadence-on-leading-edge-2nm/,2026-12-12,採用,BSPDN|2nm|GAA|IP,T06|T14
 Rapidus,2024-12-11,"Rapidus Collaborates with Cadence on Leading-Edge 2nm Semiconductor Solutions for AI and HPC Applications Collaboration spans interface and memory IP utilizing 2nm gate-all-around, BSPDN technology and AI-driven reference flows to facilitate the development of advanced, energy-efficient chips",https://www.rapidus.inc/news_topics/news-info/under-embargo-until-tuesday-dec-10-2024-at-5-p-m-ptrapidus-collaborates-with-cadence-on-leading-edge-2nm-semiconductor-solutions-for-ai-and-hpc-applicationscollaboration-spans-interface-and-memory/,2026-12-12,採用,Gate-All-Around|BSPDN|2nm|IP,T06|T14
-Rapidus,2024-12-11,Rapidus Collaborates with Synopsys to Shorten Semiconductor Design Cycles,https://www.rapidus.inc/news_topics/news-info/under-embargo-until-tuesday-dec-10-2024-at-5-p-m-ptrapidus-collaborates-with-synopsys-to-shorten-semiconductor-design-cycles/,2026-12-12,未分類,,
+Rapidus,2024-12-11,Rapidus Collaborates with Synopsys to Shorten Semiconductor Design Cycles,https://www.rapidus.inc/news_topics/news-info/under-embargo-until-tuesday-dec-10-2024-at-5-p-m-ptrapidus-collaborates-with-synopsys-to-shorten-semiconductor-design-cycles/,2026-12-12,採用,semiconductor design,T09
 JAXA,2024-12-11,H3ロケット5号機による「みちびき6号機」（準天頂衛星）の打上げ,https://www.jaxa.jp/press/2024/12/20241211-1_j.html,2026-12-13,未分類,,
 Apple,2024-12-11,Voice Memos update brings Layered Recording to iPhone 16 Pro lineup,https://www.apple.com/newsroom/2024/12/voice-memos-update-brings-layered-recording-to-iphone-16-pro-lineup/,2026-12-18,除外,,
 Apple,2024-12-11,Apple honors 2024 App Store Award winners,https://www.apple.com/newsroom/2024/12/apple-honors-2024-app-store-award-winners/,2026-12-18,除外,,
@@ -6292,7 +6292,7 @@ IBM,2024-11-08,"IBM ""AI in Action"" Report Identifies Key Characteristics of Bu
 ソフトバンク,2024-11-07,スマートシティの新たなモデルケースの構築に向け「広域渋谷圏」で生成AIを活用して来街者の行動変容を促す共同実証を開始～広域渋谷圏の魅力向上や来街者の満足度向上を目指す～,https://www.softbank.jp/corp/news/press/sbkk/2024/20241107_01/,2026-12-12,採用,スマートシティ,T25
 Siemens EDA,2024-11-07,TIA Portal version 20: maximum performance and efficiency,https://news.siemens.com/en-us/tia-portal-version-20-maximum-performance-and-efficiency/,2026-12-27,除外,,
 Siemens EDA,2024-11-07,Altair® PollEx™ for ECAD now available,https://news.siemens.com/en-us/altair-pollex-for-ecad-now-available/,2026-12-27,除外,,
-Siemens EDA,2024-11-07,Siemens extends Veloce hardware-assisted verification and validation with new Innexis shift-left software,https://news.siemens.com/en-us/siemens-innexis/,2026-12-27,未分類,,
+Siemens EDA,2024-11-07,Siemens extends Veloce hardware-assisted verification and validation with new Innexis shift-left software,https://news.siemens.com/en-us/siemens-innexis/,2026-12-27,採用,Veloce,T09
 STMicro,2024-11-07,STMicroelectronics’ STGAP3S advanced galvanically isolated gate drivers feature flexible protection for IGBTs and SiC MOSFETs,https://newsroom.st.com/media-center/press-item.html/n4656.html,2026-12-13,採用,MOSFET|IGBT|SiC,T17
 STMicro,2024-11-07,STMicroelectronics and ENGIE sign long-term agreement for the supply of electricity produced from renewable sources in Malaysia,https://newsroom.st.com/media-center/press-item.html/c3291.html,2026-12-13,未分類,,
 NVIDIA,2024-11-07,NVIDIA Names Ellen Ochoa to Board of Directors,https://nvidianews.nvidia.com/news/nvidia-names-ellen-ochoa-to-board-of-directors,2026-12-13,除外,,
@@ -6323,7 +6323,7 @@ Arm,2024-11-06,Arm Holdings plc Reports Results for the Second Quarter of the Fi
 ルネサス,2024-11-05,RAファミリを拡充し、高性能なArm Cortex-M85プロセッサを搭載したエントリーラインマイコン「RA8E1」「RA8E2」を発売,https://www.renesas.com/ja/about/newsroom/renesas-brings-high-performance-arm-cortex-m85-processor-cost-sensitive-applications-new-ra8-entry,2026-12-12,採用,Cortex-M|マイコン,T10
 ソフトバンク,2024-11-05,低遅延なエッジAIサーバーで動作する自動運転向け「交通理解マルチモーダルAI」を開発～2024年10月にSFCで実証実験を開始、自動運転車の運行業務の完全無人化を目指す～,https://www.softbank.jp/corp/news/press/sbkk/2024/20241105_01/,2026-12-12,採用,エッジAI|自動運転,T25
 キオクシア,2024-11-05,北上工場第2製造棟及び新管理棟の安全祈願祭を実施,https://www.kioxia.com/ja-jp/about/news/2024/20241105-1.html,2026-12-12,未分類,,
-Siemens EDA,2024-11-05,"Siemens’ Tessent In-System Test software enables advanced, deterministic testing throughout the silicon lifecycle",https://news.siemens.com/en-us/tessent-in-system-test/,2026-12-27,未分類,,
+Siemens EDA,2024-11-05,"Siemens’ Tessent In-System Test software enables advanced, deterministic testing throughout the silicon lifecycle",https://news.siemens.com/en-us/tessent-in-system-test/,2026-12-27,採用,Tessent,T05
 Siemens EDA,2024-11-05,Fontos gáztároló folyamatos működését biztosítja Siemens-technológia,https://news.siemens.com/en-us/new-upgrade-at-a-hungarian-natural-gas-storage-facility/,2026-12-27,除外,,
 STMicro,2024-11-05,ST opens new design and industrialization center in Pisa,https://newsroom.st.com/media-center/press-item.html/c3293.html,2026-12-13,未分類,,
 Broadcom,2024-11-05,"VMware Cloud Foundation Delivers a Private Cloud Platform to Accelerate Customers’ AI, Sovereignty and Security Outcomes",https://www.broadcom.com/company/news/product-releases/62671,2026-12-18,除外,,
@@ -6388,7 +6388,7 @@ Apple,2024-10-30,New MacBook Pro features M4 family of chips and Apple Intellige
 キオクシア,2024-10-29,異業種交流展示会「メッセナゴヤ2024」への出展について,https://www.kioxia.com/ja-jp/about/news/2024/20241029-1.html,2026-12-12,除外,,
 アドバンテスト,2024-10-29,トピックス Forbes JAPAN『「新・いい会社」100』ステークホルダー資本主義ランキングにて第3位を獲得,https://www.advantest.com/ja/news/2024/20241029.html,2026-12-12,未分類,,
 Synopsys,2024-10-29,Synopsys Announces Earnings Release Date For Fourth Quarter and Fiscal Year 2024,https://news.synopsys.com/2024-10-29-Synopsys-Announces-Earnings-Release-Date-For-Fourth-Quarter-and-Fiscal-Year-2024,2026-12-18,除外,,
-Siemens EDA,2024-10-29,Siemens and CELUS collaborate to empower SMBs with AI-powered PCB design,https://news.siemens.com/en-us/siemens-celus/,2026-12-27,未分類,,
+Siemens EDA,2024-10-29,Siemens and CELUS collaborate to empower SMBs with AI-powered PCB design,https://news.siemens.com/en-us/siemens-celus/,2026-12-27,採用,PCB,T09
 Infineon,2024-10-29,"Infineon unveils the world’s thinnest silicon power wafer, pushing technical boundaries and improving energy efficiency",https://www.infineon.com/press-release/2024/infxx202410-013,2026-12-13,未分類,,
 IBM,2024-10-29,IBM Brings Apptio Product Portfolio to the Microsoft Cloud to Help Organizations Make Informed Technology Planning Decisions,https://newsroom.ibm.com/2024-10-29-ibm-brings-apptio-product-portfolio-to-the-microsoft-cloud-to-help-organizations-make-informed-technology-planning-decisions,2026-12-18,除外,,
 Arm,2024-10-29,Arm Empowers Developers with AI-Driven Tools on GitHub,https://newsroom.arm.com/news/ai-driven-tools-on-github,2026-12-18,未分類,,
@@ -7203,10 +7203,10 @@ Broadcom,2024-06-25,Broadcom Unveils Newest Innovations for VMware Cloud Foundat
 レゾナック,2024-06-24,能登半島地震の被災地に液状肥料「クロピコ」を寄付 ～「仮設住宅×緑のカーテンプロジェクトｉｎ石川」でゴーヤーの育成促進へ～,https://www.resonac.com/jp/news/2024/06/24/3112.html,2026-12-13,除外,,
 Synopsys,2024-06-24,Synopsys Accelerates Chip Innovation with Production-Ready Multi-Die Reference Flow for Intel Foundry,https://news.synopsys.com/2024-06-24-Synopsys-Accelerates-Chip-Innovation-with-Production-Ready-Multi-Die-Reference-Flow-for-Intel-Foundry,2026-12-18,採用,Multi-Die|foundry,T08|T09|T07
 Siemens EDA,2024-06-24,"Siemens debuts fast, accurate and context-aware Electrostatic Discharge verification solution spanning all phases of IC design",https://news.siemens.com/en-us/calibre-perc-esd/,2026-12-27,未分類,,
-Siemens EDA,2024-06-24,Siemens delivers a major leap toward mainstream 3D-IC adoption with new Calibre 3DThermal,https://news.siemens.com/en-us/calibre-3dthermal/,2026-12-27,未分類,,
-Siemens EDA,2024-06-24,"Siemens introduces Innovator3D IC - a comprehensive multiphysics cockpit for 3D IC design, verification and manufacturing",https://news.siemens.com/en-us/innovator3d-ic/,2026-12-27,未分類,,
+Siemens EDA,2024-06-24,Siemens delivers a major leap toward mainstream 3D-IC adoption with new Calibre 3DThermal,https://news.siemens.com/en-us/calibre-3dthermal/,2026-12-27,採用,Calibre,T09
+Siemens EDA,2024-06-24,"Siemens introduces Innovator3D IC - a comprehensive multiphysics cockpit for 3D IC design, verification and manufacturing",https://news.siemens.com/en-us/innovator3d-ic/,2026-12-27,採用,3D IC,T08
 Siemens EDA,2024-06-24,Siemens and Intel Foundry collaborate to deliver new tools certifications and EMIB/3D-IC innovation,https://news.siemens.com/en-us/intel-foundry-3dic-solido/,2026-12-27,採用,foundry|EMIB,T07|T08
-Siemens EDA,2024-06-24,"Siemens delivers AI- accelerated verification for analog, mixed-signal, RF, memory, library IP and 3D IC designs in Solido Simulation Suite",https://news.siemens.com/en-us/solido-simuilation-suite/,2026-12-27,採用,mixed-signal|simulation|analog|IP,T15|T28|T14
+Siemens EDA,2024-06-24,"Siemens delivers AI- accelerated verification for analog, mixed-signal, RF, memory, library IP and 3D IC designs in Solido Simulation Suite",https://news.siemens.com/en-us/solido-simuilation-suite/,2026-12-27,採用,mixed-signal|simulation|analog|3D IC|IP,T15|T28|T08|T14
 STMicro,2024-06-24,STMicroelectronics Announces Status of Common Share Repurchase Program,https://newsroom.st.com/media-center/press-item.html/c3268.html,2026-12-13,除外,,
 JSR,2024-06-24,当社株式の上場廃止のお知らせ,https://www.jsr.co.jp/news/assets/pdf/20240624_01.pdf,2026-12-13,未分類,,
 Broadcom,2024-06-24,"VMware Explore 2024, the Industry’s Essential Cloud Conference, Returns to Las Vegas and Barcelona",https://www.broadcom.com/company/news/product-releases/62316,2026-12-18,除外,,
@@ -8194,7 +8194,7 @@ Apple,2024-02-21,"Introducing Apple Sports, a new app for sports fans",https://w
 ミライズ,2024-02-20,Applied Physics Expressに論文「Demonstration of recycling process for GaN substrates using laser slicing technique towards cost reduction of GaN vertical power MOSFETs」が掲載されました,https://iopscience.iop.org/article/10.35848/1882-0786/ad269d/meta,2026-12-12,採用,MOSFET|GaN,T17
 パナソニック コネクト,2024-02-20,デジタルサイネージソリューション「AcroSign®」に対応したチューナー搭載コントローラーを新発売,https://news.panasonic.com/jp/press/jn240220-1,2026-12-13,未分類,,
 imec,2024-02-20,Low-power UWB receiver chip is 10x more resilient against interference,https://www.imec-int.com/en/press/imec-pioneers-unique-low-power-uwb-receiver-chip-10x-more-resilient-against-wi-fi-and-beyond,2026-12-13,未分類,,
-Siemens EDA,2024-02-20,Siemens’ breakthrough Veloce CS transforms emulation and prototyping with three novel products,https://news.siemens.com/en-us/siemens-veloce-cs/,2026-12-27,未分類,,
+Siemens EDA,2024-02-20,Siemens’ breakthrough Veloce CS transforms emulation and prototyping with three novel products,https://news.siemens.com/en-us/siemens-veloce-cs/,2026-12-27,採用,Veloce,T09
 Samsung,2024-02-20,Samsung Electronics Collaborates With Arm on Optimized Next Gen Cortex-X CPU Using Samsung Foundry’s Latest GAA Process Technology,https://news.samsungsemiconductor.com/global/samsung-electronics-collaborates-with-arm-on-optimized-next-gen-cortex-x-cpu-using-samsung-foundrys-latest-gaa-process-technology/,2026-12-18,採用,Cortex-X|foundry|GAA|CPU,T10|T07|T06
 Samsung,2024-02-20,Samsung DSA Director of Sales Discusses Samsung’s Place in Silicon Valley,https://news.samsungsemiconductor.com/global/samsung-dsa-director-of-sales-discusses-samsungs-place-in-silicon-valley/,2026-12-18,未分類,,
 NVIDIA,2024-02-20,"See the Future at GTC 2024: NVIDIA’s Jensen Huang to Unveil Latest Breakthroughs in Accelerated Computing, Generative AI and Robotics",https://nvidianews.nvidia.com/news/see-the-future-at-gtc-2024-nvidias-jensen-huang-to-unveil-latest-breakthroughs-in-accelerated-computing-generative-aiand-robotics,2026-12-13,除外,,
@@ -8220,7 +8220,7 @@ Microsoft,2024-02-16,Continued innovation with Azure VMware Solution,https://azu
 理研,2024-02-15,高速電波バーストの謎に迫るマグネターの双子グリッチ,https://www.riken.jp/press/2024/20240215_2/index.html,2026-12-12,未分類,,
 理研,2024-02-15,化学物質とウイルスが肝臓がんの発症に影響,https://www.riken.jp/press/2024/20240215_1/index.html,2026-12-12,未分類,,
 ルネサス,2024-02-15,Altium社の株式取得（子会社化）に関するお知らせ,https://www.renesas.com/ja/about/newsroom/regarding-acquisition-stock-altium-limited,2026-12-12,未分類,,
-ルネサス,2024-02-15,ルネサスがPCB設計ソフトウェアのリーダーAltium社を買収、電子機器設計への参画を容易にし、イノベーションを加速,https://www.renesas.com/ja/about/newsroom/renesas-acquire-pcb-design-software-leader-altium-make-electronics-design-accessible-broader-market,2026-12-12,未分類,,
+ルネサス,2024-02-15,ルネサスがPCB設計ソフトウェアのリーダーAltium社を買収、電子機器設計への参画を容易にし、イノベーションを加速,https://www.renesas.com/ja/about/newsroom/renesas-acquire-pcb-design-software-leader-altium-make-electronics-design-accessible-broader-market,2026-12-12,採用,PCB,T09
 パナソニック コネクト,2024-02-15,ウォークスルー型の顔認証改札機が 財務省と出入国在留管理庁が実施する 羽田空港における スムーズな入国審査・税関申告を目指す実証実験に採用・運用開始,https://news.panasonic.com/jp/topics/205556,2026-12-13,未分類,,
 パナソニック コネクト,2024-02-15,360度カメラスピーカーフォンPressIT360が Microsoft Teamsの認定を取得,https://news.panasonic.com/jp/topics/205571.html,2026-12-13,未分類,,
 テルモ,2024-02-15,"テルモ、プエルトリコ工場に新棟を建設 3,000万米ドルを投資し、血管内治療用の止血デバイスの生産能力を向上",https://www.terumo.co.jp/newsrelease/detail/20240215/10201,2026-12-13,未分類,,
@@ -8730,7 +8730,7 @@ VLSI,2025-06-08,Key Technologies and Performance Aspects for Electrical and Opti
 VLSI,2025-06-08,Innovate VLSI for AI Growth,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#2c71f86bcb,2026-12-13,未分類,,
 VLSI,2025-06-08,High Bandwidth Memory for AI,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#75ede5f08a,2026-12-13,未分類,,
 VLSI,2025-06-08,"Enhancing Power-Performance-Area Scaling of Std-Cell, SRAM, and Analog Designs through Design-Technology",https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#c3a8521548,2026-12-13,採用,analog,T15
-VLSI,2025-06-08,Enabling Generative AI: Innovations and Challenges in Semiconductor Design Technologies,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#4670322245,2026-12-13,未分類,,
+VLSI,2025-06-08,Enabling Generative AI: Innovations and Challenges in Semiconductor Design Technologies,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#4670322245,2026-12-13,採用,semiconductor design,T09
 VLSI,2025-06-08,Emerging Embedded Non-Volatile Memories Beyond 28nm in AI Era,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#deaea32aa3,2026-12-13,未分類,,
 VLSI,2025-06-08,Driving Innovation in DRAM Technology-Towards a Sustainable Future,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#3abd2ff406,2026-12-13,採用,DRAM,T12
 VLSI,2025-06-08,Design Considerations for LLM Inference in Data Centers: Chip and Interconnect,https://archive.vlsisymposium.org/25web/wp-content/uploads/VLSI2025_Advanceprogram0611.pdf#7845e43c2e,2026-12-13,採用,interconnect|data center|Inference|LLM,T06|T11

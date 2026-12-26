@@ -40,11 +40,11 @@ Confidential,T29,処理中のデータを保護する技術とみられるクラ
 高圧直流,T26,送電網・海底ケーブルの監視技術の記事が未分類。送電・電力系統をエネルギー変換に入れるか要判断,長距離高圧直流海底ケーブルの異常早期検知技術が「Grid Innovation of the Year 2026」を受賞（住友電気工業）,辞書に追加済み（2026-12-26 toru承認）
 MATCH Act,T29,法案・法律への声明とみられる記事が未分類。輸出規制に関わる内容の可能性があるので、本文を確かめて要判断,ASML Statement on MATCH Act（ASML）,候補（2026-12-26）
 American-made Memory,T12|T13,マイクロンとAppleの米国製メモリの提携の記事が2件未分類（Memory 単体は拾い過ぎる可能性）。発表文の言い回しなので語の形は要判断,Micron and Apple Expand Partnership with American-made Memory（マイクロン）,候補（2026-12-27）
-Tessent,T05,Siemens EDA のテスト設計製品。検査・計測に入れるか要判断,Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent（Siemens EDA）,候補（2026-12-27）
-Calibre,T09,Siemens EDA の物理検証製品,Siemens delivers a major leap toward mainstream 3D-IC adoption with new Calibre 3DThermal（Siemens EDA）,候補（2026-12-27）
-Questa,T09,Siemens EDA の機能検証製品,Siemens accelerates integrated circuit design and verification with agentic AI in Questa One（Siemens EDA）,候補（2026-12-27）
-Veloce,T09,Siemens EDA のハードウェア検証製品,Siemens extends Veloce hardware-assisted verification and validation with new Innexis shift-left software（Siemens EDA）,候補（2026-12-27）
-PCB,T09,プリント基板の設計・検査の記事が未分類。設計手法に入れるか要判断,Siemens advances self-verifying agentic AI workflows for semiconductor and PCB design（Siemens EDA）,候補（2026-12-27）
-semiconductor design,T09,半導体設計へのAI適用の記事が未分類,Siemens and TSMC advance AI-powered semiconductor design automation（Siemens EDA）,候補（2026-12-27）
-chip verification,T09,検証の高速化の記事が未分類,Siemens to acquire Breker Verification Systems to expand system-on-chip verification portfolio（Siemens EDA）,候補（2026-12-27）
-3D IC,T08,3D IC の設計・熱解析の記事が未分類,Siemens expands agentic AI collaboration to tackle 3D IC power and thermal challenges with NVIDIA（Siemens EDA）,候補（2026-12-27）
+Tessent,T05,Siemens EDA のテスト設計製品。検査・計測に入れるか要判断,Asahi Kasei Microdevices reduces IC test costs with Siemens’ Tessent（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+Calibre,T09,Siemens EDA の物理検証製品,Siemens delivers a major leap toward mainstream 3D-IC adoption with new Calibre 3DThermal（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+Questa,T09,Siemens EDA の機能検証製品,Siemens accelerates integrated circuit design and verification with agentic AI in Questa One（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+Veloce,T09,Siemens EDA のハードウェア検証製品,Siemens extends Veloce hardware-assisted verification and validation with new Innexis shift-left software（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+PCB,T09,プリント基板の設計・検査の記事が未分類。設計手法に入れるか要判断,Siemens advances self-verifying agentic AI workflows for semiconductor and PCB design（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+semiconductor design,T09,半導体設計へのAI適用の記事が未分類,Siemens and TSMC advance AI-powered semiconductor design automation（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+chip verification,T09,検証の高速化の記事が未分類,Siemens to acquire Breker Verification Systems to expand system-on-chip verification portfolio（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）
+3D IC,T08,3D IC の設計・熱解析の記事が未分類,Siemens expands agentic AI collaboration to tackle 3D IC power and thermal challenges with NVIDIA（Siemens EDA）,辞書に追加済み（2026-12-27 toru承認）

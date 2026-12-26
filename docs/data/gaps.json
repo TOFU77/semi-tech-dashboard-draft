@@ -64,7 +64,7 @@
 {"theme_id": "T08", "theme_name": "先端パッケージ・チップレット", "domain": "防衛防災", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
 {"theme_id": "T08", "theme_name": "先端パッケージ・チップレット", "domain": "航空宇宙", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
 {"theme_id": "T08", "theme_name": "先端パッケージ・チップレット", "domain": "エネルギー", "state": "observed", "signal_count": 2, "research_count": 0, "connection_count": 1, "first_date": "2026-07-09", "last_date": "2026-09-30", "case_ids": []},
-{"theme_id": "T09", "theme_name": "EDA・設計手法", "domain": "自動車", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
+{"theme_id": "T09", "theme_name": "EDA・設計手法", "domain": "自動車", "state": "observed", "signal_count": 2, "research_count": 1, "connection_count": 1, "first_date": "2025-07-15", "last_date": "2026-01-14", "case_ids": []},
 {"theme_id": "T09", "theme_name": "EDA・設計手法", "domain": "医療", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
 {"theme_id": "T09", "theme_name": "EDA・設計手法", "domain": "フィジカルAI", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
 {"theme_id": "T09", "theme_name": "EDA・設計手法", "domain": "記憶産業", "state": "not_observed", "signal_count": 0, "research_count": 0, "connection_count": 0, "first_date": null, "last_date": null, "case_ids": []},
