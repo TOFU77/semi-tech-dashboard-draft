@@ -125,6 +125,17 @@ a.casepop{color:var(--text-primary);font-weight:600;text-decoration:underline do
 #casePop .novelize-cta{margin:12px 0 2px;display:flex;justify-content:flex-end}
 #casePop .novelize-cta a{display:inline-flex;padding:5px 10px;border:1px solid var(--line);border-radius:5px;color:var(--text-secondary);background:var(--surface-1);font-size:11px;font-weight:500;text-decoration:none;line-height:1.5}
 #casePop .novelize-cta a:hover,#casePop .novelize-cta a:focus-visible{border-color:var(--accent);color:var(--text-primary)}
+#casePop .tri-box{margin-top:14px;border-top:1px solid var(--line);padding-top:10px}
+#casePop .tri-h{display:flex;align-items:center;gap:8px;min-height:32px}
+#casePop .tri-h h3{font-size:13px;margin:0;flex:1}
+#casePop .tri-h button{min-width:32px;min-height:32px;line-height:1}
+#casePop .tri-b{display:flex;gap:4px 18px;align-items:center;margin-top:6px;font-size:13.5px;line-height:1.85}
+#casePop .tri-b svg{flex:none;width:222px;height:auto}  /* この幅で図の軸名が本文と同じ 13.5px になる */
+#casePop .tri-b p{margin:0}
+@media (max-width:560px){#casePop .tri-b{flex-direction:column;align-items:stretch}#casePop .tri-b svg{align-self:center}}
+#casePop .tri-box .sub{font-size:11px;color:var(--text-secondary)}
+#casePop .tri-l{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px;font-size:11px;margin-top:8px}
+#casePop .tri-l a{color:var(--text-secondary);padding:4px 0}
 #panel{position:fixed;width:380px;max-width:92vw;max-height:min(420px,60vh);background:var(--surface-2);border:2px solid var(--accent);border-radius:8px;box-shadow:0 6px 20px rgba(0,0,0,.25);overflow:auto;padding:10px 12px;z-index:30;display:none}
 #panel.open{display:block}
 #panel .ph{position:sticky;top:-10px;background:var(--surface-2);margin:-10px -12px 6px;padding:8px 12px 6px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:flex-start}
@@ -315,11 +326,43 @@ function openCasePop(id){
     <div class="mt">${esc(c.decade)}｜牽引：${esc(c.app)}｜求められたもの：${esc(c.req)}</div>
     ${t.paras.map(p=>`<p class="para">${esc(p.text)}</p><div class="where">― ${esc(t.doc)}${p.sec&&!p.sec.startsWith("序")?" "+esc(p.sec):""}${p.page?" p."+esc(p.page):""}</div>`).join("")}
     <div class="note">資料（${esc(t.source)}）から、この事例の根拠となる段落を抜き出したものです。</div>
-    ${NOVELIZE_IDS.has(id) ? `<div class="novelize-cta"><a href="https://tofu77.github.io/semi-tech-dashboard-draft/novelize/${encodeURIComponent(id)}/" target="_blank" rel="noopener noreferrer">ノベライズで読む</a></div>` : ""}`;
+    ${NOVELIZE_IDS.has(id) ? `<div class="novelize-cta"><a href="https://tofu77.github.io/semi-tech-dashboard-draft/novelize/${encodeURIComponent(id)}/" target="_blank" rel="noopener noreferrer">ノベライズで読む</a></div>` : ""}<div id="triBox"></div>`;
+  setCaseHash(id); showTri(id);
   pop.classList.add("open"); pop.querySelector(".box").scrollTop = 0;
   document.getElementById("cpClose").onclick = closeCasePop;
 }
-function closeCasePop(){ document.getElementById("casePop").classList.remove("open"); }
+function closeCasePop(){ document.getElementById("casePop").classList.remove("open"); setCaseHash(""); }
+// 開いている事例を URL に残す（#case=C16）。case だけを置き換え、ほかの指定（t, a, b, d, tech）はそのまま。履歴は増やさない。
+const hashCase = () => new URLSearchParams(location.hash.slice(1)).get("case") || "";
+function setCaseHash(id){
+  const rest = location.hash.slice(1).split("&").filter(p => p && !/^case(=|$)/.test(p));
+  if (id) rest.push("case=" + id);
+  history.replaceState(history.state, "", location.pathname + location.search + (rest.length ? "#" + rest.join("&") : ""));
+}
+// 技術創出事例分析（https://github.com/TOFU77/semi-innov-triangle）の図。対応表も図も先方の JSON が持つ。
+// 読めないとき・対応する事例が無いときは何も出さず、元の記事だけを表示する。
+const TRI_URL = "https://tofu77.github.io/semi-innov-triangle/embed/technology.json";
+let triData = null;
+function loadTri(){
+  if (!triData) triData = fetch(TRI_URL).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(j => { if (j.schema !== 1) throw new Error("schema"); return j; });
+  return triData.catch(() => { triData = null; return null; });
+}
+async function showTri(id){
+  const box = document.getElementById("triBox"), j = await loadTri();
+  const list = ((j && j.links[id]) || []).filter(x => j.cases[x.id]);
+  if (!box.isConnected || !list.length) return;  // 待つ間に別の事例へ移っていたら捨てる
+  const head = list.some(x => x.relation === "primary") ? "技術創出事例分析" : "関連する開発";
+  let i = 0;
+  const draw = () => {
+    const x = list[i], c = j.cases[x.id], q = `?case=${encodeURIComponent(id)}`, many = list.length > 1;
+    box.innerHTML = `<section class="tri-box" aria-label="${head}"><div class="tri-h"><h3>${head}</h3>${many ? `<button data-go="-1" aria-label="前の図">‹</button><span aria-live="polite">${i+1} / ${list.length}</span><button data-go="1" aria-label="次の図">›</button>` : ""}</div>
+      <div class="sub">${esc(x.id)}　${esc(c.org)}${many && x.relation === "related" ? "　関連事例" : ""}</div>
+      <div class="tri-b">${c.svg}<div><b>${esc(c.title)}</b><p>${esc(c.period)}${c.scored ? "" : "　六軸は未評価"}</p><p>${esc(c.summary)}</p></div></div>
+      <div class="tri-l"><a href="${esc(j.site)}${x.id}/${q}" target="_blank" rel="noopener">解説を読む</a><a href="${esc(j.site)}${q}&amp;focus=${x.id}" target="_blank" rel="noopener">全事例を比較</a></div></section>`;
+    box.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { const d = +b.dataset.go; i = (i + d + list.length) % list.length; draw(); box.querySelector(`[data-go="${d}"]`).focus({preventScroll:true}); });
+  };
+  draw();
+}
 document.addEventListener("click", e => { const a=e.target.closest("a.casepop"); if(!a) return; e.preventDefault(); e.stopPropagation(); openCasePop(a.dataset.case); }, true);
 document.getElementById("casePop").addEventListener("click", e => { e.stopPropagation(); if (e.target.id==="casePop") closeCasePop(); });
 window.addEventListener("keydown", e => { if (e.key==="Escape" && document.getElementById("casePop").classList.contains("open")) { closeCasePop(); e.stopPropagation(); } }, true);
@@ -807,6 +850,8 @@ const bc=document.getElementById("bundleChk"); bc.checked=S.bundle; bc.onchange=
 document.getElementById("openAll").onclick=()=>{D.groups.forEach(g=>S.open[g.id]=true); S.bundle=true; bc.checked=true; save(); render();};
 document.getElementById("closeAll").onclick=()=>{S.open={}; save(); render();};
 buildSide(); syncBar(); render();
+if (hashCase()) openCasePop(hashCase());
+window.addEventListener("hashchange", () => { const id = hashCase(); if (id) openCasePop(id); else if (document.getElementById("casePop").classList.contains("open")) closeCasePop(); });
 </script>
 <script>
 (function(){ const n=document.getElementById("dataNote"); if(n && D.updated){ n.textContent = `第1階層｜データ：資料の事例＋収集した実記事 ${D.signals.length}件（最新 ${D.updated}）`; } })();
