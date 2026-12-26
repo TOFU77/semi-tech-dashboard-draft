@@ -129,8 +129,10 @@ a.casepop{color:var(--text-primary);font-weight:600;text-decoration:underline do
 #casePop .tri-h{display:flex;align-items:center;gap:8px;min-height:32px}
 #casePop .tri-h h3{font-size:13px;margin:0;flex:1}
 #casePop .tri-h button{min-width:32px;min-height:32px;line-height:1}
-#casePop .tri-box svg{display:block;width:100%;max-width:340px;height:auto;margin:6px auto}
-#casePop .tri-box p{margin:4px 0;line-height:1.75}
+#casePop .tri-b{display:flex;gap:4px 18px;align-items:center;margin-top:6px;font-size:13.5px;line-height:1.85}
+#casePop .tri-b svg{flex:none;width:222px;height:auto}  /* この幅で図の軸名が本文と同じ 13.5px になる */
+#casePop .tri-b p{margin:0}
+@media (max-width:560px){#casePop .tri-b{flex-direction:column;align-items:stretch}#casePop .tri-b svg{align-self:center}}
 #casePop .tri-box .sub{font-size:11px;color:var(--text-secondary)}
 #casePop .tri-l{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 16px;font-size:11px;margin-top:8px}
 #casePop .tri-l a{color:var(--text-secondary);padding:4px 0}
@@ -354,8 +356,8 @@ async function showTri(id){
   const draw = () => {
     const x = list[i], c = j.cases[x.id], q = `?case=${encodeURIComponent(id)}`, many = list.length > 1;
     box.innerHTML = `<section class="tri-box" aria-label="${head}"><div class="tri-h"><h3>${head}</h3>${many ? `<button data-go="-1" aria-label="前の図">‹</button><span aria-live="polite">${i+1} / ${list.length}</span><button data-go="1" aria-label="次の図">›</button>` : ""}</div>
-      <div class="sub">${esc(x.id)}　${esc(c.org)}${many && x.relation === "related" ? "　関連事例" : ""}</div><b>${esc(c.title)}</b>
-      ${c.svg}<p class="sub">${esc(c.period)}${c.scored ? "" : "　六軸は未評価"}</p><p>${esc(c.summary)}</p>
+      <div class="sub">${esc(x.id)}　${esc(c.org)}${many && x.relation === "related" ? "　関連事例" : ""}</div>
+      <div class="tri-b">${c.svg}<div><b>${esc(c.title)}</b><p>${esc(c.period)}${c.scored ? "" : "　六軸は未評価"}</p><p>${esc(c.summary)}</p></div></div>
       <div class="tri-l"><a href="${esc(j.site)}${x.id}/${q}" target="_blank" rel="noopener">解説を読む</a><a href="${esc(j.site)}${q}&amp;focus=${x.id}" target="_blank" rel="noopener">全事例を比較</a></div></section>`;
     box.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { const d = +b.dataset.go; i = (i + d + list.length) % list.length; draw(); box.querySelector(`[data-go="${d}"]`).focus({preventScroll:true}); });
   };
