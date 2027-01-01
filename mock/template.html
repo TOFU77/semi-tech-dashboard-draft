@@ -175,6 +175,7 @@ body.inl2 .timebar{display:none}
 .grid.l2 tr.unreached td{background:repeating-linear-gradient(45deg,var(--surface-1) 0 4px,var(--seq-0) 4px 8px)}
 .reading{display:flex;flex-wrap:wrap;gap:4px 16px}.reading a,.notice a{color:inherit}.notice summary{cursor:pointer}.notice h2{display:none}.notice p{max-width:60em;margin:8px 0}
 .note{color:var(--text-secondary);font-size:11px;margin-top:10px;line-height:1.6}
+.about{max-width:60em;margin-top:28px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;line-height:1.85}.about h2{font-size:16px;margin:0 0 8px}.about h3{font-size:13px;margin:16px 0 4px;color:var(--accent)}.about p{margin:0 0 8px}.about ul{margin:0 0 8px;padding-left:1.4em}.about li{margin:4px 0}.about a{color:inherit}
 @media (max-width:760px){
   header h1{font-size:13px;flex:1 1 140px;min-width:120px}
   header{flex-wrap:wrap;row-gap:6px;gap:8px;padding:8px 10px}
@@ -194,7 +195,7 @@ body.inl2 .timebar{display:none}
   tr.group td.rowcell{background:var(--surface-2);box-shadow:-16px 0 0 var(--surface-1)}
   .grid tr.uncrow td.rowcell{background:var(--surface-1)}
   #l2lines{z-index:2}
-  .l2bar,.legend,main>.note,#l2fut{position:sticky;left:0;width:calc(100vw - 28px);box-sizing:border-box}
+  .l2bar,.legend,main>.note,.about,#l2fut{position:sticky;left:0;width:calc(100vw - 28px);box-sizing:border-box}
   .mainhead{left:-14px;width:100vw;margin-left:-14px}
   /* 第2階層：「俯瞰に戻る」と見出しを上部に固定（期間レバーの段と同じ高さ） */
   .l2bar{position:sticky;top:0;left:-14px;z-index:8;width:100vw;margin:0 -14px;padding:0 14px;height:44px;flex-wrap:nowrap;gap:8px;background:var(--surface-2);border-bottom:2px solid var(--line)}
@@ -323,6 +324,29 @@ body:not(.docked) .gr{display:none}
     ・<span class="flag quiet">期間内に記事なし</span> 過去に扱った機関はあるのに、選んだ期間には記事が出ていない。見落とされている領域の候補。<br>
     ・列・記事の種類・テーマの振り分けは手作業の仮付け。蓄積は資料での初出からの年数。
   </p>
+  <section class="about" aria-labelledby="aboutH">
+    <h2 id="aboutH">このサイトについて</h2>
+    <p>半導体を中心に、研究や要素技術（シーズ）と、それを使う産業（アプリケーション）の動きを集め、どの技術がどの応用とつながり、どこがまだつながっていないかを一枚の表で見渡すサイトです。企業・大学・行政の間をつなぐ人が、新しい動きの芽とその向かう先を早く見つけられるように、個人で作っています。</p>
+    <h3>扱う範囲</h3>
+    <p>技術は、先端ロジック、メモリ、パワー半導体、光接続、先端パッケージ、製造装置、材料、量子計算など__N_THEMES__の大テーマに分けています。応用は、自動車、医療、フィジカルAI、記憶産業、防衛防災、航空宇宙、エネルギーの7領域です。あわせて、1950年代から現在までの技術の転換点__N_CASES__件を、読み物とともに収めています。</p>
+    <h3>収集の方針</h3>
+    <ul>
+      <li>国内外の企業・研究機関と、ISSCC・IEDM・VLSI・SSDMの4学会、合わせて__N_ORGS__の発表元を対象に、公開されているニュースや研究発表を、月に一度を目安に集めています。現在の収録は__N_SIGNALS__件で、主に2024年以降の発表です。学会は招待講演と受賞論文に限っています。</li>
+      <li>人事や決算など、技術の動きと関わりの薄い記事は除いています。除外と分類は主に見出しの語の規則で自動的に行い、一部を手作業で直しています。</li>
+      <li>載せるのは見出し、発表日、元の記事へのリンクと、そこから数えた件数です。記事の本文は転載しません。実装や量産の目標年だけは、記事に書かれた年と短い一文を添えることがあります。</li>
+      <li>相手のサイトに負荷をかけないよう、間隔を空けて読み込んでいます。</li>
+      <li>「今月の動き」など「byAI」と記した文章は、集めた見出しをもとにAIが書いたものです。</li>
+    </ul>
+    <h3>見かたの方針</h3>
+    <ul>
+      <li>表の行は技術、列は材料からサービスまでの産業の段階です。マスの数字は記事の件数で、押すと記事の一覧が開き、元の記事へ進めます。</li>
+      <li>共同研究、実証、製品発表、投資などの発表があれば「接続済み」と数えます。量産や普及まで進んだかどうかは条件にしていません。</li>
+      <li>「未接続」は、集めた範囲でつながりが見つからないという意味です。用途がない、誰も取り組んでいない、という意味ではありません。</li>
+      <li>件数は発表元ごとの広報の量や、さかのぼれた期間にも左右されます。活発さの順位ではなく、元の記事を読みに行くための手がかりとしてご覧ください。</li>
+      <li>分野や技術の名前を選ぶと、過去の事例から近年の発表、この先の目標年までを続けて見られます。</li>
+    </ul>
+    <p>転換点の読み物は<a href="novelize/contents.html">半導体産業の通史</a>、分類と集計の表は<a href="data/">研究・分析用データ</a>にあります。</p>
+  </section>
   <nav class="note reading" aria-label="読み物とデータ"><a href="novelize/contents.html">事例を読む</a><a href="data/">研究・分析用データ</a></nav>
   <details class="note notice"><summary>事例とデータの利用について</summary>
 __NOTICE__
